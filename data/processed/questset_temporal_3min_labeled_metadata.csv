@@ -1,0 +1,121 @@
+participant_id,session_number,game_name,coverage,valid_coverage,pre_ssq_total,post_ssq_total,delta_ssq_total
+group1_order1_user0,1,Cooking Simulator,1.0,1.0,3.74,26.18,22.44
+group1_order1_user0,2,Beat Saber,1.0,1.0,11.22,11.22,0.0
+group1_order1_user1,1,Cooking Simulator,0.8111111111111111,0.8111111111111111,11.22,11.22,0.0
+group1_order1_user1,2,Beat Saber,1.0,1.0,0.0,14.96,14.96
+group1_order1_user10,1,Cooking Simulator,1.0,1.0,0.0,33.660000000000004,33.660000000000004
+group1_order1_user10,2,Beat Saber,1.0,1.0,11.22,0.0,-11.22
+group1_order1_user11,1,Cooking Simulator,1.0,1.0,0.0,11.22,11.22
+group1_order1_user11,2,Beat Saber,1.0,1.0,3.74,7.48,3.74
+group1_order1_user12,1,Cooking Simulator,1.0,1.0,0.0,0.0,0.0
+group1_order1_user12,2,Beat Saber,1.0,1.0,0.0,0.0,0.0
+group1_order1_user13,1,Cooking Simulator,1.0,1.0,0.0,22.44,22.44
+group1_order1_user13,2,Beat Saber,1.0,1.0,0.0,0.0,0.0
+group1_order1_user14,1,Cooking Simulator,1.0,1.0,11.22,33.660000000000004,22.440000000000005
+group1_order1_user14,2,Beat Saber,1.0,1.0,33.660000000000004,11.22,-22.440000000000005
+group1_order1_user2,1,Cooking Simulator,1.0,1.0,0.0,33.660000000000004,33.660000000000004
+group1_order1_user2,2,Beat Saber,1.0,1.0,11.22,18.700000000000003,7.480000000000002
+group1_order1_user3,1,Cooking Simulator,1.0,1.0,0.0,7.48,7.48
+group1_order1_user3,2,Beat Saber,1.0,1.0,3.74,0.0,-3.74
+group1_order1_user4,1,Cooking Simulator,1.0,1.0,0.0,37.400000000000006,37.400000000000006
+group1_order1_user4,2,Beat Saber,1.0,1.0,41.14,0.0,-41.14
+group1_order1_user5,1,Cooking Simulator,1.0,1.0,11.22,18.700000000000003,7.480000000000002
+group1_order1_user5,2,Beat Saber,1.0,1.0,11.22,26.18,14.96
+group1_order1_user6,1,Cooking Simulator,1.0,1.0,0.0,56.1,56.1
+group1_order1_user6,2,Beat Saber,1.0,1.0,29.92,7.48,-22.44
+group1_order1_user7,1,Cooking Simulator,1.0,1.0,3.74,14.96,11.22
+group1_order1_user7,2,Beat Saber,1.0,1.0,11.22,11.22,0.0
+group1_order1_user8,1,Cooking Simulator,1.0,1.0,0.0,29.92,29.92
+group1_order1_user8,2,Beat Saber,1.0,1.0,11.22,3.74,-7.48
+group1_order1_user9,1,Cooking Simulator,1.0,1.0,0.0,67.32000000000001,67.32000000000001
+group1_order1_user9,2,Beat Saber,1.0,1.0,29.92,22.44,-7.48
+group1_order2_user0,1,Beat Saber,1.0,1.0,3.74,3.74,0.0
+group1_order2_user0,2,Cooking Simulator,1.0,1.0,0.0,7.48,7.48
+group1_order2_user1,1,Beat Saber,1.0,1.0,0.0,0.0,0.0
+group1_order2_user1,2,Cooking Simulator,1.0,1.0,0.0,0.0,0.0
+group1_order2_user10,1,Beat Saber,1.0,1.0,0.0,0.0,0.0
+group1_order2_user10,2,Cooking Simulator,1.0,1.0,0.0,0.0,0.0
+group1_order2_user11,1,Beat Saber,1.0,1.0,0.0,7.48,7.48
+group1_order2_user11,2,Cooking Simulator,1.0,1.0,3.74,0.0,-3.74
+group1_order2_user12,1,Beat Saber,1.0,1.0,0.0,26.18,26.18
+group1_order2_user12,2,Cooking Simulator,1.0,1.0,0.0,48.620000000000005,48.620000000000005
+group1_order2_user13,1,Beat Saber,1.0,1.0,0.0,14.96,14.96
+group1_order2_user13,2,Cooking Simulator,1.0,1.0,3.74,18.700000000000003,14.960000000000004
+group1_order2_user14,1,Beat Saber,1.0,1.0,0.0,0.0,0.0
+group1_order2_user14,2,Cooking Simulator,1.0,1.0,0.0,0.0,0.0
+group1_order2_user2,1,Beat Saber,1.0,1.0,11.22,3.74,-7.48
+group1_order2_user2,2,Cooking Simulator,1.0,1.0,0.0,108.46,108.46
+group1_order2_user3,1,Beat Saber,1.0,1.0,0.0,14.96,14.96
+group1_order2_user3,2,Cooking Simulator,1.0,1.0,0.0,44.88,44.88
+group1_order2_user4,1,Beat Saber,1.0,1.0,3.74,7.48,3.74
+group1_order2_user4,2,Cooking Simulator,1.0,1.0,7.48,11.22,3.74
+group1_order2_user5,1,Beat Saber,1.0,1.0,3.74,3.74,0.0
+group1_order2_user5,2,Cooking Simulator,1.0,1.0,3.74,108.46,104.72
+group1_order2_user6,1,Beat Saber,1.0,1.0,0.0,3.74,3.74
+group1_order2_user6,2,Cooking Simulator,1.0,1.0,0.0,3.74,3.74
+group1_order2_user7,1,Beat Saber,1.0,1.0,0.0,0.0,0.0
+group1_order2_user7,2,Cooking Simulator,1.0,1.0,0.0,3.74,3.74
+group1_order2_user8,1,Beat Saber,1.0,1.0,3.74,7.48,3.74
+group1_order2_user8,2,Cooking Simulator,1.0,1.0,3.74,11.22,7.48
+group1_order2_user9,1,Beat Saber,1.0,1.0,0.0,3.74,3.74
+group1_order2_user9,2,Cooking Simulator,1.0,1.0,0.0,14.96,14.96
+group2_order1_user0,1,Forklift Simulator,1.0,1.0,18.700000000000003,29.92,11.22
+group2_order1_user0,2,Medal of Honor,1.0,1.0,7.48,18.700000000000003,11.220000000000002
+group2_order1_user1,1,Forklift Simulator,1.0,1.0,3.74,37.400000000000006,33.660000000000004
+group2_order1_user1,2,Medal of Honor,1.0,1.0,18.700000000000003,29.92,11.22
+group2_order1_user10,1,Forklift Simulator,1.0,1.0,7.48,11.22,3.74
+group2_order1_user10,2,Medal of Honor,1.0,1.0,7.48,18.700000000000003,11.220000000000002
+group2_order1_user11,1,Forklift Simulator,1.0,1.0,0.0,41.14,41.14
+group2_order1_user11,2,Medal of Honor,1.0,1.0,18.700000000000003,14.96,-3.740000000000002
+group2_order1_user12,1,Forklift Simulator,1.0,1.0,11.22,0.0,-11.22
+group2_order1_user12,2,Medal of Honor,1.0,1.0,3.74,0.0,-3.74
+group2_order1_user13,1,Forklift Simulator,1.0,1.0,3.74,89.76,86.02000000000001
+group2_order1_user13,2,Medal of Honor,1.0,1.0,26.18,22.44,-3.7399999999999984
+group2_order1_user14,1,Forklift Simulator,1.0,1.0,0.0,18.700000000000003,18.700000000000003
+group2_order1_user14,2,Medal of Honor,1.0,1.0,11.22,0.0,-11.22
+group2_order1_user2,1,Forklift Simulator,1.0,1.0,3.74,41.14,37.4
+group2_order1_user2,2,Medal of Honor,1.0,1.0,7.48,37.400000000000006,29.920000000000005
+group2_order1_user3,1,Forklift Simulator,1.0,1.0,0.0,0.0,0.0
+group2_order1_user3,2,Medal of Honor,1.0,1.0,0.0,3.74,3.74
+group2_order1_user4,1,Forklift Simulator,1.0,1.0,0.0,18.700000000000003,18.700000000000003
+group2_order1_user4,2,Medal of Honor,1.0,1.0,3.74,22.44,18.700000000000003
+group2_order1_user5,1,Forklift Simulator,1.0,1.0,3.74,14.96,11.22
+group2_order1_user5,2,Medal of Honor,1.0,1.0,3.74,26.18,22.44
+group2_order1_user6,1,Forklift Simulator,1.0,1.0,0.0,7.48,7.48
+group2_order1_user6,2,Medal of Honor,1.0,1.0,0.0,3.74,3.74
+group2_order1_user7,1,Forklift Simulator,1.0,1.0,11.22,11.22,0.0
+group2_order1_user7,2,Medal of Honor,1.0,1.0,7.48,18.700000000000003,11.220000000000002
+group2_order1_user8,1,Forklift Simulator,1.0,1.0,0.0,14.96,14.96
+group2_order1_user8,2,Medal of Honor,1.0,1.0,3.74,0.0,-3.74
+group2_order1_user9,1,Forklift Simulator,0.9611111111111112,0.9611111111111112,7.48,11.22,3.74
+group2_order1_user9,2,Medal of Honor,1.0,1.0,11.22,22.44,11.22
+group2_order2_user0,1,Medal of Honor,1.0,1.0,0.0,26.18,26.18
+group2_order2_user0,2,Forklift Simulator,1.0,1.0,0.0,0.0,0.0
+group2_order2_user1,1,Medal of Honor,1.0,1.0,0.0,0.0,0.0
+group2_order2_user1,2,Forklift Simulator,1.0,1.0,3.74,7.48,3.74
+group2_order2_user10,1,Medal of Honor,1.0,1.0,0.0,11.22,11.22
+group2_order2_user10,2,Forklift Simulator,1.0,1.0,3.74,0.0,-3.74
+group2_order2_user11,1,Medal of Honor,1.0,1.0,0.0,26.18,26.18
+group2_order2_user11,2,Forklift Simulator,1.0,1.0,11.22,0.0,-11.22
+group2_order2_user12,1,Medal of Honor,1.0,1.0,18.700000000000003,18.700000000000003,0.0
+group2_order2_user12,2,Forklift Simulator,1.0,1.0,14.96,29.92,14.96
+group2_order2_user13,1,Medal of Honor,1.0,1.0,7.48,63.580000000000005,56.10000000000001
+group2_order2_user13,2,Forklift Simulator,1.0,1.0,29.92,33.660000000000004,3.740000000000002
+group2_order2_user14,1,Medal of Honor,1.0,1.0,0.0,0.0,0.0
+group2_order2_user14,2,Forklift Simulator,1.0,1.0,0.0,3.74,3.74
+group2_order2_user2,1,Medal of Honor,1.0,1.0,0.0,18.700000000000003,18.700000000000003
+group2_order2_user2,2,Forklift Simulator,1.0,1.0,3.74,29.92,26.18
+group2_order2_user3,1,Medal of Honor,1.0,1.0,7.48,0.0,-7.48
+group2_order2_user3,2,Forklift Simulator,1.0,1.0,7.48,11.22,3.74
+group2_order2_user4,1,Medal of Honor,1.0,1.0,0.0,26.18,26.18
+group2_order2_user4,2,Forklift Simulator,1.0,1.0,11.22,41.14,29.92
+group2_order2_user5,1,Medal of Honor,1.0,1.0,7.48,56.1,48.620000000000005
+group2_order2_user5,2,Forklift Simulator,1.0,1.0,26.18,59.84,33.660000000000004
+group2_order2_user6,1,Medal of Honor,1.0,1.0,0.0,11.22,11.22
+group2_order2_user6,2,Forklift Simulator,1.0,1.0,0.0,18.700000000000003,18.700000000000003
+group2_order2_user7,1,Medal of Honor,1.0,1.0,7.48,14.96,7.48
+group2_order2_user7,2,Forklift Simulator,1.0,1.0,7.48,7.48,0.0
+group2_order2_user8,1,Medal of Honor,1.0,1.0,0.0,0.0,0.0
+group2_order2_user8,2,Forklift Simulator,1.0,1.0,0.0,0.0,0.0
+group2_order2_user9,1,Medal of Honor,1.0,1.0,18.700000000000003,33.660000000000004,14.96
+group2_order2_user9,2,Forklift Simulator,1.0,1.0,33.660000000000004,48.620000000000005,14.96

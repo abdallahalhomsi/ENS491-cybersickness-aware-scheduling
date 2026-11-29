@@ -3,7 +3,9 @@ import numpy as np
 
 from pathlib import Path
 from scipy.stats import linregress
-
+from src.features.advanced_motion_features import (
+    compute_advanced_motion_features,
+)
 
 # ============================================================
 # Paths
@@ -755,8 +757,15 @@ def extract_base_features(df):
                     1
                 )
             )
+        
     }
+    # Additional 3D movement features
+    advanced_features = compute_advanced_motion_features(
+        df,
+        tracking_jump_threshold=TRACKING_JUMP_THRESHOLD,
+    )
 
+    features.update(advanced_features)
     return features
 
 
