@@ -1,0 +1,37 @@
+
+=== COHORT COMPARISON ===
+            participants  sessions  mean_duration  mean_pre_ssq  mean_post_ssq  mean_delta_ssq  median_delta_ssq  available_1min  available_3min  available_5min
+cohort                                                                                                                                                          
+complete              60       120        1121.87          6.02          18.36           12.34              7.48             120             120             120
+incomplete            10        20         628.04          9.54          41.33           31.79             31.79              18              18              16
+
+=== INCOMPLETE SESSIONS ===
+      participant_id  session_number          Game Name  Duration (Traffic)  pre_ssq_total  post_ssq_total  delta_ssq_total
+group2_order1_user17               1 Forklift Simulator                2.14           0.00           44.88            44.88
+group2_order1_user17               2     Medal of Honor              687.12           0.00          108.46           108.46
+group2_order1_user18               1 Forklift Simulator              894.26           0.00           37.40            37.40
+group2_order1_user18               2     Medal of Honor              644.57          14.96           29.92            14.96
+group2_order1_user16               1 Forklift Simulator              456.89           3.74           44.88            41.14
+group2_order1_user16               2     Medal of Honor              666.88          11.22           14.96             3.74
+group2_order1_user15               1 Forklift Simulator             1228.02           0.00           33.66            33.66
+group2_order1_user15               2     Medal of Honor              308.21          44.88           82.28            37.40
+group2_order2_user16               2 Forklift Simulator              437.80          18.70           44.88            26.18
+group2_order2_user16               1     Medal of Honor              593.85           3.74           37.40            33.66
+group2_order2_user18               2 Forklift Simulator                1.27          26.18           82.28            56.10
+group2_order2_user18               1     Medal of Honor              737.40           7.48           37.40            29.92
+group1_order2_user15               2  Cooking Simulator              296.34          18.70           48.62            29.92
+group1_order2_user15               1         Beat Saber             1150.63          18.70           18.70             0.00
+group2_order2_user15               2 Forklift Simulator              265.62           3.74           29.92            26.18
+group2_order2_user15               1     Medal of Honor             1093.74           3.74           11.22             7.48
+group2_order2_user17               2 Forklift Simulator              436.94          14.96           56.10            41.14
+group2_order2_user17               1     Medal of Honor              916.72           0.00           59.84            59.84
+group1_order1_user15               1  Cooking Simulator             1162.27           0.00            3.74             3.74
+group1_order1_user15               2         Beat Saber              580.12           0.00            0.00             0.00
+
+=== MISSING SSQ SCORES ===
+            pre_ssq_total  post_ssq_total
+cohort                                   
+complete                0               0
+incomplete              0               0
+
+Saved audit to results/tables/

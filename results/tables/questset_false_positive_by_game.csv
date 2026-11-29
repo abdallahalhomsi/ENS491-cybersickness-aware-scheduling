@@ -1,0 +1,13 @@
+model,game,sessions,actual_positives,actual_negatives,false_positives,true_positives
+full_multimodal,Beat Saber,30,0,30,8,0
+full_multimodal,Cooking Simulator,30,10,20,16,9
+full_multimodal,Forklift Simulator,30,8,22,22,8
+full_multimodal,Medal of Honor,30,4,26,10,4
+advanced_movement,Beat Saber,30,0,30,14,0
+advanced_movement,Cooking Simulator,30,10,20,15,9
+advanced_movement,Forklift Simulator,30,8,22,22,8
+advanced_movement,Medal of Honor,30,4,26,20,4
+cnn_all_channels,Beat Saber,30,0,30,7,0
+cnn_all_channels,Cooking Simulator,30,10,20,8,8
+cnn_all_channels,Forklift Simulator,30,8,22,22,8
+cnn_all_channels,Medal of Honor,30,4,26,19,4

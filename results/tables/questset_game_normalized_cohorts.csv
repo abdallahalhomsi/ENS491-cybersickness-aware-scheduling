@@ -1,0 +1,7 @@
+model,cohort,tp,fp,fn,tn,precision,recall
+game_normalized_baseline,complete,22,96,0,2,0.1864406779661017,1.0
+game_normalized_baseline,incomplete,10,4,1,3,0.7142857142857143,0.9090909090909091
+game_normalized_context,complete,20,90,2,8,0.18181818181818182,0.9090909090909091
+game_normalized_context,incomplete,9,6,2,1,0.6,0.8181818181818182
+game_normalized_rotation,complete,22,92,0,6,0.19298245614035087,1.0
+game_normalized_rotation,incomplete,8,4,3,3,0.6666666666666666,0.7272727272727273

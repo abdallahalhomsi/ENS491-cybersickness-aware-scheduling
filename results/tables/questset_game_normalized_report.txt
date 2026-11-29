@@ -1,0 +1,31 @@
+
+=== COMPLETE_ONLY ===
+Evaluating: game_normalized_baseline
+Evaluating: game_normalized_rotation
+Evaluating: game_normalized_context
+
+=== EXPANDED ===
+Evaluating: game_normalized_baseline
+Evaluating: game_normalized_rotation
+Evaluating: game_normalized_context
+
+=== GAME-NORMALIZED RESULTS ===
+      dataset                    model  sessions  participants  positives  roc_auc  pr_auc  brier  precision  recall  tp  fp  fn  tn
+complete_only game_normalized_baseline       120            60         22   0.5543  0.2252 0.2447     0.1858  0.9545  21  92   1   6
+complete_only game_normalized_rotation       120            60         22   0.6062  0.2597 0.2336     0.1944  0.9545  21  87   1  11
+complete_only  game_normalized_context       120            60         22   0.6489  0.2795 0.2149     0.2178  1.0000  22  79   0  19
+     expanded game_normalized_baseline       138            70         33   0.4707  0.2321 0.2611     0.2424  0.9697  32 100   1   5
+     expanded game_normalized_rotation       138            70         33   0.5082  0.2633 0.2582     0.2381  0.9091  30  96   3   9
+     expanded  game_normalized_context       138            70         33   0.5789  0.3345 0.2417     0.2320  0.8788  29  96   4   9
+
+=== EXPANDED COHORT BREAKDOWN ===
+                   model     cohort  tp  fp  fn  tn  precision  recall
+game_normalized_baseline   complete  22  96   0   2     0.1864  1.0000
+game_normalized_baseline incomplete  10   4   1   3     0.7143  0.9091
+ game_normalized_context   complete  20  90   2   8     0.1818  0.9091
+ game_normalized_context incomplete   9   6   2   1     0.6000  0.8182
+game_normalized_rotation   complete  22  92   0   6     0.1930  1.0000
+game_normalized_rotation incomplete   8   4   3   3     0.6667  0.7273
+
+Saved game-normalized evaluation files.
+Exploratory evaluation only.

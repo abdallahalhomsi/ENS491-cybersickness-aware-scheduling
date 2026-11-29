@@ -1,0 +1,6 @@
+fold,train_sessions,validation_sessions,test_sessions,test_positives,best_epoch
+1,72,24,24,10,24
+2,72,24,24,3,19
+3,72,24,24,4,12
+4,72,24,24,4,28
+5,72,24,24,1,29

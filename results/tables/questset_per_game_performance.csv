@@ -1,0 +1,17 @@
+game,model,high_risk,roc_auc,pr_auc
+Beat Saber,game_only,0,,
+Beat Saber,movement_only,0,,
+Beat Saber,movement_plus_game,0,,
+Beat Saber,game_speed_only,0,,
+Cooking Simulator,game_only,10,0.47500000000000003,0.37247474747474746
+Cooking Simulator,movement_only,10,0.595,0.42730503795721186
+Cooking Simulator,movement_plus_game,10,0.585,0.4128605935127674
+Cooking Simulator,game_speed_only,10,0.465,0.36688034188034185
+Forklift Simulator,game_only,8,0.2670454545454546,0.21666666666666667
+Forklift Simulator,movement_only,8,0.42613636363636365,0.25292358104858104
+Forklift Simulator,movement_plus_game,8,0.36363636363636365,0.22731568882956185
+Forklift Simulator,game_speed_only,8,0.2670454545454546,0.21666666666666667
+Medal of Honor,game_only,4,0.09615384615384617,0.11041666666666668
+Medal of Honor,movement_only,4,0.9615384615384616,0.6791666666666667
+Medal of Honor,movement_plus_game,4,0.7211538461538461,0.24510489510489508
+Medal of Honor,game_speed_only,4,0.09615384615384617,0.11041666666666668

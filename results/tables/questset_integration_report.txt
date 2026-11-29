@@ -1,0 +1,149 @@
+
+=== RAW WINDOW COVERAGE ===
+1min 18 eligible sessions
+3min 18 eligible sessions
+5min 16 eligible sessions
+
+=== FEATURE EXTRACTION ===
+1/3-minute eligible sessions: 18
+5-minute eligible sessions: 16
+[1/18] group2_order1_user17 | Medal of Honor
+[2/18] group2_order1_user18 | Forklift Simulator
+[3/18] group2_order1_user18 | Medal of Honor
+[4/18] group2_order1_user16 | Forklift Simulator
+[5/18] group2_order1_user16 | Medal of Honor
+[6/18] group2_order1_user15 | Forklift Simulator
+[7/18] group2_order1_user15 | Medal of Honor
+[8/18] group2_order2_user16 | Forklift Simulator
+[9/18] group2_order2_user16 | Medal of Honor
+[10/18] group2_order2_user18 | Medal of Honor
+[11/18] group1_order2_user15 | Cooking Simulator
+[12/18] group1_order2_user15 | Beat Saber
+[13/18] group2_order2_user15 | Forklift Simulator
+[14/18] group2_order2_user15 | Medal of Honor
+[15/18] group2_order2_user17 | Forklift Simulator
+[16/18] group2_order2_user17 | Medal of Honor
+[17/18] group1_order1_user15 | Cooking Simulator
+[18/18] group1_order1_user15 | Beat Saber
+
+======================================================================
+SECOND-GENERATION FEATURE DATASET
+======================================================================
+Rows: 36
+Participants: 10
+
+Rows per window:
+window
+1min    18
+3min    18
+Name: count, dtype: int64
+
+Columns: 90
+
+Feature counts by prediction window:
+1min 43
+3min 90
+5min 0
+
+Duplicate participant/session/window rows: 0
+Infinite numeric values: 0
+
+New motion features:
+1min_acceleration_mean: 36 non-missing
+1min_acceleration_std: 36 non-missing
+1min_acceleration_p95: 36 non-missing
+1min_cumulative_rotation: 36 non-missing
+1min_rapid_turn_frequency: 36 non-missing
+3min_acceleration_mean: 18 non-missing
+3min_acceleration_std: 18 non-missing
+3min_acceleration_p95: 18 non-missing
+3min_cumulative_rotation: 18 non-missing
+3min_rapid_turn_frequency: 18 non-missing
+
+Saved:
+/var/folders/43/27q_yr0s49z9ld23jd2bbm7w0000gn/T/tmpvtbf2xb_/features_short.csv
+[1/16] group2_order1_user17 | Medal of Honor
+[2/16] group2_order1_user18 | Forklift Simulator
+[3/16] group2_order1_user18 | Medal of Honor
+[4/16] group2_order1_user16 | Forklift Simulator
+[5/16] group2_order1_user16 | Medal of Honor
+[6/16] group2_order1_user15 | Forklift Simulator
+[7/16] group2_order1_user15 | Medal of Honor
+[8/16] group2_order2_user16 | Forklift Simulator
+[9/16] group2_order2_user16 | Medal of Honor
+[10/16] group2_order2_user18 | Medal of Honor
+[11/16] group1_order2_user15 | Beat Saber
+[12/16] group2_order2_user15 | Medal of Honor
+[13/16] group2_order2_user17 | Forklift Simulator
+[14/16] group2_order2_user17 | Medal of Honor
+[15/16] group1_order1_user15 | Cooking Simulator
+[16/16] group1_order1_user15 | Beat Saber
+
+======================================================================
+SECOND-GENERATION FEATURE DATASET
+======================================================================
+Rows: 48
+Participants: 10
+
+Rows per window:
+window
+1min    16
+3min    16
+5min    16
+Name: count, dtype: int64
+
+Columns: 137
+
+Feature counts by prediction window:
+1min 43
+3min 90
+5min 137
+
+Duplicate participant/session/window rows: 0
+Infinite numeric values: 0
+
+New motion features:
+1min_acceleration_mean: 48 non-missing
+1min_acceleration_std: 48 non-missing
+1min_acceleration_p95: 48 non-missing
+1min_cumulative_rotation: 48 non-missing
+1min_rapid_turn_frequency: 48 non-missing
+3min_acceleration_mean: 32 non-missing
+3min_acceleration_std: 32 non-missing
+3min_acceleration_p95: 32 non-missing
+3min_cumulative_rotation: 32 non-missing
+3min_rapid_turn_frequency: 32 non-missing
+5min_acceleration_mean: 16 non-missing
+5min_acceleration_std: 16 non-missing
+5min_acceleration_p95: 16 non-missing
+5min_cumulative_rotation: 16 non-missing
+5min_rapid_turn_frequency: 16 non-missing
+
+Saved:
+/var/folders/43/27q_yr0s49z9ld23jd2bbm7w0000gn/T/tmpvtbf2xb_/features_long.csv
+
+=== EXPANDED DATASET ===
+Rows: 412
+
+Sessions by cohort and window:
+cohort      window
+complete    1min      120
+            3min      120
+            5min      120
+incomplete  1min       18
+            3min       18
+            5min       16
+
+High-risk outcomes:
+                   sum  count    mean
+cohort     window                    
+complete   1min     22    120  0.1833
+           3min     22    120  0.1833
+           5min     22    120  0.1833
+incomplete 1min     11     18  0.6111
+           3min     11     18  0.6111
+           5min     10     16  0.6250
+
+Original feature rows: unchanged
+Saved: data/processed/questset_expanded_features.csv
+Saved: results/tables/questset_incomplete_window_coverage.csv

@@ -1,0 +1,21 @@
+participant_id,session_number,game_name,movement_file,movement_rows,first_timestamp,last_timestamp,reported_movement_duration,reported_traffic_duration,post_ssq_total,high_risk,movement_coverage_1min,eligible_1min,movement_coverage_3min,eligible_3min,movement_coverage_5min,eligible_5min
+group2_order1_user17,1,Forklift Simulator,group2_order1_user17_slow_movement.csv,129,0.0,2.134999990463257,2.135,2.136,44.88,1,0.0,False,0.0,False,0.0,False
+group2_order1_user17,2,Medal of Honor,group2_order1_user17_fast_movement.csv,41189,0.0015308856964111,687.1265308856964,687.125,687.124,108.46000000000001,1,1.0,True,1.0,True,1.0,True
+group2_order1_user18,1,Forklift Simulator,group2_order1_user18_slow_movement.csv,53579,0.0,894.2529997825623,894.253,894.257,37.400000000000006,1,1.0,True,1.0,True,1.0,True
+group2_order1_user18,2,Medal of Honor,group2_order1_user18_fast_movement.csv,38625,0.0,644.566999912262,644.567,644.565,29.92,0,1.0,True,1.0,True,1.0,True
+group2_order1_user16,1,Forklift Simulator,group2_order1_user16_slow_movement.csv,27394,0.0,456.8929998874664,456.893,456.887,44.88,1,1.0,True,1.0,True,1.0,True
+group2_order1_user16,2,Medal of Honor,group2_order1_user16_fast_movement.csv,34102,0.0044951438903808,666.8864951133728,666.882,666.882,14.96,0,1.0,True,1.0,True,1.0,True
+group2_order1_user15,1,Forklift Simulator,group2_order1_user15_slow_movement.csv,73619,0.0,1228.0250000953674,1228.025,1228.024,33.660000000000004,1,1.0,True,1.0,True,1.0,True
+group2_order1_user15,2,Medal of Honor,group2_order1_user15_fast_movement.csv,18427,0.0136339664459228,308.2606339454651,308.247,308.212,82.28,1,1.0,True,1.0,True,1.0,True
+group2_order2_user16,2,Forklift Simulator,group2_order2_user16_slow_movement.csv,26248,0.0114839076995849,437.80448389053345,437.793,437.805,44.88,1,1.0,True,1.0,True,1.0,True
+group2_order2_user16,1,Medal of Honor,group2_order2_user16_fast_movement.csv,35537,0.0,593.8949999809265,593.895,593.85,37.400000000000006,1,1.0,True,1.0,True,1.0,True
+group2_order2_user18,2,Forklift Simulator,group2_order2_user18_slow_movement.csv,77,0.0,1.2680001258850098,1.268,1.268,82.28,1,0.0,False,0.0,False,0.0,False
+group2_order2_user18,1,Medal of Honor,group2_order2_user18_fast_movement.csv,44164,0.0042040348052978,737.4042041301727,737.4,737.404,37.400000000000006,1,1.0,True,1.0,True,1.0,True
+group1_order2_user15,2,Cooking Simulator,group1_order2_user15_slow_movement.csv,17767,0.0,296.33799982070923,296.338,296.336,48.620000000000005,1,1.0,True,1.0,True,0.0,False
+group1_order2_user15,1,Beat Saber,group1_order2_user15_fast_movement.csv,68985,0.0,1150.6290001869202,1150.629,1150.627,18.700000000000003,0,1.0,True,1.0,True,1.0,True
+group2_order2_user15,2,Forklift Simulator,group2_order2_user15_slow_movement.csv,15927,0.0,265.6489999294281,265.649,265.624,29.92,0,1.0,True,1.0,True,0.0,False
+group2_order2_user15,1,Medal of Honor,group2_order2_user15_fast_movement.csv,65519,0.0,1093.7349998950958,1093.735,1093.736,11.22,0,1.0,True,1.0,True,1.0,True
+group2_order2_user17,2,Forklift Simulator,group2_order2_user17_slow_movement.csv,26198,0.0,436.9440000057221,436.944,436.942,56.1,1,1.0,True,1.0,True,1.0,True
+group2_order2_user17,1,Medal of Honor,group2_order2_user17_fast_movement.csv,55015,0.0,916.720999956131,916.721,916.716,59.84,1,1.0,True,1.0,True,1.0,True
+group1_order1_user15,1,Cooking Simulator,group1_order1_user15_slow_movement.csv,69680,0.0,1162.2710001468658,1162.271,1162.271,3.74,0,1.0,True,1.0,True,1.0,True
+group1_order1_user15,2,Beat Saber,group1_order1_user15_fast_movement.csv,34782,0.0,580.1180000305176,580.118,580.118,0.0,0,1.0,True,1.0,True,1.0,True

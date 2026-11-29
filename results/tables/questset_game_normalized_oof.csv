@@ -1,0 +1,775 @@
+participant_id,session_number,game_name,cohort,pre_ssq_total,post_ssq_total,target,dataset,model,fold,score,threshold,predicted
+group1_order1_user0,1,Cooking Simulator,complete,3.74,26.18,0,complete_only,game_normalized_baseline,5,0.6137786060625663,0.33594832910679506,1
+group1_order1_user0,2,Beat Saber,complete,11.22,11.22,0,complete_only,game_normalized_baseline,5,0.5432129129932851,0.33594832910679506,1
+group1_order1_user1,1,Cooking Simulator,complete,11.22,11.22,0,complete_only,game_normalized_baseline,4,0.29075318654054105,0.279433641833548,1
+group1_order1_user1,2,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_baseline,4,0.4196901837060137,0.279433641833548,1
+group1_order1_user10,1,Cooking Simulator,complete,0.0,33.660000000000004,1,complete_only,game_normalized_baseline,3,0.32394847784281045,0.15998978168201858,1
+group1_order1_user10,2,Beat Saber,complete,11.22,0.0,0,complete_only,game_normalized_baseline,3,0.6591742140117197,0.15998978168201858,1
+group1_order1_user11,1,Cooking Simulator,complete,0.0,11.22,0,complete_only,game_normalized_baseline,2,0.47940347055535754,0.2581407403906607,1
+group1_order1_user11,2,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_baseline,2,0.581127519424926,0.2581407403906607,1
+group1_order1_user12,1,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_baseline,1,0.48790862183782807,0.24667923186501672,1
+group1_order1_user12,2,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_baseline,1,0.610817478280045,0.24667923186501672,1
+group1_order1_user13,1,Cooking Simulator,complete,0.0,22.44,0,complete_only,game_normalized_baseline,5,0.5832370101718847,0.33594832910679506,1
+group1_order1_user13,2,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_baseline,5,0.633099686175799,0.33594832910679506,1
+group1_order1_user14,1,Cooking Simulator,complete,11.22,33.660000000000004,1,complete_only,game_normalized_baseline,4,0.46731895967592807,0.279433641833548,1
+group1_order1_user14,2,Beat Saber,complete,33.660000000000004,11.22,0,complete_only,game_normalized_baseline,4,0.6617083581452212,0.279433641833548,1
+group1_order1_user2,1,Cooking Simulator,complete,0.0,33.660000000000004,1,complete_only,game_normalized_baseline,3,0.4116449227813107,0.15998978168201858,1
+group1_order1_user2,2,Beat Saber,complete,11.22,18.700000000000003,0,complete_only,game_normalized_baseline,3,0.46098822696636876,0.15998978168201858,1
+group1_order1_user3,1,Cooking Simulator,complete,0.0,7.48,0,complete_only,game_normalized_baseline,2,0.3554058889895277,0.2581407403906607,1
+group1_order1_user3,2,Beat Saber,complete,3.74,0.0,0,complete_only,game_normalized_baseline,2,0.3404215607558737,0.2581407403906607,1
+group1_order1_user4,1,Cooking Simulator,complete,0.0,37.400000000000006,1,complete_only,game_normalized_baseline,1,0.6377791572309679,0.24667923186501672,1
+group1_order1_user4,2,Beat Saber,complete,41.14,0.0,0,complete_only,game_normalized_baseline,1,0.5460383256035809,0.24667923186501672,1
+group1_order1_user5,1,Cooking Simulator,complete,11.22,18.700000000000003,0,complete_only,game_normalized_baseline,5,0.4587681824151927,0.33594832910679506,1
+group1_order1_user5,2,Beat Saber,complete,11.22,26.18,0,complete_only,game_normalized_baseline,5,0.24528324797831655,0.33594832910679506,0
+group1_order1_user6,1,Cooking Simulator,complete,0.0,56.1,1,complete_only,game_normalized_baseline,4,0.5210873682444139,0.279433641833548,1
+group1_order1_user6,2,Beat Saber,complete,29.92,7.48,0,complete_only,game_normalized_baseline,4,0.43419538902362526,0.279433641833548,1
+group1_order1_user7,1,Cooking Simulator,complete,3.74,14.96,0,complete_only,game_normalized_baseline,3,0.39661257915775316,0.15998978168201858,1
+group1_order1_user7,2,Beat Saber,complete,11.22,11.22,0,complete_only,game_normalized_baseline,3,0.4693141283641185,0.15998978168201858,1
+group1_order1_user8,1,Cooking Simulator,complete,0.0,29.92,0,complete_only,game_normalized_baseline,2,0.5303709743589288,0.2581407403906607,1
+group1_order1_user8,2,Beat Saber,complete,11.22,3.74,0,complete_only,game_normalized_baseline,2,0.38322172242194263,0.2581407403906607,1
+group1_order1_user9,1,Cooking Simulator,complete,0.0,67.32000000000001,1,complete_only,game_normalized_baseline,1,0.6199126282336109,0.24667923186501672,1
+group1_order1_user9,2,Beat Saber,complete,29.92,22.44,0,complete_only,game_normalized_baseline,1,0.590183001993497,0.24667923186501672,1
+group1_order2_user0,1,Beat Saber,complete,3.74,3.74,0,complete_only,game_normalized_baseline,5,0.5550362504142481,0.33594832910679506,1
+group1_order2_user0,2,Cooking Simulator,complete,0.0,7.48,0,complete_only,game_normalized_baseline,5,0.6392695040895409,0.33594832910679506,1
+group1_order2_user1,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_baseline,4,0.46425044894793394,0.279433641833548,1
+group1_order2_user1,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_baseline,4,0.49473343875935577,0.279433641833548,1
+group1_order2_user10,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_baseline,3,0.5461052725024256,0.15998978168201858,1
+group1_order2_user10,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_baseline,3,0.310621907361069,0.15998978168201858,1
+group1_order2_user11,1,Beat Saber,complete,0.0,7.48,0,complete_only,game_normalized_baseline,2,0.6648083268400373,0.2581407403906607,1
+group1_order2_user11,2,Cooking Simulator,complete,3.74,0.0,0,complete_only,game_normalized_baseline,2,0.6060318182068913,0.2581407403906607,1
+group1_order2_user12,1,Beat Saber,complete,0.0,26.18,0,complete_only,game_normalized_baseline,1,0.3927401670656017,0.24667923186501672,1
+group1_order2_user12,2,Cooking Simulator,complete,0.0,48.620000000000005,1,complete_only,game_normalized_baseline,1,0.3814497186781748,0.24667923186501672,1
+group1_order2_user13,1,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_baseline,5,0.2878621735804849,0.33594832910679506,0
+group1_order2_user13,2,Cooking Simulator,complete,3.74,18.700000000000003,0,complete_only,game_normalized_baseline,5,0.29194197280424483,0.33594832910679506,0
+group1_order2_user14,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_baseline,4,0.31346287149076774,0.279433641833548,1
+group1_order2_user14,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_baseline,4,0.4900855544584441,0.279433641833548,1
+group1_order2_user2,1,Beat Saber,complete,11.22,3.74,0,complete_only,game_normalized_baseline,3,0.6786651281790562,0.15998978168201858,1
+group1_order2_user2,2,Cooking Simulator,complete,0.0,108.46,1,complete_only,game_normalized_baseline,3,0.5771896297919341,0.15998978168201858,1
+group1_order2_user3,1,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_baseline,2,0.4104333126348323,0.2581407403906607,1
+group1_order2_user3,2,Cooking Simulator,complete,0.0,44.88,1,complete_only,game_normalized_baseline,2,0.32938653746837737,0.2581407403906607,1
+group1_order2_user4,1,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_baseline,1,0.570948838292856,0.24667923186501672,1
+group1_order2_user4,2,Cooking Simulator,complete,7.48,11.22,0,complete_only,game_normalized_baseline,1,0.4808197124093685,0.24667923186501672,1
+group1_order2_user5,1,Beat Saber,complete,3.74,3.74,0,complete_only,game_normalized_baseline,5,0.2420371553653613,0.33594832910679506,0
+group1_order2_user5,2,Cooking Simulator,complete,3.74,108.46,1,complete_only,game_normalized_baseline,5,0.5208871643158229,0.33594832910679506,1
+group1_order2_user6,1,Beat Saber,complete,0.0,3.74,0,complete_only,game_normalized_baseline,4,0.579973476069338,0.279433641833548,1
+group1_order2_user6,2,Cooking Simulator,complete,0.0,3.74,0,complete_only,game_normalized_baseline,4,0.5627984600378352,0.279433641833548,1
+group1_order2_user7,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_baseline,3,0.34310863083367665,0.15998978168201858,1
+group1_order2_user7,2,Cooking Simulator,complete,0.0,3.74,0,complete_only,game_normalized_baseline,3,0.1283166015529376,0.15998978168201858,0
+group1_order2_user8,1,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_baseline,5,0.4556966669289907,0.33594832910679506,1
+group1_order2_user8,2,Cooking Simulator,complete,3.74,11.22,0,complete_only,game_normalized_baseline,5,0.6410012305036078,0.33594832910679506,1
+group1_order2_user9,1,Beat Saber,complete,0.0,3.74,0,complete_only,game_normalized_baseline,1,0.46628780021435473,0.24667923186501672,1
+group1_order2_user9,2,Cooking Simulator,complete,0.0,14.96,0,complete_only,game_normalized_baseline,1,0.5761466849325471,0.24667923186501672,1
+group2_order1_user0,1,Forklift Simulator,complete,18.700000000000003,29.92,0,complete_only,game_normalized_baseline,2,0.27016652822364934,0.2581407403906607,1
+group2_order1_user0,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_baseline,2,0.4906016320835077,0.2581407403906607,1
+group2_order1_user1,1,Forklift Simulator,complete,3.74,37.400000000000006,1,complete_only,game_normalized_baseline,2,0.2165764365340878,0.2581407403906607,0
+group2_order1_user1,2,Medal of Honor,complete,18.700000000000003,29.92,0,complete_only,game_normalized_baseline,2,0.24432891070908627,0.2581407403906607,0
+group2_order1_user10,1,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_baseline,4,0.4501714897987455,0.279433641833548,1
+group2_order1_user10,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_baseline,4,0.448228539948585,0.279433641833548,1
+group2_order1_user11,1,Forklift Simulator,complete,0.0,41.14,1,complete_only,game_normalized_baseline,3,0.44552016638296355,0.15998978168201858,1
+group2_order1_user11,2,Medal of Honor,complete,18.700000000000003,14.96,0,complete_only,game_normalized_baseline,3,0.38093226656702867,0.15998978168201858,1
+group2_order1_user12,1,Forklift Simulator,complete,11.22,0.0,0,complete_only,game_normalized_baseline,2,0.6041614750618748,0.2581407403906607,1
+group2_order1_user12,2,Medal of Honor,complete,3.74,0.0,0,complete_only,game_normalized_baseline,2,0.39692526966618646,0.2581407403906607,1
+group2_order1_user13,1,Forklift Simulator,complete,3.74,89.76,1,complete_only,game_normalized_baseline,1,0.4899028855377413,0.24667923186501672,1
+group2_order1_user13,2,Medal of Honor,complete,26.18,22.44,0,complete_only,game_normalized_baseline,1,0.43798993437718686,0.24667923186501672,1
+group2_order1_user14,1,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_baseline,5,0.3632128255501468,0.33594832910679506,1
+group2_order1_user14,2,Medal of Honor,complete,11.22,0.0,0,complete_only,game_normalized_baseline,5,0.435129704315626,0.33594832910679506,1
+group2_order1_user2,1,Forklift Simulator,complete,3.74,41.14,1,complete_only,game_normalized_baseline,4,0.6258652988090555,0.279433641833548,1
+group2_order1_user2,2,Medal of Honor,complete,7.48,37.400000000000006,1,complete_only,game_normalized_baseline,4,0.6143760707270486,0.279433641833548,1
+group2_order1_user3,1,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_baseline,3,0.5127385982948598,0.15998978168201858,1
+group2_order1_user3,2,Medal of Honor,complete,0.0,3.74,0,complete_only,game_normalized_baseline,3,0.5253240592129769,0.15998978168201858,1
+group2_order1_user4,1,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_baseline,2,0.418491440057227,0.2581407403906607,1
+group2_order1_user4,2,Medal of Honor,complete,3.74,22.44,0,complete_only,game_normalized_baseline,2,0.5559977127253484,0.2581407403906607,1
+group2_order1_user5,1,Forklift Simulator,complete,3.74,14.96,0,complete_only,game_normalized_baseline,1,0.5194534109588186,0.24667923186501672,1
+group2_order1_user5,2,Medal of Honor,complete,3.74,26.18,0,complete_only,game_normalized_baseline,1,0.4326553446987217,0.24667923186501672,1
+group2_order1_user6,1,Forklift Simulator,complete,0.0,7.48,0,complete_only,game_normalized_baseline,5,0.5470653453697076,0.33594832910679506,1
+group2_order1_user6,2,Medal of Honor,complete,0.0,3.74,0,complete_only,game_normalized_baseline,5,0.40424185872676494,0.33594832910679506,1
+group2_order1_user7,1,Forklift Simulator,complete,11.22,11.22,0,complete_only,game_normalized_baseline,4,0.5992975643104939,0.279433641833548,1
+group2_order1_user7,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_baseline,4,0.344268578953227,0.279433641833548,1
+group2_order1_user8,1,Forklift Simulator,complete,0.0,14.96,0,complete_only,game_normalized_baseline,3,0.23981456916709537,0.15998978168201858,1
+group2_order1_user8,2,Medal of Honor,complete,3.74,0.0,0,complete_only,game_normalized_baseline,3,0.2858890290949558,0.15998978168201858,1
+group2_order1_user9,1,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_baseline,1,0.4690095936992408,0.24667923186501672,1
+group2_order1_user9,2,Medal of Honor,complete,11.22,22.44,0,complete_only,game_normalized_baseline,1,0.5524800271348848,0.24667923186501672,1
+group2_order2_user0,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_baseline,3,0.6116863597498063,0.15998978168201858,1
+group2_order2_user0,2,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_baseline,3,0.5958383924540389,0.15998978168201858,1
+group2_order2_user1,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_baseline,5,0.64819973224706,0.33594832910679506,1
+group2_order2_user1,2,Forklift Simulator,complete,3.74,7.48,0,complete_only,game_normalized_baseline,5,0.49559232900960853,0.33594832910679506,1
+group2_order2_user10,1,Medal of Honor,complete,0.0,11.22,0,complete_only,game_normalized_baseline,4,0.555770825273016,0.279433641833548,1
+group2_order2_user10,2,Forklift Simulator,complete,3.74,0.0,0,complete_only,game_normalized_baseline,4,0.5080149589618497,0.279433641833548,1
+group2_order2_user11,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_baseline,3,0.1894619582126596,0.15998978168201858,1
+group2_order2_user11,2,Forklift Simulator,complete,11.22,0.0,0,complete_only,game_normalized_baseline,3,0.4844500358070289,0.15998978168201858,1
+group2_order2_user12,1,Medal of Honor,complete,18.700000000000003,18.700000000000003,0,complete_only,game_normalized_baseline,2,0.3138100799814731,0.2581407403906607,1
+group2_order2_user12,2,Forklift Simulator,complete,14.96,29.92,0,complete_only,game_normalized_baseline,2,0.3585854774128822,0.2581407403906607,1
+group2_order2_user13,1,Medal of Honor,complete,7.48,63.580000000000005,1,complete_only,game_normalized_baseline,1,0.5797745224559879,0.24667923186501672,1
+group2_order2_user13,2,Forklift Simulator,complete,29.92,33.660000000000004,1,complete_only,game_normalized_baseline,1,0.37188322432638005,0.24667923186501672,1
+group2_order2_user14,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_baseline,5,0.43970005143489005,0.33594832910679506,1
+group2_order2_user14,2,Forklift Simulator,complete,0.0,3.74,0,complete_only,game_normalized_baseline,5,0.5867504561995959,0.33594832910679506,1
+group2_order2_user2,1,Medal of Honor,complete,0.0,18.700000000000003,0,complete_only,game_normalized_baseline,4,0.42811479394193824,0.279433641833548,1
+group2_order2_user2,2,Forklift Simulator,complete,3.74,29.92,0,complete_only,game_normalized_baseline,4,0.315922439592123,0.279433641833548,1
+group2_order2_user3,1,Medal of Honor,complete,7.48,0.0,0,complete_only,game_normalized_baseline,3,0.4459339923190942,0.15998978168201858,1
+group2_order2_user3,2,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_baseline,3,0.43493096682044985,0.15998978168201858,1
+group2_order2_user4,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_baseline,2,0.36457137561136643,0.2581407403906607,1
+group2_order2_user4,2,Forklift Simulator,complete,11.22,41.14,1,complete_only,game_normalized_baseline,2,0.26825089679587083,0.2581407403906607,1
+group2_order2_user5,1,Medal of Honor,complete,7.48,56.1,1,complete_only,game_normalized_baseline,1,0.6716614650847172,0.24667923186501672,1
+group2_order2_user5,2,Forklift Simulator,complete,26.18,59.84,1,complete_only,game_normalized_baseline,1,0.5472067322148689,0.24667923186501672,1
+group2_order2_user6,1,Medal of Honor,complete,0.0,11.22,0,complete_only,game_normalized_baseline,5,0.4038527934623029,0.33594832910679506,1
+group2_order2_user6,2,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_baseline,5,0.6647122862241824,0.33594832910679506,1
+group2_order2_user7,1,Medal of Honor,complete,7.48,14.96,0,complete_only,game_normalized_baseline,4,0.4263687231026833,0.279433641833548,1
+group2_order2_user7,2,Forklift Simulator,complete,7.48,7.48,0,complete_only,game_normalized_baseline,4,0.5331953153723286,0.279433641833548,1
+group2_order2_user8,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_baseline,2,0.7213176842138123,0.2581407403906607,1
+group2_order2_user8,2,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_baseline,2,0.7202406817234395,0.2581407403906607,1
+group2_order2_user9,1,Medal of Honor,complete,18.700000000000003,33.660000000000004,1,complete_only,game_normalized_baseline,1,0.5572380695521639,0.24667923186501672,1
+group2_order2_user9,2,Forklift Simulator,complete,33.660000000000004,48.620000000000005,1,complete_only,game_normalized_baseline,1,0.6061733070727471,0.24667923186501672,1
+group1_order1_user0,1,Cooking Simulator,complete,3.74,26.18,0,complete_only,game_normalized_rotation,5,0.47781251448819534,0.2601179038161358,1
+group1_order1_user0,2,Beat Saber,complete,11.22,11.22,0,complete_only,game_normalized_rotation,5,0.3904033851496169,0.2601179038161358,1
+group1_order1_user1,1,Cooking Simulator,complete,11.22,11.22,0,complete_only,game_normalized_rotation,4,0.3410231029596004,0.22433576596363278,1
+group1_order1_user1,2,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_rotation,4,0.2807786418118131,0.22433576596363278,1
+group1_order1_user10,1,Cooking Simulator,complete,0.0,33.660000000000004,1,complete_only,game_normalized_rotation,3,0.2379939521763071,0.2926648116681544,0
+group1_order1_user10,2,Beat Saber,complete,11.22,0.0,0,complete_only,game_normalized_rotation,3,0.7323499215881079,0.2926648116681544,1
+group1_order1_user11,1,Cooking Simulator,complete,0.0,11.22,0,complete_only,game_normalized_rotation,2,0.4309050163479845,0.17026465772022975,1
+group1_order1_user11,2,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_rotation,2,0.6293478512538838,0.17026465772022975,1
+group1_order1_user12,1,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_rotation,1,0.41715560870087437,0.1410613131535033,1
+group1_order1_user12,2,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_rotation,1,0.475204344388041,0.1410613131535033,1
+group1_order1_user13,1,Cooking Simulator,complete,0.0,22.44,0,complete_only,game_normalized_rotation,5,0.4973175162144946,0.2601179038161358,1
+group1_order1_user13,2,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_rotation,5,0.5419145431527557,0.2601179038161358,1
+group1_order1_user14,1,Cooking Simulator,complete,11.22,33.660000000000004,1,complete_only,game_normalized_rotation,4,0.5738718963250464,0.22433576596363278,1
+group1_order1_user14,2,Beat Saber,complete,33.660000000000004,11.22,0,complete_only,game_normalized_rotation,4,0.6613154016529302,0.22433576596363278,1
+group1_order1_user2,1,Cooking Simulator,complete,0.0,33.660000000000004,1,complete_only,game_normalized_rotation,3,0.3633783659259545,0.2926648116681544,1
+group1_order1_user2,2,Beat Saber,complete,11.22,18.700000000000003,0,complete_only,game_normalized_rotation,3,0.29860278365916,0.2926648116681544,1
+group1_order1_user3,1,Cooking Simulator,complete,0.0,7.48,0,complete_only,game_normalized_rotation,2,0.3765225981670781,0.17026465772022975,1
+group1_order1_user3,2,Beat Saber,complete,3.74,0.0,0,complete_only,game_normalized_rotation,2,0.3073601176940181,0.17026465772022975,1
+group1_order1_user4,1,Cooking Simulator,complete,0.0,37.400000000000006,1,complete_only,game_normalized_rotation,1,0.63571121046902,0.1410613131535033,1
+group1_order1_user4,2,Beat Saber,complete,41.14,0.0,0,complete_only,game_normalized_rotation,1,0.6142671865750442,0.1410613131535033,1
+group1_order1_user5,1,Cooking Simulator,complete,11.22,18.700000000000003,0,complete_only,game_normalized_rotation,5,0.4164493350664748,0.2601179038161358,1
+group1_order1_user5,2,Beat Saber,complete,11.22,26.18,0,complete_only,game_normalized_rotation,5,0.1888020242810134,0.2601179038161358,0
+group1_order1_user6,1,Cooking Simulator,complete,0.0,56.1,1,complete_only,game_normalized_rotation,4,0.651225590931162,0.22433576596363278,1
+group1_order1_user6,2,Beat Saber,complete,29.92,7.48,0,complete_only,game_normalized_rotation,4,0.37563737281570064,0.22433576596363278,1
+group1_order1_user7,1,Cooking Simulator,complete,3.74,14.96,0,complete_only,game_normalized_rotation,3,0.1741781540491963,0.2926648116681544,0
+group1_order1_user7,2,Beat Saber,complete,11.22,11.22,0,complete_only,game_normalized_rotation,3,0.5849263487555136,0.2926648116681544,1
+group1_order1_user8,1,Cooking Simulator,complete,0.0,29.92,0,complete_only,game_normalized_rotation,2,0.44093450200375933,0.17026465772022975,1
+group1_order1_user8,2,Beat Saber,complete,11.22,3.74,0,complete_only,game_normalized_rotation,2,0.16804206232587615,0.17026465772022975,0
+group1_order1_user9,1,Cooking Simulator,complete,0.0,67.32000000000001,1,complete_only,game_normalized_rotation,1,0.5833310873997427,0.1410613131535033,1
+group1_order1_user9,2,Beat Saber,complete,29.92,22.44,0,complete_only,game_normalized_rotation,1,0.610394194002374,0.1410613131535033,1
+group1_order2_user0,1,Beat Saber,complete,3.74,3.74,0,complete_only,game_normalized_rotation,5,0.5608213078581121,0.2601179038161358,1
+group1_order2_user0,2,Cooking Simulator,complete,0.0,7.48,0,complete_only,game_normalized_rotation,5,0.5264888712285261,0.2601179038161358,1
+group1_order2_user1,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_rotation,4,0.35747000181031985,0.22433576596363278,1
+group1_order2_user1,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_rotation,4,0.5980667876079735,0.22433576596363278,1
+group1_order2_user10,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_rotation,3,0.8668035270720617,0.2926648116681544,1
+group1_order2_user10,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_rotation,3,0.33398356447458355,0.2926648116681544,1
+group1_order2_user11,1,Beat Saber,complete,0.0,7.48,0,complete_only,game_normalized_rotation,2,0.5277090940138044,0.17026465772022975,1
+group1_order2_user11,2,Cooking Simulator,complete,3.74,0.0,0,complete_only,game_normalized_rotation,2,0.5390200842491214,0.17026465772022975,1
+group1_order2_user12,1,Beat Saber,complete,0.0,26.18,0,complete_only,game_normalized_rotation,1,0.2589376681430058,0.1410613131535033,1
+group1_order2_user12,2,Cooking Simulator,complete,0.0,48.620000000000005,1,complete_only,game_normalized_rotation,1,0.4558798696774183,0.1410613131535033,1
+group1_order2_user13,1,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_rotation,5,0.31553409831060225,0.2601179038161358,1
+group1_order2_user13,2,Cooking Simulator,complete,3.74,18.700000000000003,0,complete_only,game_normalized_rotation,5,0.2745670174737076,0.2601179038161358,1
+group1_order2_user14,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_rotation,4,0.2790825044575927,0.22433576596363278,1
+group1_order2_user14,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_rotation,4,0.5686020137640099,0.22433576596363278,1
+group1_order2_user2,1,Beat Saber,complete,11.22,3.74,0,complete_only,game_normalized_rotation,3,0.9145471248728289,0.2926648116681544,1
+group1_order2_user2,2,Cooking Simulator,complete,0.0,108.46,1,complete_only,game_normalized_rotation,3,0.571114695048023,0.2926648116681544,1
+group1_order2_user3,1,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_rotation,2,0.4788106205591207,0.17026465772022975,1
+group1_order2_user3,2,Cooking Simulator,complete,0.0,44.88,1,complete_only,game_normalized_rotation,2,0.29207760026915447,0.17026465772022975,1
+group1_order2_user4,1,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_rotation,1,0.4556383009558231,0.1410613131535033,1
+group1_order2_user4,2,Cooking Simulator,complete,7.48,11.22,0,complete_only,game_normalized_rotation,1,0.6123055433335631,0.1410613131535033,1
+group1_order2_user5,1,Beat Saber,complete,3.74,3.74,0,complete_only,game_normalized_rotation,5,0.20987231304507617,0.2601179038161358,0
+group1_order2_user5,2,Cooking Simulator,complete,3.74,108.46,1,complete_only,game_normalized_rotation,5,0.37730258439475073,0.2601179038161358,1
+group1_order2_user6,1,Beat Saber,complete,0.0,3.74,0,complete_only,game_normalized_rotation,4,0.48403697597922646,0.22433576596363278,1
+group1_order2_user6,2,Cooking Simulator,complete,0.0,3.74,0,complete_only,game_normalized_rotation,4,0.5915599730912159,0.22433576596363278,1
+group1_order2_user7,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_rotation,3,0.5432747607279915,0.2926648116681544,1
+group1_order2_user7,2,Cooking Simulator,complete,0.0,3.74,0,complete_only,game_normalized_rotation,3,0.21239756399793325,0.2926648116681544,0
+group1_order2_user8,1,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_rotation,5,0.5610809838151053,0.2601179038161358,1
+group1_order2_user8,2,Cooking Simulator,complete,3.74,11.22,0,complete_only,game_normalized_rotation,5,0.7254513119558965,0.2601179038161358,1
+group1_order2_user9,1,Beat Saber,complete,0.0,3.74,0,complete_only,game_normalized_rotation,1,0.3968589860754704,0.1410613131535033,1
+group1_order2_user9,2,Cooking Simulator,complete,0.0,14.96,0,complete_only,game_normalized_rotation,1,0.6240352477012072,0.1410613131535033,1
+group2_order1_user0,1,Forklift Simulator,complete,18.700000000000003,29.92,0,complete_only,game_normalized_rotation,2,0.19566402440822878,0.17026465772022975,1
+group2_order1_user0,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_rotation,2,0.409644148514229,0.17026465772022975,1
+group2_order1_user1,1,Forklift Simulator,complete,3.74,37.400000000000006,1,complete_only,game_normalized_rotation,2,0.18483764882009776,0.17026465772022975,1
+group2_order1_user1,2,Medal of Honor,complete,18.700000000000003,29.92,0,complete_only,game_normalized_rotation,2,0.20884259837098687,0.17026465772022975,1
+group2_order1_user10,1,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_rotation,4,0.3898819940144438,0.22433576596363278,1
+group2_order1_user10,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_rotation,4,0.5019890707206318,0.22433576596363278,1
+group2_order1_user11,1,Forklift Simulator,complete,0.0,41.14,1,complete_only,game_normalized_rotation,3,0.3717056044184081,0.2926648116681544,1
+group2_order1_user11,2,Medal of Honor,complete,18.700000000000003,14.96,0,complete_only,game_normalized_rotation,3,0.255328739190876,0.2926648116681544,0
+group2_order1_user12,1,Forklift Simulator,complete,11.22,0.0,0,complete_only,game_normalized_rotation,2,0.5517175181579286,0.17026465772022975,1
+group2_order1_user12,2,Medal of Honor,complete,3.74,0.0,0,complete_only,game_normalized_rotation,2,0.26456226275034456,0.17026465772022975,1
+group2_order1_user13,1,Forklift Simulator,complete,3.74,89.76,1,complete_only,game_normalized_rotation,1,0.41765284361677524,0.1410613131535033,1
+group2_order1_user13,2,Medal of Honor,complete,26.18,22.44,0,complete_only,game_normalized_rotation,1,0.48147337150141484,0.1410613131535033,1
+group2_order1_user14,1,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_rotation,5,0.30851570410645524,0.2601179038161358,1
+group2_order1_user14,2,Medal of Honor,complete,11.22,0.0,0,complete_only,game_normalized_rotation,5,0.5647244683188759,0.2601179038161358,1
+group2_order1_user2,1,Forklift Simulator,complete,3.74,41.14,1,complete_only,game_normalized_rotation,4,0.6425789422860981,0.22433576596363278,1
+group2_order1_user2,2,Medal of Honor,complete,7.48,37.400000000000006,1,complete_only,game_normalized_rotation,4,0.5218305955675228,0.22433576596363278,1
+group2_order1_user3,1,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_rotation,3,0.43374940987724353,0.2926648116681544,1
+group2_order1_user3,2,Medal of Honor,complete,0.0,3.74,0,complete_only,game_normalized_rotation,3,0.4191025409057589,0.2926648116681544,1
+group2_order1_user4,1,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_rotation,2,0.4127733656643586,0.17026465772022975,1
+group2_order1_user4,2,Medal of Honor,complete,3.74,22.44,0,complete_only,game_normalized_rotation,2,0.6048834352299705,0.17026465772022975,1
+group2_order1_user5,1,Forklift Simulator,complete,3.74,14.96,0,complete_only,game_normalized_rotation,1,0.5394838302149481,0.1410613131535033,1
+group2_order1_user5,2,Medal of Honor,complete,3.74,26.18,0,complete_only,game_normalized_rotation,1,0.5035596672825322,0.1410613131535033,1
+group2_order1_user6,1,Forklift Simulator,complete,0.0,7.48,0,complete_only,game_normalized_rotation,5,0.4694181708140731,0.2601179038161358,1
+group2_order1_user6,2,Medal of Honor,complete,0.0,3.74,0,complete_only,game_normalized_rotation,5,0.426810768312443,0.2601179038161358,1
+group2_order1_user7,1,Forklift Simulator,complete,11.22,11.22,0,complete_only,game_normalized_rotation,4,0.5373741647637031,0.22433576596363278,1
+group2_order1_user7,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_rotation,4,0.17961224109875656,0.22433576596363278,0
+group2_order1_user8,1,Forklift Simulator,complete,0.0,14.96,0,complete_only,game_normalized_rotation,3,0.16784702141306104,0.2926648116681544,0
+group2_order1_user8,2,Medal of Honor,complete,3.74,0.0,0,complete_only,game_normalized_rotation,3,0.17932456862386473,0.2926648116681544,0
+group2_order1_user9,1,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_rotation,1,0.44568091420115613,0.1410613131535033,1
+group2_order1_user9,2,Medal of Honor,complete,11.22,22.44,0,complete_only,game_normalized_rotation,1,0.5729254648022729,0.1410613131535033,1
+group2_order2_user0,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_rotation,3,0.5461284422949945,0.2926648116681544,1
+group2_order2_user0,2,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_rotation,3,0.5301000093914561,0.2926648116681544,1
+group2_order2_user1,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_rotation,5,0.6315411636955591,0.2601179038161358,1
+group2_order2_user1,2,Forklift Simulator,complete,3.74,7.48,0,complete_only,game_normalized_rotation,5,0.58785453001513,0.2601179038161358,1
+group2_order2_user10,1,Medal of Honor,complete,0.0,11.22,0,complete_only,game_normalized_rotation,4,0.4551207463219248,0.22433576596363278,1
+group2_order2_user10,2,Forklift Simulator,complete,3.74,0.0,0,complete_only,game_normalized_rotation,4,0.45602834738138087,0.22433576596363278,1
+group2_order2_user11,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_rotation,3,0.20190264670124278,0.2926648116681544,0
+group2_order2_user11,2,Forklift Simulator,complete,11.22,0.0,0,complete_only,game_normalized_rotation,3,0.3809324154615401,0.2926648116681544,1
+group2_order2_user12,1,Medal of Honor,complete,18.700000000000003,18.700000000000003,0,complete_only,game_normalized_rotation,2,0.24745931895230083,0.17026465772022975,1
+group2_order2_user12,2,Forklift Simulator,complete,14.96,29.92,0,complete_only,game_normalized_rotation,2,0.3708850627027151,0.17026465772022975,1
+group2_order2_user13,1,Medal of Honor,complete,7.48,63.580000000000005,1,complete_only,game_normalized_rotation,1,0.5784823504620193,0.1410613131535033,1
+group2_order2_user13,2,Forklift Simulator,complete,29.92,33.660000000000004,1,complete_only,game_normalized_rotation,1,0.8357116413466311,0.1410613131535033,1
+group2_order2_user14,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_rotation,5,0.5089045345614317,0.2601179038161358,1
+group2_order2_user14,2,Forklift Simulator,complete,0.0,3.74,0,complete_only,game_normalized_rotation,5,0.5922101634789638,0.2601179038161358,1
+group2_order2_user2,1,Medal of Honor,complete,0.0,18.700000000000003,0,complete_only,game_normalized_rotation,4,0.40221877892677066,0.22433576596363278,1
+group2_order2_user2,2,Forklift Simulator,complete,3.74,29.92,0,complete_only,game_normalized_rotation,4,0.3081698919810783,0.22433576596363278,1
+group2_order2_user3,1,Medal of Honor,complete,7.48,0.0,0,complete_only,game_normalized_rotation,3,0.3111139327510409,0.2926648116681544,1
+group2_order2_user3,2,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_rotation,3,0.35334677103783757,0.2926648116681544,1
+group2_order2_user4,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_rotation,2,0.21580302787736846,0.17026465772022975,1
+group2_order2_user4,2,Forklift Simulator,complete,11.22,41.14,1,complete_only,game_normalized_rotation,2,0.41507857786359775,0.17026465772022975,1
+group2_order2_user5,1,Medal of Honor,complete,7.48,56.1,1,complete_only,game_normalized_rotation,1,0.6779318514897693,0.1410613131535033,1
+group2_order2_user5,2,Forklift Simulator,complete,26.18,59.84,1,complete_only,game_normalized_rotation,1,0.5099778561966876,0.1410613131535033,1
+group2_order2_user6,1,Medal of Honor,complete,0.0,11.22,0,complete_only,game_normalized_rotation,5,0.24334900708553578,0.2601179038161358,0
+group2_order2_user6,2,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_rotation,5,0.6557861595915864,0.2601179038161358,1
+group2_order2_user7,1,Medal of Honor,complete,7.48,14.96,0,complete_only,game_normalized_rotation,4,0.5623679050709702,0.22433576596363278,1
+group2_order2_user7,2,Forklift Simulator,complete,7.48,7.48,0,complete_only,game_normalized_rotation,4,0.49463440989556046,0.22433576596363278,1
+group2_order2_user8,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_rotation,2,0.7425832984876313,0.17026465772022975,1
+group2_order2_user8,2,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_rotation,2,0.6663686161086465,0.17026465772022975,1
+group2_order2_user9,1,Medal of Honor,complete,18.700000000000003,33.660000000000004,1,complete_only,game_normalized_rotation,1,0.5798711172598797,0.1410613131535033,1
+group2_order2_user9,2,Forklift Simulator,complete,33.660000000000004,48.620000000000005,1,complete_only,game_normalized_rotation,1,0.556939475830104,0.1410613131535033,1
+group1_order1_user0,1,Cooking Simulator,complete,3.74,26.18,0,complete_only,game_normalized_context,5,0.5567082856851782,0.32289616188349046,1
+group1_order1_user0,2,Beat Saber,complete,11.22,11.22,0,complete_only,game_normalized_context,5,0.1938754276290715,0.32289616188349046,0
+group1_order1_user1,1,Cooking Simulator,complete,11.22,11.22,0,complete_only,game_normalized_context,4,0.6034219050257917,0.20554513076335637,1
+group1_order1_user1,2,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_context,4,0.2084421924397087,0.20554513076335637,1
+group1_order1_user10,1,Cooking Simulator,complete,0.0,33.660000000000004,1,complete_only,game_normalized_context,3,0.29203402434376075,0.2792376569017212,1
+group1_order1_user10,2,Beat Saber,complete,11.22,0.0,0,complete_only,game_normalized_context,3,0.640969794580896,0.2792376569017212,1
+group1_order1_user11,1,Cooking Simulator,complete,0.0,11.22,0,complete_only,game_normalized_context,2,0.6159548695773293,0.19013487964029704,1
+group1_order1_user11,2,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_context,2,0.4311952959304921,0.19013487964029704,1
+group1_order1_user12,1,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_context,1,0.5538466058147606,0.13473655917141905,1
+group1_order1_user12,2,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_context,1,0.30524764029904466,0.13473655917141905,1
+group1_order1_user13,1,Cooking Simulator,complete,0.0,22.44,0,complete_only,game_normalized_context,5,0.658715213161207,0.32289616188349046,1
+group1_order1_user13,2,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_context,5,0.39031224913159585,0.32289616188349046,1
+group1_order1_user14,1,Cooking Simulator,complete,11.22,33.660000000000004,1,complete_only,game_normalized_context,4,0.653412121330432,0.20554513076335637,1
+group1_order1_user14,2,Beat Saber,complete,33.660000000000004,11.22,0,complete_only,game_normalized_context,4,0.6072599555180405,0.20554513076335637,1
+group1_order1_user2,1,Cooking Simulator,complete,0.0,33.660000000000004,1,complete_only,game_normalized_context,3,0.39071425506238344,0.2792376569017212,1
+group1_order1_user2,2,Beat Saber,complete,11.22,18.700000000000003,0,complete_only,game_normalized_context,3,0.22430046883126858,0.2792376569017212,0
+group1_order1_user3,1,Cooking Simulator,complete,0.0,7.48,0,complete_only,game_normalized_context,2,0.5151612448990961,0.19013487964029704,1
+group1_order1_user3,2,Beat Saber,complete,3.74,0.0,0,complete_only,game_normalized_context,2,0.16740455701540818,0.19013487964029704,0
+group1_order1_user4,1,Cooking Simulator,complete,0.0,37.400000000000006,1,complete_only,game_normalized_context,1,0.7021592127743321,0.13473655917141905,1
+group1_order1_user4,2,Beat Saber,complete,41.14,0.0,0,complete_only,game_normalized_context,1,0.22334533828017938,0.13473655917141905,1
+group1_order1_user5,1,Cooking Simulator,complete,11.22,18.700000000000003,0,complete_only,game_normalized_context,5,0.5977122987791113,0.32289616188349046,1
+group1_order1_user5,2,Beat Saber,complete,11.22,26.18,0,complete_only,game_normalized_context,5,0.12603088344557206,0.32289616188349046,0
+group1_order1_user6,1,Cooking Simulator,complete,0.0,56.1,1,complete_only,game_normalized_context,4,0.6771513278879318,0.20554513076335637,1
+group1_order1_user6,2,Beat Saber,complete,29.92,7.48,0,complete_only,game_normalized_context,4,0.2708988038532504,0.20554513076335637,1
+group1_order1_user7,1,Cooking Simulator,complete,3.74,14.96,0,complete_only,game_normalized_context,3,0.18621716994827706,0.2792376569017212,0
+group1_order1_user7,2,Beat Saber,complete,11.22,11.22,0,complete_only,game_normalized_context,3,0.36112212471681,0.2792376569017212,1
+group1_order1_user8,1,Cooking Simulator,complete,0.0,29.92,0,complete_only,game_normalized_context,2,0.5671619253355344,0.19013487964029704,1
+group1_order1_user8,2,Beat Saber,complete,11.22,3.74,0,complete_only,game_normalized_context,2,0.09833749439225722,0.19013487964029704,0
+group1_order1_user9,1,Cooking Simulator,complete,0.0,67.32000000000001,1,complete_only,game_normalized_context,1,0.7762481628707607,0.13473655917141905,1
+group1_order1_user9,2,Beat Saber,complete,29.92,22.44,0,complete_only,game_normalized_context,1,0.35908516131581913,0.13473655917141905,1
+group1_order2_user0,1,Beat Saber,complete,3.74,3.74,0,complete_only,game_normalized_context,5,0.5491854334830307,0.32289616188349046,1
+group1_order2_user0,2,Cooking Simulator,complete,0.0,7.48,0,complete_only,game_normalized_context,5,0.6662928127492653,0.32289616188349046,1
+group1_order2_user1,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_context,4,0.2489653825468656,0.20554513076335637,1
+group1_order2_user1,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_context,4,0.6013609874757,0.20554513076335637,1
+group1_order2_user10,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_context,3,0.7849048805538806,0.2792376569017212,1
+group1_order2_user10,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_context,3,0.4186257844309913,0.2792376569017212,1
+group1_order2_user11,1,Beat Saber,complete,0.0,7.48,0,complete_only,game_normalized_context,2,0.4679804777284676,0.19013487964029704,1
+group1_order2_user11,2,Cooking Simulator,complete,3.74,0.0,0,complete_only,game_normalized_context,2,0.5902639997937642,0.19013487964029704,1
+group1_order2_user12,1,Beat Saber,complete,0.0,26.18,0,complete_only,game_normalized_context,1,0.14913505223607082,0.13473655917141905,1
+group1_order2_user12,2,Cooking Simulator,complete,0.0,48.620000000000005,1,complete_only,game_normalized_context,1,0.45830719444634693,0.13473655917141905,1
+group1_order2_user13,1,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_context,5,0.2453279767290925,0.32289616188349046,0
+group1_order2_user13,2,Cooking Simulator,complete,3.74,18.700000000000003,0,complete_only,game_normalized_context,5,0.2789157522810406,0.32289616188349046,0
+group1_order2_user14,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_context,4,0.18827609352668637,0.20554513076335637,0
+group1_order2_user14,2,Cooking Simulator,complete,0.0,0.0,0,complete_only,game_normalized_context,4,0.6063308447340908,0.20554513076335637,1
+group1_order2_user2,1,Beat Saber,complete,11.22,3.74,0,complete_only,game_normalized_context,3,0.8310336661437775,0.2792376569017212,1
+group1_order2_user2,2,Cooking Simulator,complete,0.0,108.46,1,complete_only,game_normalized_context,3,0.5740610206622949,0.2792376569017212,1
+group1_order2_user3,1,Beat Saber,complete,0.0,14.96,0,complete_only,game_normalized_context,2,0.21313661280355278,0.19013487964029704,1
+group1_order2_user3,2,Cooking Simulator,complete,0.0,44.88,1,complete_only,game_normalized_context,2,0.23128669786761238,0.19013487964029704,1
+group1_order2_user4,1,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_context,1,0.3049809567642947,0.13473655917141905,1
+group1_order2_user4,2,Cooking Simulator,complete,7.48,11.22,0,complete_only,game_normalized_context,1,0.6384717875683767,0.13473655917141905,1
+group1_order2_user5,1,Beat Saber,complete,3.74,3.74,0,complete_only,game_normalized_context,5,0.11964546038852643,0.32289616188349046,0
+group1_order2_user5,2,Cooking Simulator,complete,3.74,108.46,1,complete_only,game_normalized_context,5,0.34704019654714063,0.32289616188349046,1
+group1_order2_user6,1,Beat Saber,complete,0.0,3.74,0,complete_only,game_normalized_context,4,0.287129811195894,0.20554513076335637,1
+group1_order2_user6,2,Cooking Simulator,complete,0.0,3.74,0,complete_only,game_normalized_context,4,0.5380975258222084,0.20554513076335637,1
+group1_order2_user7,1,Beat Saber,complete,0.0,0.0,0,complete_only,game_normalized_context,3,0.48097352051777015,0.2792376569017212,1
+group1_order2_user7,2,Cooking Simulator,complete,0.0,3.74,0,complete_only,game_normalized_context,3,0.2946680616761274,0.2792376569017212,1
+group1_order2_user8,1,Beat Saber,complete,3.74,7.48,0,complete_only,game_normalized_context,5,0.48377351616653624,0.32289616188349046,1
+group1_order2_user8,2,Cooking Simulator,complete,3.74,11.22,0,complete_only,game_normalized_context,5,0.7577261778523726,0.32289616188349046,1
+group1_order2_user9,1,Beat Saber,complete,0.0,3.74,0,complete_only,game_normalized_context,1,0.3690818729993447,0.13473655917141905,1
+group1_order2_user9,2,Cooking Simulator,complete,0.0,14.96,0,complete_only,game_normalized_context,1,0.7267747312116221,0.13473655917141905,1
+group2_order1_user0,1,Forklift Simulator,complete,18.700000000000003,29.92,0,complete_only,game_normalized_context,2,0.27850917688668203,0.19013487964029704,1
+group2_order1_user0,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_context,2,0.262642365163672,0.19013487964029704,1
+group2_order1_user1,1,Forklift Simulator,complete,3.74,37.400000000000006,1,complete_only,game_normalized_context,2,0.26928725457949704,0.19013487964029704,1
+group2_order1_user1,2,Medal of Honor,complete,18.700000000000003,29.92,0,complete_only,game_normalized_context,2,0.23086225770700694,0.19013487964029704,1
+group2_order1_user10,1,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_context,4,0.5623920613062937,0.20554513076335637,1
+group2_order1_user10,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_context,4,0.4902118173229731,0.20554513076335637,1
+group2_order1_user11,1,Forklift Simulator,complete,0.0,41.14,1,complete_only,game_normalized_context,3,0.34717182786042916,0.2792376569017212,1
+group2_order1_user11,2,Medal of Honor,complete,18.700000000000003,14.96,0,complete_only,game_normalized_context,3,0.19071364138691269,0.2792376569017212,0
+group2_order1_user12,1,Forklift Simulator,complete,11.22,0.0,0,complete_only,game_normalized_context,2,0.6534433088729295,0.19013487964029704,1
+group2_order1_user12,2,Medal of Honor,complete,3.74,0.0,0,complete_only,game_normalized_context,2,0.24487983345205735,0.19013487964029704,1
+group2_order1_user13,1,Forklift Simulator,complete,3.74,89.76,1,complete_only,game_normalized_context,1,0.4810180164302646,0.13473655917141905,1
+group2_order1_user13,2,Medal of Honor,complete,26.18,22.44,0,complete_only,game_normalized_context,1,0.23524859315856736,0.13473655917141905,1
+group2_order1_user14,1,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_context,5,0.23488512395529182,0.32289616188349046,0
+group2_order1_user14,2,Medal of Honor,complete,11.22,0.0,0,complete_only,game_normalized_context,5,0.2998729757570084,0.32289616188349046,0
+group2_order1_user2,1,Forklift Simulator,complete,3.74,41.14,1,complete_only,game_normalized_context,4,0.6872934083163132,0.20554513076335637,1
+group2_order1_user2,2,Medal of Honor,complete,7.48,37.400000000000006,1,complete_only,game_normalized_context,4,0.40678685486991406,0.20554513076335637,1
+group2_order1_user3,1,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_context,3,0.39776234413351125,0.2792376569017212,1
+group2_order1_user3,2,Medal of Honor,complete,0.0,3.74,0,complete_only,game_normalized_context,3,0.33868383741440383,0.2792376569017212,1
+group2_order1_user4,1,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_context,2,0.46479058407351725,0.19013487964029704,1
+group2_order1_user4,2,Medal of Honor,complete,3.74,22.44,0,complete_only,game_normalized_context,2,0.4402763300954126,0.19013487964029704,1
+group2_order1_user5,1,Forklift Simulator,complete,3.74,14.96,0,complete_only,game_normalized_context,1,0.6592859061620607,0.13473655917141905,1
+group2_order1_user5,2,Medal of Honor,complete,3.74,26.18,0,complete_only,game_normalized_context,1,0.38817529067566847,0.13473655917141905,1
+group2_order1_user6,1,Forklift Simulator,complete,0.0,7.48,0,complete_only,game_normalized_context,5,0.5063507697592179,0.32289616188349046,1
+group2_order1_user6,2,Medal of Honor,complete,0.0,3.74,0,complete_only,game_normalized_context,5,0.30588785334307894,0.32289616188349046,0
+group2_order1_user7,1,Forklift Simulator,complete,11.22,11.22,0,complete_only,game_normalized_context,4,0.6998216661073016,0.20554513076335637,1
+group2_order1_user7,2,Medal of Honor,complete,7.48,18.700000000000003,0,complete_only,game_normalized_context,4,0.14948082087018214,0.20554513076335637,0
+group2_order1_user8,1,Forklift Simulator,complete,0.0,14.96,0,complete_only,game_normalized_context,3,0.2133697110167392,0.2792376569017212,0
+group2_order1_user8,2,Medal of Honor,complete,3.74,0.0,0,complete_only,game_normalized_context,3,0.16304260409264185,0.2792376569017212,0
+group2_order1_user9,1,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_context,1,0.45493685494418606,0.13473655917141905,1
+group2_order1_user9,2,Medal of Honor,complete,11.22,22.44,0,complete_only,game_normalized_context,1,0.46242265568206353,0.13473655917141905,1
+group2_order2_user0,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_context,3,0.43513381382290517,0.2792376569017212,1
+group2_order2_user0,2,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_context,3,0.47265011561280224,0.2792376569017212,1
+group2_order2_user1,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_context,5,0.5633448143839465,0.32289616188349046,1
+group2_order2_user1,2,Forklift Simulator,complete,3.74,7.48,0,complete_only,game_normalized_context,5,0.5770366691741879,0.32289616188349046,1
+group2_order2_user10,1,Medal of Honor,complete,0.0,11.22,0,complete_only,game_normalized_context,4,0.3138401099151048,0.20554513076335637,1
+group2_order2_user10,2,Forklift Simulator,complete,3.74,0.0,0,complete_only,game_normalized_context,4,0.35037416367124036,0.20554513076335637,1
+group2_order2_user11,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_context,3,0.12437840425232462,0.2792376569017212,0
+group2_order2_user11,2,Forklift Simulator,complete,11.22,0.0,0,complete_only,game_normalized_context,3,0.39667314677555604,0.2792376569017212,1
+group2_order2_user12,1,Medal of Honor,complete,18.700000000000003,18.700000000000003,0,complete_only,game_normalized_context,2,0.32552068121721445,0.19013487964029704,1
+group2_order2_user12,2,Forklift Simulator,complete,14.96,29.92,0,complete_only,game_normalized_context,2,0.3953353885696683,0.19013487964029704,1
+group2_order2_user13,1,Medal of Honor,complete,7.48,63.580000000000005,1,complete_only,game_normalized_context,1,0.595926620226855,0.13473655917141905,1
+group2_order2_user13,2,Forklift Simulator,complete,29.92,33.660000000000004,1,complete_only,game_normalized_context,1,0.6384901967269346,0.13473655917141905,1
+group2_order2_user14,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_context,5,0.4845304703215099,0.32289616188349046,1
+group2_order2_user14,2,Forklift Simulator,complete,0.0,3.74,0,complete_only,game_normalized_context,5,0.5699431436668795,0.32289616188349046,1
+group2_order2_user2,1,Medal of Honor,complete,0.0,18.700000000000003,0,complete_only,game_normalized_context,4,0.23122219534268373,0.20554513076335637,1
+group2_order2_user2,2,Forklift Simulator,complete,3.74,29.92,0,complete_only,game_normalized_context,4,0.25978037828963696,0.20554513076335637,1
+group2_order2_user3,1,Medal of Honor,complete,7.48,0.0,0,complete_only,game_normalized_context,3,0.3357445453195502,0.2792376569017212,1
+group2_order2_user3,2,Forklift Simulator,complete,7.48,11.22,0,complete_only,game_normalized_context,3,0.4488522032530987,0.2792376569017212,1
+group2_order2_user4,1,Medal of Honor,complete,0.0,26.18,0,complete_only,game_normalized_context,2,0.24271272218619455,0.19013487964029704,1
+group2_order2_user4,2,Forklift Simulator,complete,11.22,41.14,1,complete_only,game_normalized_context,2,0.4252674299702158,0.19013487964029704,1
+group2_order2_user5,1,Medal of Honor,complete,7.48,56.1,1,complete_only,game_normalized_context,1,0.6266061312692378,0.13473655917141905,1
+group2_order2_user5,2,Forklift Simulator,complete,26.18,59.84,1,complete_only,game_normalized_context,1,0.3343819128129124,0.13473655917141905,1
+group2_order2_user6,1,Medal of Honor,complete,0.0,11.22,0,complete_only,game_normalized_context,5,0.23129253068459915,0.32289616188349046,0
+group2_order2_user6,2,Forklift Simulator,complete,0.0,18.700000000000003,0,complete_only,game_normalized_context,5,0.652449078449307,0.32289616188349046,1
+group2_order2_user7,1,Medal of Honor,complete,7.48,14.96,0,complete_only,game_normalized_context,4,0.5186628222348638,0.20554513076335637,1
+group2_order2_user7,2,Forklift Simulator,complete,7.48,7.48,0,complete_only,game_normalized_context,4,0.5091562128565034,0.20554513076335637,1
+group2_order2_user8,1,Medal of Honor,complete,0.0,0.0,0,complete_only,game_normalized_context,2,0.7146260765629503,0.19013487964029704,1
+group2_order2_user8,2,Forklift Simulator,complete,0.0,0.0,0,complete_only,game_normalized_context,2,0.5676469677714,0.19013487964029704,1
+group2_order2_user9,1,Medal of Honor,complete,18.700000000000003,33.660000000000004,1,complete_only,game_normalized_context,1,0.5871037798705797,0.13473655917141905,1
+group2_order2_user9,2,Forklift Simulator,complete,33.660000000000004,48.620000000000005,1,complete_only,game_normalized_context,1,0.5230755154225303,0.13473655917141905,1
+group1_order1_user0,1,Cooking Simulator,complete,3.74,26.18,0,expanded,game_normalized_baseline,3,0.5505418660312817,0.3193798649454068,1
+group1_order1_user0,2,Beat Saber,complete,11.22,11.22,0,expanded,game_normalized_baseline,3,0.5712119546060087,0.3193798649454068,1
+group1_order1_user1,1,Cooking Simulator,complete,11.22,11.22,0,expanded,game_normalized_baseline,1,0.48974574675212545,0.3834216982620685,1
+group1_order1_user1,2,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_baseline,1,0.5109618486807018,0.3834216982620685,1
+group1_order1_user10,1,Cooking Simulator,complete,0.0,33.660000000000004,1,expanded,game_normalized_baseline,2,0.5057867532954639,0.25518611437161265,1
+group1_order1_user10,2,Beat Saber,complete,11.22,0.0,0,expanded,game_normalized_baseline,2,0.5656587677497057,0.25518611437161265,1
+group1_order1_user11,1,Cooking Simulator,complete,0.0,11.22,0,expanded,game_normalized_baseline,3,0.47278378739436244,0.3193798649454068,1
+group1_order1_user11,2,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_baseline,3,0.5507158262271706,0.3193798649454068,1
+group1_order1_user12,1,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_baseline,4,0.40378322390110866,0.31011494176910065,1
+group1_order1_user12,2,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_baseline,4,0.6378921823974749,0.31011494176910065,1
+group1_order1_user13,1,Cooking Simulator,complete,0.0,22.44,0,expanded,game_normalized_baseline,5,0.5724658170810755,0.2918534684419909,1
+group1_order1_user13,2,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_baseline,5,0.5935729448127172,0.2918534684419909,1
+group1_order1_user14,1,Cooking Simulator,complete,11.22,33.660000000000004,1,expanded,game_normalized_baseline,1,0.6346929713701819,0.3834216982620685,1
+group1_order1_user14,2,Beat Saber,complete,33.660000000000004,11.22,0,expanded,game_normalized_baseline,1,0.52889635795274,0.3834216982620685,1
+group1_order1_user15,1,Cooking Simulator,incomplete,0.0,3.74,0,expanded,game_normalized_baseline,5,0.0418647769801874,0.2918534684419909,0
+group1_order1_user15,2,Beat Saber,incomplete,0.0,0.0,0,expanded,game_normalized_baseline,5,0.497105604140733,0.2918534684419909,1
+group1_order1_user2,1,Cooking Simulator,complete,0.0,33.660000000000004,1,expanded,game_normalized_baseline,2,0.4764855053011461,0.25518611437161265,1
+group1_order1_user2,2,Beat Saber,complete,11.22,18.700000000000003,0,expanded,game_normalized_baseline,2,0.4539065137143947,0.25518611437161265,1
+group1_order1_user3,1,Cooking Simulator,complete,0.0,7.48,0,expanded,game_normalized_baseline,4,0.4338461893004593,0.31011494176910065,1
+group1_order1_user3,2,Beat Saber,complete,3.74,0.0,0,expanded,game_normalized_baseline,4,0.40919055144602845,0.31011494176910065,1
+group1_order1_user4,1,Cooking Simulator,complete,0.0,37.400000000000006,1,expanded,game_normalized_baseline,5,0.6417205010387051,0.2918534684419909,1
+group1_order1_user4,2,Beat Saber,complete,41.14,0.0,0,expanded,game_normalized_baseline,5,0.5418242407544623,0.2918534684419909,1
+group1_order1_user5,1,Cooking Simulator,complete,11.22,18.700000000000003,0,expanded,game_normalized_baseline,1,0.49476296322978014,0.3834216982620685,1
+group1_order1_user5,2,Beat Saber,complete,11.22,26.18,0,expanded,game_normalized_baseline,1,0.4738454923797202,0.3834216982620685,1
+group1_order1_user6,1,Cooking Simulator,complete,0.0,56.1,1,expanded,game_normalized_baseline,2,0.5366463774990025,0.25518611437161265,1
+group1_order1_user6,2,Beat Saber,complete,29.92,7.48,0,expanded,game_normalized_baseline,2,0.4502304880561686,0.25518611437161265,1
+group1_order1_user7,1,Cooking Simulator,complete,3.74,14.96,0,expanded,game_normalized_baseline,3,0.4678272541891393,0.3193798649454068,1
+group1_order1_user7,2,Beat Saber,complete,11.22,11.22,0,expanded,game_normalized_baseline,3,0.5162078788280391,0.3193798649454068,1
+group1_order1_user8,1,Cooking Simulator,complete,0.0,29.92,0,expanded,game_normalized_baseline,4,0.5162510316516365,0.31011494176910065,1
+group1_order1_user8,2,Beat Saber,complete,11.22,3.74,0,expanded,game_normalized_baseline,4,0.42521705815738237,0.31011494176910065,1
+group1_order1_user9,1,Cooking Simulator,complete,0.0,67.32000000000001,1,expanded,game_normalized_baseline,3,0.5475073593076225,0.3193798649454068,1
+group1_order1_user9,2,Beat Saber,complete,29.92,22.44,0,expanded,game_normalized_baseline,3,0.5213139233496022,0.3193798649454068,1
+group1_order2_user0,1,Beat Saber,complete,3.74,3.74,0,expanded,game_normalized_baseline,3,0.5611259854442728,0.3193798649454068,1
+group1_order2_user0,2,Cooking Simulator,complete,0.0,7.48,0,expanded,game_normalized_baseline,3,0.5973112107288056,0.3193798649454068,1
+group1_order2_user1,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_baseline,5,0.5227832414779493,0.2918534684419909,1
+group1_order2_user1,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_baseline,5,0.47330238009712944,0.2918534684419909,1
+group1_order2_user10,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_baseline,2,0.5238860914531923,0.25518611437161265,1
+group1_order2_user10,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_baseline,2,0.43893892870521206,0.25518611437161265,1
+group1_order2_user11,1,Beat Saber,complete,0.0,7.48,0,expanded,game_normalized_baseline,3,0.7050139405554324,0.3193798649454068,1
+group1_order2_user11,2,Cooking Simulator,complete,3.74,0.0,0,expanded,game_normalized_baseline,3,0.6189527138755053,0.3193798649454068,1
+group1_order2_user12,1,Beat Saber,complete,0.0,26.18,0,expanded,game_normalized_baseline,4,0.3069328438891217,0.31011494176910065,0
+group1_order2_user12,2,Cooking Simulator,complete,0.0,48.620000000000005,1,expanded,game_normalized_baseline,4,0.36605324999391176,0.31011494176910065,1
+group1_order2_user13,1,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_baseline,5,0.405337319729643,0.2918534684419909,1
+group1_order2_user13,2,Cooking Simulator,complete,3.74,18.700000000000003,0,expanded,game_normalized_baseline,5,0.412801092164671,0.2918534684419909,1
+group1_order2_user14,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_baseline,1,0.46507944215478947,0.3834216982620685,1
+group1_order2_user14,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_baseline,1,0.4973525521059438,0.3834216982620685,1
+group1_order2_user15,1,Beat Saber,incomplete,18.700000000000003,18.700000000000003,0,expanded,game_normalized_baseline,2,0.43658898747896296,0.25518611437161265,1
+group1_order2_user15,2,Cooking Simulator,incomplete,18.700000000000003,48.620000000000005,1,expanded,game_normalized_baseline,2,0.6118304630725696,0.25518611437161265,1
+group1_order2_user2,1,Beat Saber,complete,11.22,3.74,0,expanded,game_normalized_baseline,3,0.6718026105136239,0.3193798649454068,1
+group1_order2_user2,2,Cooking Simulator,complete,0.0,108.46,1,expanded,game_normalized_baseline,3,0.5738276816789357,0.3193798649454068,1
+group1_order2_user3,1,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_baseline,2,0.4404781754378988,0.25518611437161265,1
+group1_order2_user3,2,Cooking Simulator,complete,0.0,44.88,1,expanded,game_normalized_baseline,2,0.42388078963150555,0.25518611437161265,1
+group1_order2_user4,1,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_baseline,4,0.5485138876462772,0.31011494176910065,1
+group1_order2_user4,2,Cooking Simulator,complete,7.48,11.22,0,expanded,game_normalized_baseline,4,0.4184661541411803,0.31011494176910065,1
+group1_order2_user5,1,Beat Saber,complete,3.74,3.74,0,expanded,game_normalized_baseline,1,0.4448217713451473,0.3834216982620685,1
+group1_order2_user5,2,Cooking Simulator,complete,3.74,108.46,1,expanded,game_normalized_baseline,1,0.5149317872542449,0.3834216982620685,1
+group1_order2_user6,1,Beat Saber,complete,0.0,3.74,0,expanded,game_normalized_baseline,2,0.5123659823126833,0.25518611437161265,1
+group1_order2_user6,2,Cooking Simulator,complete,0.0,3.74,0,expanded,game_normalized_baseline,2,0.5731779700749827,0.25518611437161265,1
+group1_order2_user7,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_baseline,3,0.40526068163665646,0.3193798649454068,1
+group1_order2_user7,2,Cooking Simulator,complete,0.0,3.74,0,expanded,game_normalized_baseline,3,0.33253895909657233,0.3193798649454068,1
+group1_order2_user8,1,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_baseline,4,0.46751167046634434,0.31011494176910065,1
+group1_order2_user8,2,Cooking Simulator,complete,3.74,11.22,0,expanded,game_normalized_baseline,4,0.5798988748935503,0.31011494176910065,1
+group1_order2_user9,1,Beat Saber,complete,0.0,3.74,0,expanded,game_normalized_baseline,5,0.4793690741961046,0.2918534684419909,1
+group1_order2_user9,2,Cooking Simulator,complete,0.0,14.96,0,expanded,game_normalized_baseline,5,0.5840905066942701,0.2918534684419909,1
+group2_order1_user0,1,Forklift Simulator,complete,18.700000000000003,29.92,0,expanded,game_normalized_baseline,1,0.49583363819963944,0.3834216982620685,1
+group2_order1_user0,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_baseline,1,0.46501169387719204,0.3834216982620685,1
+group2_order1_user1,1,Forklift Simulator,complete,3.74,37.400000000000006,1,expanded,game_normalized_baseline,5,0.4523795476128777,0.2918534684419909,1
+group2_order1_user1,2,Medal of Honor,complete,18.700000000000003,29.92,0,expanded,game_normalized_baseline,5,0.4121969507760955,0.2918534684419909,1
+group2_order1_user10,1,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_baseline,1,0.5163346483364782,0.3834216982620685,1
+group2_order1_user10,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_baseline,1,0.4809313300362003,0.3834216982620685,1
+group2_order1_user11,1,Forklift Simulator,complete,0.0,41.14,1,expanded,game_normalized_baseline,2,0.40515959168844073,0.25518611437161265,1
+group2_order1_user11,2,Medal of Honor,complete,18.700000000000003,14.96,0,expanded,game_normalized_baseline,2,0.47069360878567507,0.25518611437161265,1
+group2_order1_user12,1,Forklift Simulator,complete,11.22,0.0,0,expanded,game_normalized_baseline,3,0.6435821041283445,0.3193798649454068,1
+group2_order1_user12,2,Medal of Honor,complete,3.74,0.0,0,expanded,game_normalized_baseline,3,0.4667113095932941,0.3193798649454068,1
+group2_order1_user13,1,Forklift Simulator,complete,3.74,89.76,1,expanded,game_normalized_baseline,1,0.48850736192448596,0.3834216982620685,1
+group2_order1_user13,2,Medal of Honor,complete,26.18,22.44,0,expanded,game_normalized_baseline,1,0.4820912139107239,0.3834216982620685,1
+group2_order1_user14,1,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_baseline,2,0.4201788952170301,0.25518611437161265,1
+group2_order1_user14,2,Medal of Honor,complete,11.22,0.0,0,expanded,game_normalized_baseline,2,0.46040942428528686,0.25518611437161265,1
+group2_order1_user15,1,Forklift Simulator,incomplete,0.0,33.660000000000004,1,expanded,game_normalized_baseline,3,0.4109395790687127,0.3193798649454068,1
+group2_order1_user15,2,Medal of Honor,incomplete,44.88,82.28,1,expanded,game_normalized_baseline,3,0.554287149949094,0.3193798649454068,1
+group2_order1_user16,1,Forklift Simulator,incomplete,3.74,44.88,1,expanded,game_normalized_baseline,4,0.14514188751025528,0.31011494176910065,0
+group2_order1_user16,2,Medal of Honor,incomplete,11.22,14.96,0,expanded,game_normalized_baseline,4,0.29780134871541414,0.31011494176910065,0
+group2_order1_user17,2,Medal of Honor,incomplete,0.0,108.46,1,expanded,game_normalized_baseline,5,0.3202029970716576,0.2918534684419909,1
+group2_order1_user18,1,Forklift Simulator,incomplete,0.0,37.400000000000006,1,expanded,game_normalized_baseline,5,0.5576581472821522,0.2918534684419909,1
+group2_order1_user18,2,Medal of Honor,incomplete,14.96,29.92,0,expanded,game_normalized_baseline,5,0.5632829802169161,0.2918534684419909,1
+group2_order1_user2,1,Forklift Simulator,complete,3.74,41.14,1,expanded,game_normalized_baseline,1,0.4817901920848967,0.3834216982620685,1
+group2_order1_user2,2,Medal of Honor,complete,7.48,37.400000000000006,1,expanded,game_normalized_baseline,1,0.5081287748162174,0.3834216982620685,1
+group2_order1_user3,1,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_baseline,2,0.56898447858198,0.25518611437161265,1
+group2_order1_user3,2,Medal of Honor,complete,0.0,3.74,0,expanded,game_normalized_baseline,2,0.3981596683681317,0.25518611437161265,1
+group2_order1_user4,1,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_baseline,3,0.41779292560731085,0.3193798649454068,1
+group2_order1_user4,2,Medal of Honor,complete,3.74,22.44,0,expanded,game_normalized_baseline,3,0.5269937969175065,0.3193798649454068,1
+group2_order1_user5,1,Forklift Simulator,complete,3.74,14.96,0,expanded,game_normalized_baseline,4,0.48165756175612956,0.31011494176910065,1
+group2_order1_user5,2,Medal of Honor,complete,3.74,26.18,0,expanded,game_normalized_baseline,4,0.40331693904242377,0.31011494176910065,1
+group2_order1_user6,1,Forklift Simulator,complete,0.0,7.48,0,expanded,game_normalized_baseline,5,0.5461251539899659,0.2918534684419909,1
+group2_order1_user6,2,Medal of Honor,complete,0.0,3.74,0,expanded,game_normalized_baseline,5,0.47437013511560905,0.2918534684419909,1
+group2_order1_user7,1,Forklift Simulator,complete,11.22,11.22,0,expanded,game_normalized_baseline,1,0.5525240212379826,0.3834216982620685,1
+group2_order1_user7,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_baseline,1,0.48222672299818364,0.3834216982620685,1
+group2_order1_user8,1,Forklift Simulator,complete,0.0,14.96,0,expanded,game_normalized_baseline,2,0.316073152781881,0.25518611437161265,1
+group2_order1_user8,2,Medal of Honor,complete,3.74,0.0,0,expanded,game_normalized_baseline,2,0.3534246142703252,0.25518611437161265,1
+group2_order1_user9,1,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_baseline,5,0.4512772336009776,0.2918534684419909,1
+group2_order1_user9,2,Medal of Honor,complete,11.22,22.44,0,expanded,game_normalized_baseline,5,0.5408147697284312,0.2918534684419909,1
+group2_order2_user0,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_baseline,4,0.6655649191689673,0.31011494176910065,1
+group2_order2_user0,2,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_baseline,4,0.5854184494116872,0.31011494176910065,1
+group2_order2_user1,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_baseline,3,0.6877746970496376,0.3193798649454068,1
+group2_order2_user1,2,Forklift Simulator,complete,3.74,7.48,0,expanded,game_normalized_baseline,3,0.5195179254542882,0.3193798649454068,1
+group2_order2_user10,1,Medal of Honor,complete,0.0,11.22,0,expanded,game_normalized_baseline,2,0.7198860665178136,0.25518611437161265,1
+group2_order2_user10,2,Forklift Simulator,complete,3.74,0.0,0,expanded,game_normalized_baseline,2,0.6062163230803697,0.25518611437161265,1
+group2_order2_user11,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_baseline,1,0.4701697317752867,0.3834216982620685,1
+group2_order2_user11,2,Forklift Simulator,complete,11.22,0.0,0,expanded,game_normalized_baseline,1,0.5156597040482376,0.3834216982620685,1
+group2_order2_user12,1,Medal of Honor,complete,18.700000000000003,18.700000000000003,0,expanded,game_normalized_baseline,5,0.4451933585251616,0.2918534684419909,1
+group2_order2_user12,2,Forklift Simulator,complete,14.96,29.92,0,expanded,game_normalized_baseline,5,0.5388830740618055,0.2918534684419909,1
+group2_order2_user13,1,Medal of Honor,complete,7.48,63.580000000000005,1,expanded,game_normalized_baseline,4,0.6571024086385928,0.31011494176910065,1
+group2_order2_user13,2,Forklift Simulator,complete,29.92,33.660000000000004,1,expanded,game_normalized_baseline,4,0.35183471986468046,0.31011494176910065,1
+group2_order2_user14,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_baseline,3,0.5034505699713838,0.3193798649454068,1
+group2_order2_user14,2,Forklift Simulator,complete,0.0,3.74,0,expanded,game_normalized_baseline,3,0.5741257597861604,0.3193798649454068,1
+group2_order2_user15,1,Medal of Honor,incomplete,3.74,11.22,0,expanded,game_normalized_baseline,2,0.23409341568842723,0.25518611437161265,0
+group2_order2_user15,2,Forklift Simulator,incomplete,3.74,29.92,0,expanded,game_normalized_baseline,2,0.3785990932062533,0.25518611437161265,1
+group2_order2_user16,1,Medal of Honor,incomplete,3.74,37.400000000000006,1,expanded,game_normalized_baseline,1,0.4939971905882081,0.3834216982620685,1
+group2_order2_user16,2,Forklift Simulator,incomplete,18.700000000000003,44.88,1,expanded,game_normalized_baseline,1,0.47390571908848395,0.3834216982620685,1
+group2_order2_user17,1,Medal of Honor,incomplete,0.0,59.84,1,expanded,game_normalized_baseline,5,0.3912640628670747,0.2918534684419909,1
+group2_order2_user17,2,Forklift Simulator,incomplete,14.96,56.1,1,expanded,game_normalized_baseline,5,0.5591672948807066,0.2918534684419909,1
+group2_order2_user18,1,Medal of Honor,incomplete,7.48,37.400000000000006,1,expanded,game_normalized_baseline,4,0.3693324582058656,0.31011494176910065,1
+group2_order2_user2,1,Medal of Honor,complete,0.0,18.700000000000003,0,expanded,game_normalized_baseline,4,0.4779109424401929,0.31011494176910065,1
+group2_order2_user2,2,Forklift Simulator,complete,3.74,29.92,0,expanded,game_normalized_baseline,4,0.19358934190367452,0.31011494176910065,0
+group2_order2_user3,1,Medal of Honor,complete,7.48,0.0,0,expanded,game_normalized_baseline,3,0.625218169650815,0.3193798649454068,1
+group2_order2_user3,2,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_baseline,3,0.4242628051380157,0.3193798649454068,1
+group2_order2_user4,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_baseline,2,0.5074778034362669,0.25518611437161265,1
+group2_order2_user4,2,Forklift Simulator,complete,11.22,41.14,1,expanded,game_normalized_baseline,2,0.3751323219253287,0.25518611437161265,1
+group2_order2_user5,1,Medal of Honor,complete,7.48,56.1,1,expanded,game_normalized_baseline,1,0.4797410617219267,0.3834216982620685,1
+group2_order2_user5,2,Forklift Simulator,complete,26.18,59.84,1,expanded,game_normalized_baseline,1,0.5806101195389252,0.3834216982620685,1
+group2_order2_user6,1,Medal of Honor,complete,0.0,11.22,0,expanded,game_normalized_baseline,5,0.4526705123266708,0.2918534684419909,1
+group2_order2_user6,2,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_baseline,5,0.6047942023654085,0.2918534684419909,1
+group2_order2_user7,1,Medal of Honor,complete,7.48,14.96,0,expanded,game_normalized_baseline,4,0.45328733928964166,0.31011494176910065,1
+group2_order2_user7,2,Forklift Simulator,complete,7.48,7.48,0,expanded,game_normalized_baseline,4,0.5303415562559113,0.31011494176910065,1
+group2_order2_user8,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_baseline,4,0.6903540982171992,0.31011494176910065,1
+group2_order2_user8,2,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_baseline,4,0.6734141277420771,0.31011494176910065,1
+group2_order2_user9,1,Medal of Honor,complete,18.700000000000003,33.660000000000004,1,expanded,game_normalized_baseline,1,0.47865408034799056,0.3834216982620685,1
+group2_order2_user9,2,Forklift Simulator,complete,33.660000000000004,48.620000000000005,1,expanded,game_normalized_baseline,1,0.49946228588714825,0.3834216982620685,1
+group1_order1_user0,1,Cooking Simulator,complete,3.74,26.18,0,expanded,game_normalized_rotation,3,0.4612588780975214,0.2998421654768015,1
+group1_order1_user0,2,Beat Saber,complete,11.22,11.22,0,expanded,game_normalized_rotation,3,0.4761099512997292,0.2998421654768015,1
+group1_order1_user1,1,Cooking Simulator,complete,11.22,11.22,0,expanded,game_normalized_rotation,1,0.5300850269072644,0.30275472353766575,1
+group1_order1_user1,2,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_rotation,1,0.47209114546241865,0.30275472353766575,1
+group1_order1_user10,1,Cooking Simulator,complete,0.0,33.660000000000004,1,expanded,game_normalized_rotation,2,0.49461980564093205,0.3294153095472153,1
+group1_order1_user10,2,Beat Saber,complete,11.22,0.0,0,expanded,game_normalized_rotation,2,0.5891745887326614,0.3294153095472153,1
+group1_order1_user11,1,Cooking Simulator,complete,0.0,11.22,0,expanded,game_normalized_rotation,3,0.4022541487250889,0.2998421654768015,1
+group1_order1_user11,2,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_rotation,3,0.5806341042534574,0.2998421654768015,1
+group1_order1_user12,1,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_rotation,4,0.3185633397900573,0.27904985680965055,1
+group1_order1_user12,2,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_rotation,4,0.550852060827592,0.27904985680965055,1
+group1_order1_user13,1,Cooking Simulator,complete,0.0,22.44,0,expanded,game_normalized_rotation,5,0.4966788719504664,0.34503022330358646,1
+group1_order1_user13,2,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_rotation,5,0.5528961908347207,0.34503022330358646,1
+group1_order1_user14,1,Cooking Simulator,complete,11.22,33.660000000000004,1,expanded,game_normalized_rotation,1,0.6941742519024091,0.30275472353766575,1
+group1_order1_user14,2,Beat Saber,complete,33.660000000000004,11.22,0,expanded,game_normalized_rotation,1,0.5313745665740089,0.30275472353766575,1
+group1_order1_user15,1,Cooking Simulator,incomplete,0.0,3.74,0,expanded,game_normalized_rotation,5,0.0076309760481461115,0.34503022330358646,0
+group1_order1_user15,2,Beat Saber,incomplete,0.0,0.0,0,expanded,game_normalized_rotation,5,0.47802989670820045,0.34503022330358646,1
+group1_order1_user2,1,Cooking Simulator,complete,0.0,33.660000000000004,1,expanded,game_normalized_rotation,2,0.46335664380639185,0.3294153095472153,1
+group1_order1_user2,2,Beat Saber,complete,11.22,18.700000000000003,0,expanded,game_normalized_rotation,2,0.30694891592288776,0.3294153095472153,0
+group1_order1_user3,1,Cooking Simulator,complete,0.0,7.48,0,expanded,game_normalized_rotation,4,0.43015568646807795,0.27904985680965055,1
+group1_order1_user3,2,Beat Saber,complete,3.74,0.0,0,expanded,game_normalized_rotation,4,0.35347471509445216,0.27904985680965055,1
+group1_order1_user4,1,Cooking Simulator,complete,0.0,37.400000000000006,1,expanded,game_normalized_rotation,5,0.5896129953358008,0.34503022330358646,1
+group1_order1_user4,2,Beat Saber,complete,41.14,0.0,0,expanded,game_normalized_rotation,5,0.5531393604124033,0.34503022330358646,1
+group1_order1_user5,1,Cooking Simulator,complete,11.22,18.700000000000003,0,expanded,game_normalized_rotation,1,0.5150218424480763,0.30275472353766575,1
+group1_order1_user5,2,Beat Saber,complete,11.22,26.18,0,expanded,game_normalized_rotation,1,0.43133910190715324,0.30275472353766575,1
+group1_order1_user6,1,Cooking Simulator,complete,0.0,56.1,1,expanded,game_normalized_rotation,2,0.6364485956303023,0.3294153095472153,1
+group1_order1_user6,2,Beat Saber,complete,29.92,7.48,0,expanded,game_normalized_rotation,2,0.4090948885536232,0.3294153095472153,1
+group1_order1_user7,1,Cooking Simulator,complete,3.74,14.96,0,expanded,game_normalized_rotation,3,0.3241380234505175,0.2998421654768015,1
+group1_order1_user7,2,Beat Saber,complete,11.22,11.22,0,expanded,game_normalized_rotation,3,0.5784634104895219,0.2998421654768015,1
+group1_order1_user8,1,Cooking Simulator,complete,0.0,29.92,0,expanded,game_normalized_rotation,4,0.42005628142664525,0.27904985680965055,1
+group1_order1_user8,2,Beat Saber,complete,11.22,3.74,0,expanded,game_normalized_rotation,4,0.2826283937955425,0.27904985680965055,1
+group1_order1_user9,1,Cooking Simulator,complete,0.0,67.32000000000001,1,expanded,game_normalized_rotation,3,0.5687314963262434,0.2998421654768015,1
+group1_order1_user9,2,Beat Saber,complete,29.92,22.44,0,expanded,game_normalized_rotation,3,0.5021795367699124,0.2998421654768015,1
+group1_order2_user0,1,Beat Saber,complete,3.74,3.74,0,expanded,game_normalized_rotation,3,0.5914672739095256,0.2998421654768015,1
+group1_order2_user0,2,Cooking Simulator,complete,0.0,7.48,0,expanded,game_normalized_rotation,3,0.5278370421692983,0.2998421654768015,1
+group1_order2_user1,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_rotation,5,0.5006170867544949,0.34503022330358646,1
+group1_order2_user1,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_rotation,5,0.5486118245685403,0.34503022330358646,1
+group1_order2_user10,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_rotation,2,0.7187861124047576,0.3294153095472153,1
+group1_order2_user10,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_rotation,2,0.4987643776971371,0.3294153095472153,1
+group1_order2_user11,1,Beat Saber,complete,0.0,7.48,0,expanded,game_normalized_rotation,3,0.6480159758486189,0.2998421654768015,1
+group1_order2_user11,2,Cooking Simulator,complete,3.74,0.0,0,expanded,game_normalized_rotation,3,0.6094329123859296,0.2998421654768015,1
+group1_order2_user12,1,Beat Saber,complete,0.0,26.18,0,expanded,game_normalized_rotation,4,0.2243966176142851,0.27904985680965055,0
+group1_order2_user12,2,Cooking Simulator,complete,0.0,48.620000000000005,1,expanded,game_normalized_rotation,4,0.4140883228684828,0.27904985680965055,1
+group1_order2_user13,1,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_rotation,5,0.43833362350427424,0.34503022330358646,1
+group1_order2_user13,2,Cooking Simulator,complete,3.74,18.700000000000003,0,expanded,game_normalized_rotation,5,0.3687282664165268,0.34503022330358646,1
+group1_order2_user14,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_rotation,1,0.4026920371888059,0.30275472353766575,1
+group1_order2_user14,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_rotation,1,0.5293738484479529,0.30275472353766575,1
+group1_order2_user15,1,Beat Saber,incomplete,18.700000000000003,18.700000000000003,0,expanded,game_normalized_rotation,2,0.3793719618412474,0.3294153095472153,1
+group1_order2_user15,2,Cooking Simulator,incomplete,18.700000000000003,48.620000000000005,1,expanded,game_normalized_rotation,2,0.5757303340353394,0.3294153095472153,1
+group1_order2_user2,1,Beat Saber,complete,11.22,3.74,0,expanded,game_normalized_rotation,3,0.8400493064152221,0.2998421654768015,1
+group1_order2_user2,2,Cooking Simulator,complete,0.0,108.46,1,expanded,game_normalized_rotation,3,0.5669304085784322,0.2998421654768015,1
+group1_order2_user3,1,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_rotation,2,0.5656602627349232,0.3294153095472153,1
+group1_order2_user3,2,Cooking Simulator,complete,0.0,44.88,1,expanded,game_normalized_rotation,2,0.3449688206857422,0.3294153095472153,1
+group1_order2_user4,1,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_rotation,4,0.4926471901605573,0.27904985680965055,1
+group1_order2_user4,2,Cooking Simulator,complete,7.48,11.22,0,expanded,game_normalized_rotation,4,0.455218157100247,0.27904985680965055,1
+group1_order2_user5,1,Beat Saber,complete,3.74,3.74,0,expanded,game_normalized_rotation,1,0.40045467426324166,0.30275472353766575,1
+group1_order2_user5,2,Cooking Simulator,complete,3.74,108.46,1,expanded,game_normalized_rotation,1,0.44199667172574475,0.30275472353766575,1
+group1_order2_user6,1,Beat Saber,complete,0.0,3.74,0,expanded,game_normalized_rotation,2,0.49982355032458176,0.3294153095472153,1
+group1_order2_user6,2,Cooking Simulator,complete,0.0,3.74,0,expanded,game_normalized_rotation,2,0.5810723548707073,0.3294153095472153,1
+group1_order2_user7,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_rotation,3,0.5282397888503144,0.2998421654768015,1
+group1_order2_user7,2,Cooking Simulator,complete,0.0,3.74,0,expanded,game_normalized_rotation,3,0.4437661387614444,0.2998421654768015,1
+group1_order2_user8,1,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_rotation,4,0.46517501075977924,0.27904985680965055,1
+group1_order2_user8,2,Cooking Simulator,complete,3.74,11.22,0,expanded,game_normalized_rotation,4,0.6032268967944935,0.27904985680965055,1
+group1_order2_user9,1,Beat Saber,complete,0.0,3.74,0,expanded,game_normalized_rotation,5,0.5894794319252272,0.34503022330358646,1
+group1_order2_user9,2,Cooking Simulator,complete,0.0,14.96,0,expanded,game_normalized_rotation,5,0.5884156460384147,0.34503022330358646,1
+group2_order1_user0,1,Forklift Simulator,complete,18.700000000000003,29.92,0,expanded,game_normalized_rotation,1,0.4104313496461719,0.30275472353766575,1
+group2_order1_user0,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_rotation,1,0.44274773173330173,0.30275472353766575,1
+group2_order1_user1,1,Forklift Simulator,complete,3.74,37.400000000000006,1,expanded,game_normalized_rotation,5,0.4180426122160552,0.34503022330358646,1
+group2_order1_user1,2,Medal of Honor,complete,18.700000000000003,29.92,0,expanded,game_normalized_rotation,5,0.3913162332214449,0.34503022330358646,1
+group2_order1_user10,1,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_rotation,1,0.4506461319414833,0.30275472353766575,1
+group2_order1_user10,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_rotation,1,0.5432962141413474,0.30275472353766575,1
+group2_order1_user11,1,Forklift Simulator,complete,0.0,41.14,1,expanded,game_normalized_rotation,2,0.3459810279433173,0.3294153095472153,1
+group2_order1_user11,2,Medal of Honor,complete,18.700000000000003,14.96,0,expanded,game_normalized_rotation,2,0.43632853995926046,0.3294153095472153,1
+group2_order1_user12,1,Forklift Simulator,complete,11.22,0.0,0,expanded,game_normalized_rotation,3,0.6447072909898856,0.2998421654768015,1
+group2_order1_user12,2,Medal of Honor,complete,3.74,0.0,0,expanded,game_normalized_rotation,3,0.3719557498846011,0.2998421654768015,1
+group2_order1_user13,1,Forklift Simulator,complete,3.74,89.76,1,expanded,game_normalized_rotation,1,0.45725264398629567,0.30275472353766575,1
+group2_order1_user13,2,Medal of Honor,complete,26.18,22.44,0,expanded,game_normalized_rotation,1,0.5063878950720124,0.30275472353766575,1
+group2_order1_user14,1,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_rotation,2,0.4110311531486285,0.3294153095472153,1
+group2_order1_user14,2,Medal of Honor,complete,11.22,0.0,0,expanded,game_normalized_rotation,2,0.534024513362212,0.3294153095472153,1
+group2_order1_user15,1,Forklift Simulator,incomplete,0.0,33.660000000000004,1,expanded,game_normalized_rotation,3,0.41109682941572534,0.2998421654768015,1
+group2_order1_user15,2,Medal of Honor,incomplete,44.88,82.28,1,expanded,game_normalized_rotation,3,0.4623091408471435,0.2998421654768015,1
+group2_order1_user16,1,Forklift Simulator,incomplete,3.74,44.88,1,expanded,game_normalized_rotation,4,0.05926945321006369,0.27904985680965055,0
+group2_order1_user16,2,Medal of Honor,incomplete,11.22,14.96,0,expanded,game_normalized_rotation,4,0.3146544717591332,0.27904985680965055,1
+group2_order1_user17,2,Medal of Honor,incomplete,0.0,108.46,1,expanded,game_normalized_rotation,5,0.31350773255250114,0.34503022330358646,0
+group2_order1_user18,1,Forklift Simulator,incomplete,0.0,37.400000000000006,1,expanded,game_normalized_rotation,5,0.5687855361186258,0.34503022330358646,1
+group2_order1_user18,2,Medal of Honor,incomplete,14.96,29.92,0,expanded,game_normalized_rotation,5,0.6297188957676751,0.34503022330358646,1
+group2_order1_user2,1,Forklift Simulator,complete,3.74,41.14,1,expanded,game_normalized_rotation,1,0.49239758290244345,0.30275472353766575,1
+group2_order1_user2,2,Medal of Honor,complete,7.48,37.400000000000006,1,expanded,game_normalized_rotation,1,0.46990630166067315,0.30275472353766575,1
+group2_order1_user3,1,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_rotation,2,0.5710635249974814,0.3294153095472153,1
+group2_order1_user3,2,Medal of Honor,complete,0.0,3.74,0,expanded,game_normalized_rotation,2,0.3534024395259052,0.3294153095472153,1
+group2_order1_user4,1,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_rotation,3,0.4032070188178731,0.2998421654768015,1
+group2_order1_user4,2,Medal of Honor,complete,3.74,22.44,0,expanded,game_normalized_rotation,3,0.5753616633681514,0.2998421654768015,1
+group2_order1_user5,1,Forklift Simulator,complete,3.74,14.96,0,expanded,game_normalized_rotation,4,0.4984693773738885,0.27904985680965055,1
+group2_order1_user5,2,Medal of Honor,complete,3.74,26.18,0,expanded,game_normalized_rotation,4,0.44823653093386656,0.27904985680965055,1
+group2_order1_user6,1,Forklift Simulator,complete,0.0,7.48,0,expanded,game_normalized_rotation,5,0.48900581290621126,0.34503022330358646,1
+group2_order1_user6,2,Medal of Honor,complete,0.0,3.74,0,expanded,game_normalized_rotation,5,0.5659131072607423,0.34503022330358646,1
+group2_order1_user7,1,Forklift Simulator,complete,11.22,11.22,0,expanded,game_normalized_rotation,1,0.5060423730129697,0.30275472353766575,1
+group2_order1_user7,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_rotation,1,0.3731348480582304,0.30275472353766575,1
+group2_order1_user8,1,Forklift Simulator,complete,0.0,14.96,0,expanded,game_normalized_rotation,2,0.2517065760174175,0.3294153095472153,0
+group2_order1_user8,2,Medal of Honor,complete,3.74,0.0,0,expanded,game_normalized_rotation,2,0.2637911341256615,0.3294153095472153,0
+group2_order1_user9,1,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_rotation,5,0.42842248196412513,0.34503022330358646,1
+group2_order1_user9,2,Medal of Honor,complete,11.22,22.44,0,expanded,game_normalized_rotation,5,0.7693231615277258,0.34503022330358646,1
+group2_order2_user0,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_rotation,4,0.6442113281684325,0.27904985680965055,1
+group2_order2_user0,2,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_rotation,4,0.5324142500101606,0.27904985680965055,1
+group2_order2_user1,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_rotation,3,0.6957726944337617,0.2998421654768015,1
+group2_order2_user1,2,Forklift Simulator,complete,3.74,7.48,0,expanded,game_normalized_rotation,3,0.5852492905631551,0.2998421654768015,1
+group2_order2_user10,1,Medal of Honor,complete,0.0,11.22,0,expanded,game_normalized_rotation,2,0.6467469598257496,0.3294153095472153,1
+group2_order2_user10,2,Forklift Simulator,complete,3.74,0.0,0,expanded,game_normalized_rotation,2,0.5745632920751885,0.3294153095472153,1
+group2_order2_user11,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_rotation,1,0.5080405284443871,0.30275472353766575,1
+group2_order2_user11,2,Forklift Simulator,complete,11.22,0.0,0,expanded,game_normalized_rotation,1,0.4722306455077643,0.30275472353766575,1
+group2_order2_user12,1,Medal of Honor,complete,18.700000000000003,18.700000000000003,0,expanded,game_normalized_rotation,5,0.4957013843993127,0.34503022330358646,1
+group2_order2_user12,2,Forklift Simulator,complete,14.96,29.92,0,expanded,game_normalized_rotation,5,0.5206717769776809,0.34503022330358646,1
+group2_order2_user13,1,Medal of Honor,complete,7.48,63.580000000000005,1,expanded,game_normalized_rotation,4,0.6302546089523152,0.27904985680965055,1
+group2_order2_user13,2,Forklift Simulator,complete,29.92,33.660000000000004,1,expanded,game_normalized_rotation,4,0.7899144847692696,0.27904985680965055,1
+group2_order2_user14,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_rotation,3,0.5712367253916646,0.2998421654768015,1
+group2_order2_user14,2,Forklift Simulator,complete,0.0,3.74,0,expanded,game_normalized_rotation,3,0.5852344055723354,0.2998421654768015,1
+group2_order2_user15,1,Medal of Honor,incomplete,3.74,11.22,0,expanded,game_normalized_rotation,2,0.23026654174871383,0.3294153095472153,0
+group2_order2_user15,2,Forklift Simulator,incomplete,3.74,29.92,0,expanded,game_normalized_rotation,2,0.3217133340467645,0.3294153095472153,0
+group2_order2_user16,1,Medal of Honor,incomplete,3.74,37.400000000000006,1,expanded,game_normalized_rotation,1,0.401889705388886,0.30275472353766575,1
+group2_order2_user16,2,Forklift Simulator,incomplete,18.700000000000003,44.88,1,expanded,game_normalized_rotation,1,0.5718665132594576,0.30275472353766575,1
+group2_order2_user17,1,Medal of Honor,incomplete,0.0,59.84,1,expanded,game_normalized_rotation,5,0.32899555587484336,0.34503022330358646,0
+group2_order2_user17,2,Forklift Simulator,incomplete,14.96,56.1,1,expanded,game_normalized_rotation,5,0.5719254445312658,0.34503022330358646,1
+group2_order2_user18,1,Medal of Honor,incomplete,7.48,37.400000000000006,1,expanded,game_normalized_rotation,4,0.3554597152775868,0.27904985680965055,1
+group2_order2_user2,1,Medal of Honor,complete,0.0,18.700000000000003,0,expanded,game_normalized_rotation,4,0.47997725143356296,0.27904985680965055,1
+group2_order2_user2,2,Forklift Simulator,complete,3.74,29.92,0,expanded,game_normalized_rotation,4,0.19069754165437813,0.27904985680965055,0
+group2_order2_user3,1,Medal of Honor,complete,7.48,0.0,0,expanded,game_normalized_rotation,3,0.560663439602245,0.2998421654768015,1
+group2_order2_user3,2,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_rotation,3,0.3938524667134485,0.2998421654768015,1
+group2_order2_user4,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_rotation,2,0.4587925034104146,0.3294153095472153,1
+group2_order2_user4,2,Forklift Simulator,complete,11.22,41.14,1,expanded,game_normalized_rotation,2,0.48671672662063037,0.3294153095472153,1
+group2_order2_user5,1,Medal of Honor,complete,7.48,56.1,1,expanded,game_normalized_rotation,1,0.5051957869291888,0.30275472353766575,1
+group2_order2_user5,2,Forklift Simulator,complete,26.18,59.84,1,expanded,game_normalized_rotation,1,0.5811971193133444,0.30275472353766575,1
+group2_order2_user6,1,Medal of Honor,complete,0.0,11.22,0,expanded,game_normalized_rotation,5,0.28396959677388145,0.34503022330358646,0
+group2_order2_user6,2,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_rotation,5,0.5902233697383649,0.34503022330358646,1
+group2_order2_user7,1,Medal of Honor,complete,7.48,14.96,0,expanded,game_normalized_rotation,4,0.5589779297431863,0.27904985680965055,1
+group2_order2_user7,2,Forklift Simulator,complete,7.48,7.48,0,expanded,game_normalized_rotation,4,0.5285551988905931,0.27904985680965055,1
+group2_order2_user8,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_rotation,4,0.7307079154718212,0.27904985680965055,1
+group2_order2_user8,2,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_rotation,4,0.640132227389262,0.27904985680965055,1
+group2_order2_user9,1,Medal of Honor,complete,18.700000000000003,33.660000000000004,1,expanded,game_normalized_rotation,1,0.6276396386571247,0.30275472353766575,1
+group2_order2_user9,2,Forklift Simulator,complete,33.660000000000004,48.620000000000005,1,expanded,game_normalized_rotation,1,0.5013966099904104,0.30275472353766575,1
+group1_order1_user0,1,Cooking Simulator,complete,3.74,26.18,0,expanded,game_normalized_context,3,0.59948553148038,0.12388624821294972,1
+group1_order1_user0,2,Beat Saber,complete,11.22,11.22,0,expanded,game_normalized_context,3,0.30682994822144255,0.12388624821294972,1
+group1_order1_user1,1,Cooking Simulator,complete,11.22,11.22,0,expanded,game_normalized_context,1,0.6554138222146658,0.2108796662004965,1
+group1_order1_user1,2,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_context,1,0.16543172346569315,0.2108796662004965,0
+group1_order1_user10,1,Cooking Simulator,complete,0.0,33.660000000000004,1,expanded,game_normalized_context,2,0.5160564674094428,0.24804227493860298,1
+group1_order1_user10,2,Beat Saber,complete,11.22,0.0,0,expanded,game_normalized_context,2,0.39496744959108776,0.24804227493860298,1
+group1_order1_user11,1,Cooking Simulator,complete,0.0,11.22,0,expanded,game_normalized_context,3,0.587970271607145,0.12388624821294972,1
+group1_order1_user11,2,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_context,3,0.4236672458507898,0.12388624821294972,1
+group1_order1_user12,1,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_context,4,0.4497306409062296,0.20621785915355909,1
+group1_order1_user12,2,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_context,4,0.3441378545730546,0.20621785915355909,1
+group1_order1_user13,1,Cooking Simulator,complete,0.0,22.44,0,expanded,game_normalized_context,5,0.6029475081002755,0.19456950280480864,1
+group1_order1_user13,2,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_context,5,0.28728128930302327,0.19456950280480864,1
+group1_order1_user14,1,Cooking Simulator,complete,11.22,33.660000000000004,1,expanded,game_normalized_context,1,0.8099936915656714,0.2108796662004965,1
+group1_order1_user14,2,Beat Saber,complete,33.660000000000004,11.22,0,expanded,game_normalized_context,1,0.43236654365965144,0.2108796662004965,1
+group1_order1_user15,1,Cooking Simulator,incomplete,0.0,3.74,0,expanded,game_normalized_context,5,0.03032316572726851,0.19456950280480864,0
+group1_order1_user15,2,Beat Saber,incomplete,0.0,0.0,0,expanded,game_normalized_context,5,0.23052935087806226,0.19456950280480864,1
+group1_order1_user2,1,Cooking Simulator,complete,0.0,33.660000000000004,1,expanded,game_normalized_context,2,0.2373050701807946,0.24804227493860298,0
+group1_order1_user2,2,Beat Saber,complete,11.22,18.700000000000003,0,expanded,game_normalized_context,2,0.06463709857205652,0.24804227493860298,0
+group1_order1_user3,1,Cooking Simulator,complete,0.0,7.48,0,expanded,game_normalized_context,4,0.5025706360700103,0.20621785915355909,1
+group1_order1_user3,2,Beat Saber,complete,3.74,0.0,0,expanded,game_normalized_context,4,0.16785089978395323,0.20621785915355909,0
+group1_order1_user4,1,Cooking Simulator,complete,0.0,37.400000000000006,1,expanded,game_normalized_context,5,0.6375815042673018,0.19456950280480864,1
+group1_order1_user4,2,Beat Saber,complete,41.14,0.0,0,expanded,game_normalized_context,5,0.6659080295561094,0.19456950280480864,1
+group1_order1_user5,1,Cooking Simulator,complete,11.22,18.700000000000003,0,expanded,game_normalized_context,1,0.5891508468823821,0.2108796662004965,1
+group1_order1_user5,2,Beat Saber,complete,11.22,26.18,0,expanded,game_normalized_context,1,0.18463628222289996,0.2108796662004965,0
+group1_order1_user6,1,Cooking Simulator,complete,0.0,56.1,1,expanded,game_normalized_context,2,0.7011832899094538,0.24804227493860298,1
+group1_order1_user6,2,Beat Saber,complete,29.92,7.48,0,expanded,game_normalized_context,2,0.490116378703496,0.24804227493860298,1
+group1_order1_user7,1,Cooking Simulator,complete,3.74,14.96,0,expanded,game_normalized_context,3,0.43929407422256134,0.12388624821294972,1
+group1_order1_user7,2,Beat Saber,complete,11.22,11.22,0,expanded,game_normalized_context,3,0.3661958226512389,0.12388624821294972,1
+group1_order1_user8,1,Cooking Simulator,complete,0.0,29.92,0,expanded,game_normalized_context,4,0.5177249764104338,0.20621785915355909,1
+group1_order1_user8,2,Beat Saber,complete,11.22,3.74,0,expanded,game_normalized_context,4,0.1554267929744993,0.20621785915355909,0
+group1_order1_user9,1,Cooking Simulator,complete,0.0,67.32000000000001,1,expanded,game_normalized_context,3,0.6875236616332228,0.12388624821294972,1
+group1_order1_user9,2,Beat Saber,complete,29.92,22.44,0,expanded,game_normalized_context,3,0.4196820923705086,0.12388624821294972,1
+group1_order2_user0,1,Beat Saber,complete,3.74,3.74,0,expanded,game_normalized_context,3,0.4662686353882071,0.12388624821294972,1
+group1_order2_user0,2,Cooking Simulator,complete,0.0,7.48,0,expanded,game_normalized_context,3,0.4991371278165364,0.12388624821294972,1
+group1_order2_user1,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_context,5,0.373888915940513,0.19456950280480864,1
+group1_order2_user1,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_context,5,0.480595751060989,0.19456950280480864,1
+group1_order2_user10,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_context,2,0.5438498506885825,0.24804227493860298,1
+group1_order2_user10,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_context,2,0.40665257997983545,0.24804227493860298,1
+group1_order2_user11,1,Beat Saber,complete,0.0,7.48,0,expanded,game_normalized_context,3,0.5699268374755887,0.12388624821294972,1
+group1_order2_user11,2,Cooking Simulator,complete,3.74,0.0,0,expanded,game_normalized_context,3,0.6008795812294602,0.12388624821294972,1
+group1_order2_user12,1,Beat Saber,complete,0.0,26.18,0,expanded,game_normalized_context,4,0.15282273372428373,0.20621785915355909,0
+group1_order2_user12,2,Cooking Simulator,complete,0.0,48.620000000000005,1,expanded,game_normalized_context,4,0.3890445099613264,0.20621785915355909,1
+group1_order2_user13,1,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_context,5,0.32291869439019794,0.19456950280480864,1
+group1_order2_user13,2,Cooking Simulator,complete,3.74,18.700000000000003,0,expanded,game_normalized_context,5,0.4166779222855832,0.19456950280480864,1
+group1_order2_user14,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_context,1,0.28812690337165375,0.2108796662004965,1
+group1_order2_user14,2,Cooking Simulator,complete,0.0,0.0,0,expanded,game_normalized_context,1,0.47684875573972385,0.2108796662004965,1
+group1_order2_user15,1,Beat Saber,incomplete,18.700000000000003,18.700000000000003,0,expanded,game_normalized_context,2,0.3083277245780757,0.24804227493860298,1
+group1_order2_user15,2,Cooking Simulator,incomplete,18.700000000000003,48.620000000000005,1,expanded,game_normalized_context,2,0.5270068696849908,0.24804227493860298,1
+group1_order2_user2,1,Beat Saber,complete,11.22,3.74,0,expanded,game_normalized_context,3,0.8253518244316177,0.12388624821294972,1
+group1_order2_user2,2,Cooking Simulator,complete,0.0,108.46,1,expanded,game_normalized_context,3,0.6213339927505008,0.12388624821294972,1
+group1_order2_user3,1,Beat Saber,complete,0.0,14.96,0,expanded,game_normalized_context,2,0.29727391179711155,0.24804227493860298,1
+group1_order2_user3,2,Cooking Simulator,complete,0.0,44.88,1,expanded,game_normalized_context,2,0.18317515295157755,0.24804227493860298,0
+group1_order2_user4,1,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_context,4,0.35015648175672853,0.20621785915355909,1
+group1_order2_user4,2,Cooking Simulator,complete,7.48,11.22,0,expanded,game_normalized_context,4,0.45853706233375074,0.20621785915355909,1
+group1_order2_user5,1,Beat Saber,complete,3.74,3.74,0,expanded,game_normalized_context,1,0.28951401669175514,0.2108796662004965,1
+group1_order2_user5,2,Cooking Simulator,complete,3.74,108.46,1,expanded,game_normalized_context,1,0.4263990487490371,0.2108796662004965,1
+group1_order2_user6,1,Beat Saber,complete,0.0,3.74,0,expanded,game_normalized_context,2,0.39376138150755274,0.24804227493860298,1
+group1_order2_user6,2,Cooking Simulator,complete,0.0,3.74,0,expanded,game_normalized_context,2,0.5017601645644212,0.24804227493860298,1
+group1_order2_user7,1,Beat Saber,complete,0.0,0.0,0,expanded,game_normalized_context,3,0.4156158424920957,0.12388624821294972,1
+group1_order2_user7,2,Cooking Simulator,complete,0.0,3.74,0,expanded,game_normalized_context,3,0.38027802777579833,0.12388624821294972,1
+group1_order2_user8,1,Beat Saber,complete,3.74,7.48,0,expanded,game_normalized_context,4,0.3211819480357497,0.20621785915355909,1
+group1_order2_user8,2,Cooking Simulator,complete,3.74,11.22,0,expanded,game_normalized_context,4,0.5635380992840597,0.20621785915355909,1
+group1_order2_user9,1,Beat Saber,complete,0.0,3.74,0,expanded,game_normalized_context,5,0.3993909954097911,0.19456950280480864,1
+group1_order2_user9,2,Cooking Simulator,complete,0.0,14.96,0,expanded,game_normalized_context,5,0.5571714595530614,0.19456950280480864,1
+group2_order1_user0,1,Forklift Simulator,complete,18.700000000000003,29.92,0,expanded,game_normalized_context,1,0.61836426555756,0.2108796662004965,1
+group2_order1_user0,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_context,1,0.3264176063875293,0.2108796662004965,1
+group2_order1_user1,1,Forklift Simulator,complete,3.74,37.400000000000006,1,expanded,game_normalized_context,5,0.3481505343639952,0.19456950280480864,1
+group2_order1_user1,2,Medal of Honor,complete,18.700000000000003,29.92,0,expanded,game_normalized_context,5,0.32854766285726394,0.19456950280480864,1
+group2_order1_user10,1,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_context,1,0.5334992378379951,0.2108796662004965,1
+group2_order1_user10,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_context,1,0.3803648092620673,0.2108796662004965,1
+group2_order1_user11,1,Forklift Simulator,complete,0.0,41.14,1,expanded,game_normalized_context,2,0.2648574930259305,0.24804227493860298,1
+group2_order1_user11,2,Medal of Honor,complete,18.700000000000003,14.96,0,expanded,game_normalized_context,2,0.33637448171709705,0.24804227493860298,1
+group2_order1_user12,1,Forklift Simulator,complete,11.22,0.0,0,expanded,game_normalized_context,3,0.7294333073248783,0.12388624821294972,1
+group2_order1_user12,2,Medal of Honor,complete,3.74,0.0,0,expanded,game_normalized_context,3,0.273878746961687,0.12388624821294972,1
+group2_order1_user13,1,Forklift Simulator,complete,3.74,89.76,1,expanded,game_normalized_context,1,0.5790726754991966,0.2108796662004965,1
+group2_order1_user13,2,Medal of Honor,complete,26.18,22.44,0,expanded,game_normalized_context,1,0.5365504937581986,0.2108796662004965,1
+group2_order1_user14,1,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_context,2,0.4842721117292302,0.24804227493860298,1
+group2_order1_user14,2,Medal of Honor,complete,11.22,0.0,0,expanded,game_normalized_context,2,0.5017505684619294,0.24804227493860298,1
+group2_order1_user15,1,Forklift Simulator,incomplete,0.0,33.660000000000004,1,expanded,game_normalized_context,3,0.5470248117738397,0.12388624821294972,1
+group2_order1_user15,2,Medal of Honor,incomplete,44.88,82.28,1,expanded,game_normalized_context,3,0.5691678118800536,0.12388624821294972,1
+group2_order1_user16,1,Forklift Simulator,incomplete,3.74,44.88,1,expanded,game_normalized_context,4,0.08392173024165289,0.20621785915355909,0
+group2_order1_user16,2,Medal of Honor,incomplete,11.22,14.96,0,expanded,game_normalized_context,4,0.27008805468139235,0.20621785915355909,1
+group2_order1_user17,2,Medal of Honor,incomplete,0.0,108.46,1,expanded,game_normalized_context,5,0.20526061830962192,0.19456950280480864,1
+group2_order1_user18,1,Forklift Simulator,incomplete,0.0,37.400000000000006,1,expanded,game_normalized_context,5,0.48942680991210175,0.19456950280480864,1
+group2_order1_user18,2,Medal of Honor,incomplete,14.96,29.92,0,expanded,game_normalized_context,5,0.5349870247497663,0.19456950280480864,1
+group2_order1_user2,1,Forklift Simulator,complete,3.74,41.14,1,expanded,game_normalized_context,1,0.5842978663994103,0.2108796662004965,1
+group2_order1_user2,2,Medal of Honor,complete,7.48,37.400000000000006,1,expanded,game_normalized_context,1,0.3571938232336495,0.2108796662004965,1
+group2_order1_user3,1,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_context,2,0.5852707703771824,0.24804227493860298,1
+group2_order1_user3,2,Medal of Honor,complete,0.0,3.74,0,expanded,game_normalized_context,2,0.24580520992688312,0.24804227493860298,0
+group2_order1_user4,1,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_context,3,0.5119532317415756,0.12388624821294972,1
+group2_order1_user4,2,Medal of Honor,complete,3.74,22.44,0,expanded,game_normalized_context,3,0.47423181888937854,0.12388624821294972,1
+group2_order1_user5,1,Forklift Simulator,complete,3.74,14.96,0,expanded,game_normalized_context,4,0.6061663189051448,0.20621785915355909,1
+group2_order1_user5,2,Medal of Honor,complete,3.74,26.18,0,expanded,game_normalized_context,4,0.3703231318282502,0.20621785915355909,1
+group2_order1_user6,1,Forklift Simulator,complete,0.0,7.48,0,expanded,game_normalized_context,5,0.48832625694980014,0.19456950280480864,1
+group2_order1_user6,2,Medal of Honor,complete,0.0,3.74,0,expanded,game_normalized_context,5,0.3840493753528285,0.19456950280480864,1
+group2_order1_user7,1,Forklift Simulator,complete,11.22,11.22,0,expanded,game_normalized_context,1,0.5489137985676572,0.2108796662004965,1
+group2_order1_user7,2,Medal of Honor,complete,7.48,18.700000000000003,0,expanded,game_normalized_context,1,0.20910774633780332,0.2108796662004965,0
+group2_order1_user8,1,Forklift Simulator,complete,0.0,14.96,0,expanded,game_normalized_context,2,0.3850698811694297,0.24804227493860298,1
+group2_order1_user8,2,Medal of Honor,complete,3.74,0.0,0,expanded,game_normalized_context,2,0.2988305604984501,0.24804227493860298,1
+group2_order1_user9,1,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_context,5,0.4833853409703443,0.19456950280480864,1
+group2_order1_user9,2,Medal of Honor,complete,11.22,22.44,0,expanded,game_normalized_context,5,0.6883804915788377,0.19456950280480864,1
+group2_order2_user0,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_context,4,0.6243099301754508,0.20621785915355909,1
+group2_order2_user0,2,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_context,4,0.4842483918693373,0.20621785915355909,1
+group2_order2_user1,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_context,3,0.7317181646519189,0.12388624821294972,1
+group2_order2_user1,2,Forklift Simulator,complete,3.74,7.48,0,expanded,game_normalized_context,3,0.5688224649917921,0.12388624821294972,1
+group2_order2_user10,1,Medal of Honor,complete,0.0,11.22,0,expanded,game_normalized_context,2,0.6518543435285955,0.24804227493860298,1
+group2_order2_user10,2,Forklift Simulator,complete,3.74,0.0,0,expanded,game_normalized_context,2,0.5712727531848454,0.24804227493860298,1
+group2_order2_user11,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_context,1,0.47106884411550753,0.2108796662004965,1
+group2_order2_user11,2,Forklift Simulator,complete,11.22,0.0,0,expanded,game_normalized_context,1,0.4791005280798628,0.2108796662004965,1
+group2_order2_user12,1,Medal of Honor,complete,18.700000000000003,18.700000000000003,0,expanded,game_normalized_context,5,0.6363071206980818,0.19456950280480864,1
+group2_order2_user12,2,Forklift Simulator,complete,14.96,29.92,0,expanded,game_normalized_context,5,0.6206286120434893,0.19456950280480864,1
+group2_order2_user13,1,Medal of Honor,complete,7.48,63.580000000000005,1,expanded,game_normalized_context,4,0.6519142785840162,0.20621785915355909,1
+group2_order2_user13,2,Forklift Simulator,complete,29.92,33.660000000000004,1,expanded,game_normalized_context,4,0.8144431539812719,0.20621785915355909,1
+group2_order2_user14,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_context,3,0.6143445311246547,0.12388624821294972,1
+group2_order2_user14,2,Forklift Simulator,complete,0.0,3.74,0,expanded,game_normalized_context,3,0.5930843267137277,0.12388624821294972,1
+group2_order2_user15,1,Medal of Honor,incomplete,3.74,11.22,0,expanded,game_normalized_context,2,0.2756343710421797,0.24804227493860298,1
+group2_order2_user15,2,Forklift Simulator,incomplete,3.74,29.92,0,expanded,game_normalized_context,2,0.3179889534256522,0.24804227493860298,1
+group2_order2_user16,1,Medal of Honor,incomplete,3.74,37.400000000000006,1,expanded,game_normalized_context,1,0.3992245855436039,0.2108796662004965,1
+group2_order2_user16,2,Forklift Simulator,incomplete,18.700000000000003,44.88,1,expanded,game_normalized_context,1,0.566109912312291,0.2108796662004965,1
+group2_order2_user17,1,Medal of Honor,incomplete,0.0,59.84,1,expanded,game_normalized_context,5,0.12358871556904849,0.19456950280480864,0
+group2_order2_user17,2,Forklift Simulator,incomplete,14.96,56.1,1,expanded,game_normalized_context,5,0.4044423771456274,0.19456950280480864,1
+group2_order2_user18,1,Medal of Honor,incomplete,7.48,37.400000000000006,1,expanded,game_normalized_context,4,0.4008861811324954,0.20621785915355909,1
+group2_order2_user2,1,Medal of Honor,complete,0.0,18.700000000000003,0,expanded,game_normalized_context,4,0.514435429677386,0.20621785915355909,1
+group2_order2_user2,2,Forklift Simulator,complete,3.74,29.92,0,expanded,game_normalized_context,4,0.2434431059690623,0.20621785915355909,1
+group2_order2_user3,1,Medal of Honor,complete,7.48,0.0,0,expanded,game_normalized_context,3,0.641950791427137,0.12388624821294972,1
+group2_order2_user3,2,Forklift Simulator,complete,7.48,11.22,0,expanded,game_normalized_context,3,0.45615086883267786,0.12388624821294972,1
+group2_order2_user4,1,Medal of Honor,complete,0.0,26.18,0,expanded,game_normalized_context,2,0.5744420390675716,0.24804227493860298,1
+group2_order2_user4,2,Forklift Simulator,complete,11.22,41.14,1,expanded,game_normalized_context,2,0.557699989217465,0.24804227493860298,1
+group2_order2_user5,1,Medal of Honor,complete,7.48,56.1,1,expanded,game_normalized_context,1,0.5083630633536946,0.2108796662004965,1
+group2_order2_user5,2,Forklift Simulator,complete,26.18,59.84,1,expanded,game_normalized_context,1,0.6294583280194352,0.2108796662004965,1
+group2_order2_user6,1,Medal of Honor,complete,0.0,11.22,0,expanded,game_normalized_context,5,0.21191262300656966,0.19456950280480864,1
+group2_order2_user6,2,Forklift Simulator,complete,0.0,18.700000000000003,0,expanded,game_normalized_context,5,0.39939268929825933,0.19456950280480864,1
+group2_order2_user7,1,Medal of Honor,complete,7.48,14.96,0,expanded,game_normalized_context,4,0.5315341225594145,0.20621785915355909,1
+group2_order2_user7,2,Forklift Simulator,complete,7.48,7.48,0,expanded,game_normalized_context,4,0.4979391677387082,0.20621785915355909,1
+group2_order2_user8,1,Medal of Honor,complete,0.0,0.0,0,expanded,game_normalized_context,4,0.7435462908127924,0.20621785915355909,1
+group2_order2_user8,2,Forklift Simulator,complete,0.0,0.0,0,expanded,game_normalized_context,4,0.6152450747333875,0.20621785915355909,1
+group2_order2_user9,1,Medal of Honor,complete,18.700000000000003,33.660000000000004,1,expanded,game_normalized_context,1,0.6407927895380178,0.2108796662004965,1
+group2_order2_user9,2,Forklift Simulator,complete,33.660000000000004,48.620000000000005,1,expanded,game_normalized_context,1,0.554821082567365,0.2108796662004965,1

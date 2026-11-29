@@ -1,0 +1,361 @@
+participant_id,session_number,game_name,model,actual,probability
+group1_order1_user0,1,Cooking Simulator,baseline,0,0.5596824850308606
+group1_order1_user0,2,Beat Saber,baseline,0,0.40531706344780544
+group1_order1_user1,1,Cooking Simulator,baseline,0,0.19876330749412896
+group1_order1_user1,2,Beat Saber,baseline,0,0.2603054636483685
+group1_order1_user10,1,Cooking Simulator,baseline,1,0.23344571507813752
+group1_order1_user10,2,Beat Saber,baseline,0,0.47627048646229153
+group1_order1_user11,1,Cooking Simulator,baseline,0,0.4252989328107313
+group1_order1_user11,2,Beat Saber,baseline,0,0.40585523500440973
+group1_order1_user12,1,Cooking Simulator,baseline,0,0.3759394186658691
+group1_order1_user12,2,Beat Saber,baseline,0,0.5594314232398313
+group1_order1_user13,1,Cooking Simulator,baseline,0,0.4752455241529046
+group1_order1_user13,2,Beat Saber,baseline,0,0.4514151421777776
+group1_order1_user14,1,Cooking Simulator,baseline,1,0.6252291300781199
+group1_order1_user14,2,Beat Saber,baseline,0,0.6295381075435144
+group1_order1_user2,1,Cooking Simulator,baseline,1,0.3271605724776725
+group1_order1_user2,2,Beat Saber,baseline,0,0.18350865894962115
+group1_order1_user3,1,Cooking Simulator,baseline,0,0.29828809411151547
+group1_order1_user3,2,Beat Saber,baseline,0,0.17197998283745528
+group1_order1_user4,1,Cooking Simulator,baseline,1,0.7462685502414953
+group1_order1_user4,2,Beat Saber,baseline,0,0.40764154968585603
+group1_order1_user5,1,Cooking Simulator,baseline,0,0.41228015790736766
+group1_order1_user5,2,Beat Saber,baseline,0,0.11419585290768922
+group1_order1_user6,1,Cooking Simulator,baseline,1,0.5252014766628377
+group1_order1_user6,2,Beat Saber,baseline,0,0.2642954618256645
+group1_order1_user7,1,Cooking Simulator,baseline,0,0.34022619281219363
+group1_order1_user7,2,Beat Saber,baseline,0,0.2240783988765329
+group1_order1_user8,1,Cooking Simulator,baseline,0,0.46094570328736456
+group1_order1_user8,2,Beat Saber,baseline,0,0.28920832875259367
+group1_order1_user9,1,Cooking Simulator,baseline,1,0.6795689198317355
+group1_order1_user9,2,Beat Saber,baseline,0,0.38666570681131873
+group1_order2_user0,1,Beat Saber,baseline,0,0.3579554004921281
+group1_order2_user0,2,Cooking Simulator,baseline,0,0.6695242848339948
+group1_order2_user1,1,Beat Saber,baseline,0,0.19949728860462618
+group1_order2_user1,2,Cooking Simulator,baseline,0,0.5255590714395734
+group1_order2_user10,1,Beat Saber,baseline,0,0.2862670350364891
+group1_order2_user10,2,Cooking Simulator,baseline,0,0.2256045729629694
+group1_order2_user11,1,Beat Saber,baseline,0,0.5657699077769061
+group1_order2_user11,2,Cooking Simulator,baseline,0,0.5885845302661995
+group1_order2_user12,1,Beat Saber,baseline,0,0.2064929408102048
+group1_order2_user12,2,Cooking Simulator,baseline,1,0.31395421471776525
+group1_order2_user13,1,Beat Saber,baseline,0,0.10250369010499355
+group1_order2_user13,2,Cooking Simulator,baseline,0,0.14504987185921916
+group1_order2_user14,1,Beat Saber,baseline,0,0.08166724718709358
+group1_order2_user14,2,Cooking Simulator,baseline,0,0.3750633766035601
+group1_order2_user2,1,Beat Saber,baseline,0,0.558180055707864
+group1_order2_user2,2,Cooking Simulator,baseline,1,0.53486113087034
+group1_order2_user3,1,Beat Saber,baseline,0,0.17183252236877594
+group1_order2_user3,2,Cooking Simulator,baseline,1,0.31030405537967237
+group1_order2_user4,1,Beat Saber,baseline,0,0.4191145806575122
+group1_order2_user4,2,Cooking Simulator,baseline,0,0.3794050565380496
+group1_order2_user5,1,Beat Saber,baseline,0,0.0523318644787632
+group1_order2_user5,2,Cooking Simulator,baseline,1,0.47388836469808876
+group1_order2_user6,1,Beat Saber,baseline,0,0.36893200390073516
+group1_order2_user6,2,Cooking Simulator,baseline,0,0.5411379007167086
+group1_order2_user7,1,Beat Saber,baseline,0,0.07553232922333618
+group1_order2_user7,2,Cooking Simulator,baseline,0,0.05840646453834653
+group1_order2_user8,1,Beat Saber,baseline,0,0.24275904699222361
+group1_order2_user8,2,Cooking Simulator,baseline,0,0.5758518860855554
+group1_order2_user9,1,Beat Saber,baseline,0,0.428121819507904
+group1_order2_user9,2,Cooking Simulator,baseline,0,0.5713154542681478
+group2_order1_user0,1,Forklift Simulator,baseline,0,0.5518405807555314
+group2_order1_user0,2,Medal of Honor,baseline,0,0.44094479686039373
+group2_order1_user1,1,Forklift Simulator,baseline,1,0.5186362439846631
+group2_order1_user1,2,Medal of Honor,baseline,0,0.22099710545282322
+group2_order1_user10,1,Forklift Simulator,baseline,0,0.6263710730216309
+group2_order1_user10,2,Medal of Honor,baseline,0,0.40923194765893484
+group2_order1_user11,1,Forklift Simulator,baseline,1,0.6376999575520523
+group2_order1_user11,2,Medal of Honor,baseline,0,0.32593917519928506
+group2_order1_user12,1,Forklift Simulator,baseline,0,0.6166150969557481
+group2_order1_user12,2,Medal of Honor,baseline,0,0.40602944609644576
+group2_order1_user13,1,Forklift Simulator,baseline,1,0.5540166493828594
+group2_order1_user13,2,Medal of Honor,baseline,0,0.39884819872355826
+group2_order1_user14,1,Forklift Simulator,baseline,0,0.5708079100218196
+group2_order1_user14,2,Medal of Honor,baseline,0,0.42837257873749557
+group2_order1_user2,1,Forklift Simulator,baseline,1,0.7337754826539954
+group2_order1_user2,2,Medal of Honor,baseline,1,0.6395045079588072
+group2_order1_user3,1,Forklift Simulator,baseline,0,0.6686206605089194
+group2_order1_user3,2,Medal of Honor,baseline,0,0.5170239856964242
+group2_order1_user4,1,Forklift Simulator,baseline,0,0.690406237159919
+group2_order1_user4,2,Medal of Honor,baseline,0,0.5376829704095686
+group2_order1_user5,1,Forklift Simulator,baseline,0,0.6186990122638532
+group2_order1_user5,2,Medal of Honor,baseline,0,0.303303625718697
+group2_order1_user6,1,Forklift Simulator,baseline,0,0.6535767415007062
+group2_order1_user6,2,Medal of Honor,baseline,0,0.37168858965139184
+group2_order1_user7,1,Forklift Simulator,baseline,0,0.7111385963578775
+group2_order1_user7,2,Medal of Honor,baseline,0,0.24168327831587974
+group2_order1_user8,1,Forklift Simulator,baseline,0,0.4729533459259167
+group2_order1_user8,2,Medal of Honor,baseline,0,0.2477230356634379
+group2_order1_user9,1,Forklift Simulator,baseline,0,0.4942147128801105
+group2_order1_user9,2,Medal of Honor,baseline,0,0.49453901786439985
+group2_order2_user0,1,Medal of Honor,baseline,0,0.6073408126573091
+group2_order2_user0,2,Forklift Simulator,baseline,0,0.7288649926261728
+group2_order2_user1,1,Medal of Honor,baseline,0,0.7246782121819777
+group2_order2_user1,2,Forklift Simulator,baseline,0,0.6296848916222743
+group2_order2_user10,1,Medal of Honor,baseline,0,0.6755302528231065
+group2_order2_user10,2,Forklift Simulator,baseline,0,0.6454522538720067
+group2_order2_user11,1,Medal of Honor,baseline,0,0.12041938047106315
+group2_order2_user11,2,Forklift Simulator,baseline,0,0.6530036775954396
+group2_order2_user12,1,Medal of Honor,baseline,0,0.292624624841849
+group2_order2_user12,2,Forklift Simulator,baseline,0,0.6328518857540617
+group2_order2_user13,1,Medal of Honor,baseline,1,0.6767305020126406
+group2_order2_user13,2,Forklift Simulator,baseline,1,0.36975743226438507
+group2_order2_user14,1,Medal of Honor,baseline,0,0.43302188435681893
+group2_order2_user14,2,Forklift Simulator,baseline,0,0.6844329993163453
+group2_order2_user2,1,Medal of Honor,baseline,0,0.40089748556951676
+group2_order2_user2,2,Forklift Simulator,baseline,0,0.5174979446082731
+group2_order2_user3,1,Medal of Honor,baseline,0,0.47281725051648554
+group2_order2_user3,2,Forklift Simulator,baseline,0,0.6315627729101667
+group2_order2_user4,1,Medal of Honor,baseline,0,0.36622679030385363
+group2_order2_user4,2,Forklift Simulator,baseline,1,0.5735040903266739
+group2_order2_user5,1,Medal of Honor,baseline,1,0.7613407218589019
+group2_order2_user5,2,Forklift Simulator,baseline,1,0.4976526163759391
+group2_order2_user6,1,Medal of Honor,baseline,0,0.38092826275687547
+group2_order2_user6,2,Forklift Simulator,baseline,0,0.7240276035119495
+group2_order2_user7,1,Medal of Honor,baseline,0,0.43560172856410456
+group2_order2_user7,2,Forklift Simulator,baseline,0,0.6814070686586325
+group2_order2_user8,1,Medal of Honor,baseline,0,0.6635539393097586
+group2_order2_user8,2,Forklift Simulator,baseline,0,0.7130459439696367
+group2_order2_user9,1,Medal of Honor,baseline,1,0.6058392909582992
+group2_order2_user9,2,Forklift Simulator,baseline,1,0.6461425921569037
+group1_order1_user0,1,Cooking Simulator,temporal_rotation,0,0.47967496218697525
+group1_order1_user0,2,Beat Saber,temporal_rotation,0,0.42695240767021875
+group1_order1_user1,1,Cooking Simulator,temporal_rotation,0,0.5936835945625079
+group1_order1_user1,2,Beat Saber,temporal_rotation,0,0.43249892212209246
+group1_order1_user10,1,Cooking Simulator,temporal_rotation,1,0.478951030921243
+group1_order1_user10,2,Beat Saber,temporal_rotation,0,0.48738033269036235
+group1_order1_user11,1,Cooking Simulator,temporal_rotation,0,0.4858537172427087
+group1_order1_user11,2,Beat Saber,temporal_rotation,0,0.4796730502707993
+group1_order1_user12,1,Cooking Simulator,temporal_rotation,0,0.41145535754482065
+group1_order1_user12,2,Beat Saber,temporal_rotation,0,0.42530836556918367
+group1_order1_user13,1,Cooking Simulator,temporal_rotation,0,0.44709221776021785
+group1_order1_user13,2,Beat Saber,temporal_rotation,0,0.432065672798096
+group1_order1_user14,1,Cooking Simulator,temporal_rotation,1,0.645970132396549
+group1_order1_user14,2,Beat Saber,temporal_rotation,0,0.47894237508963144
+group1_order1_user2,1,Cooking Simulator,temporal_rotation,1,0.564536473128703
+group1_order1_user2,2,Beat Saber,temporal_rotation,0,0.3871606435093301
+group1_order1_user3,1,Cooking Simulator,temporal_rotation,0,0.5478401732412244
+group1_order1_user3,2,Beat Saber,temporal_rotation,0,0.4313706466348846
+group1_order1_user4,1,Cooking Simulator,temporal_rotation,1,0.46324424474081516
+group1_order1_user4,2,Beat Saber,temporal_rotation,0,0.5137763099836352
+group1_order1_user5,1,Cooking Simulator,temporal_rotation,0,0.49902173189225757
+group1_order1_user5,2,Beat Saber,temporal_rotation,0,0.4560777003839362
+group1_order1_user6,1,Cooking Simulator,temporal_rotation,1,0.6432423465838046
+group1_order1_user6,2,Beat Saber,temporal_rotation,0,0.4595572163488865
+group1_order1_user7,1,Cooking Simulator,temporal_rotation,0,0.36552953138002536
+group1_order1_user7,2,Beat Saber,temporal_rotation,0,0.5075612554868699
+group1_order1_user8,1,Cooking Simulator,temporal_rotation,0,0.5667846839159187
+group1_order1_user8,2,Beat Saber,temporal_rotation,0,0.3800632793230884
+group1_order1_user9,1,Cooking Simulator,temporal_rotation,1,0.48732050782135355
+group1_order1_user9,2,Beat Saber,temporal_rotation,0,0.45656603045802613
+group1_order2_user0,1,Beat Saber,temporal_rotation,0,0.5094935656653842
+group1_order2_user0,2,Cooking Simulator,temporal_rotation,0,0.47982039118103453
+group1_order2_user1,1,Beat Saber,temporal_rotation,0,0.42152467143760497
+group1_order2_user1,2,Cooking Simulator,temporal_rotation,0,0.6431516358061168
+group1_order2_user10,1,Beat Saber,temporal_rotation,0,0.5970943222864045
+group1_order2_user10,2,Cooking Simulator,temporal_rotation,0,0.5678538415314052
+group1_order2_user11,1,Beat Saber,temporal_rotation,0,0.4498835912195172
+group1_order2_user11,2,Cooking Simulator,temporal_rotation,0,0.549506562670462
+group1_order2_user12,1,Beat Saber,temporal_rotation,0,0.41881702575897983
+group1_order2_user12,2,Cooking Simulator,temporal_rotation,1,0.5875231024893756
+group1_order2_user13,1,Beat Saber,temporal_rotation,0,0.48270497628800435
+group1_order2_user13,2,Cooking Simulator,temporal_rotation,0,0.57115735358532
+group1_order2_user14,1,Beat Saber,temporal_rotation,0,0.4915802103739291
+group1_order2_user14,2,Cooking Simulator,temporal_rotation,0,0.633649114919721
+group1_order2_user2,1,Beat Saber,temporal_rotation,0,0.6173100250735483
+group1_order2_user2,2,Cooking Simulator,temporal_rotation,1,0.5970725977664347
+group1_order2_user3,1,Beat Saber,temporal_rotation,0,0.5235207815920081
+group1_order2_user3,2,Cooking Simulator,temporal_rotation,1,0.47502718495733526
+group1_order2_user4,1,Beat Saber,temporal_rotation,0,0.4532555243079785
+group1_order2_user4,2,Cooking Simulator,temporal_rotation,0,0.4250329229847164
+group1_order2_user5,1,Beat Saber,temporal_rotation,0,0.4955994462339551
+group1_order2_user5,2,Cooking Simulator,temporal_rotation,1,0.5104747716065378
+group1_order2_user6,1,Beat Saber,temporal_rotation,0,0.43110038351894175
+group1_order2_user6,2,Cooking Simulator,temporal_rotation,0,0.6022275225438894
+group1_order2_user7,1,Beat Saber,temporal_rotation,0,0.5526145111990746
+group1_order2_user7,2,Cooking Simulator,temporal_rotation,0,0.718004278481474
+group1_order2_user8,1,Beat Saber,temporal_rotation,0,0.522873279291287
+group1_order2_user8,2,Cooking Simulator,temporal_rotation,0,0.5916301012725076
+group1_order2_user9,1,Beat Saber,temporal_rotation,0,0.6814288944710947
+group1_order2_user9,2,Cooking Simulator,temporal_rotation,0,0.5267445665213492
+group2_order1_user0,1,Forklift Simulator,temporal_rotation,0,0.4171300475973087
+group2_order1_user0,2,Medal of Honor,temporal_rotation,0,0.4175685221830875
+group2_order1_user1,1,Forklift Simulator,temporal_rotation,1,0.4526565124890852
+group2_order1_user1,2,Medal of Honor,temporal_rotation,0,0.4851956983324439
+group2_order1_user10,1,Forklift Simulator,temporal_rotation,0,0.4687033740835791
+group2_order1_user10,2,Medal of Honor,temporal_rotation,0,0.469050573432635
+group2_order1_user11,1,Forklift Simulator,temporal_rotation,1,0.389666636892615
+group2_order1_user11,2,Medal of Honor,temporal_rotation,0,0.37816236212809506
+group2_order1_user12,1,Forklift Simulator,temporal_rotation,0,0.47846079593030616
+group2_order1_user12,2,Medal of Honor,temporal_rotation,0,0.3465855239493776
+group2_order1_user13,1,Forklift Simulator,temporal_rotation,1,0.5032394235519171
+group2_order1_user13,2,Medal of Honor,temporal_rotation,0,0.5741601132362145
+group2_order1_user14,1,Forklift Simulator,temporal_rotation,0,0.4457612666553084
+group2_order1_user14,2,Medal of Honor,temporal_rotation,0,0.6567071695689124
+group2_order1_user2,1,Forklift Simulator,temporal_rotation,1,0.4494510191028889
+group2_order1_user2,2,Medal of Honor,temporal_rotation,1,0.36923987875254627
+group2_order1_user3,1,Forklift Simulator,temporal_rotation,0,0.4197730389934683
+group2_order1_user3,2,Medal of Honor,temporal_rotation,0,0.4232299757897143
+group2_order1_user4,1,Forklift Simulator,temporal_rotation,0,0.4406530805300625
+group2_order1_user4,2,Medal of Honor,temporal_rotation,0,0.5244566313549079
+group2_order1_user5,1,Forklift Simulator,temporal_rotation,0,0.4538563897210366
+group2_order1_user5,2,Medal of Honor,temporal_rotation,0,0.5571508387435957
+group2_order1_user6,1,Forklift Simulator,temporal_rotation,0,0.4307582914736635
+group2_order1_user6,2,Medal of Honor,temporal_rotation,0,0.39144620736491703
+group2_order1_user7,1,Forklift Simulator,temporal_rotation,0,0.44514011369142564
+group2_order1_user7,2,Medal of Honor,temporal_rotation,0,0.37373758407179547
+group2_order1_user8,1,Forklift Simulator,temporal_rotation,0,0.40711176733112714
+group2_order1_user8,2,Medal of Honor,temporal_rotation,0,0.4640317494144529
+group2_order1_user9,1,Forklift Simulator,temporal_rotation,0,0.4174193031568864
+group2_order1_user9,2,Medal of Honor,temporal_rotation,0,0.5846920078212356
+group2_order2_user0,1,Medal of Honor,temporal_rotation,0,0.4154402494693306
+group2_order2_user0,2,Forklift Simulator,temporal_rotation,0,0.40831714894689025
+group2_order2_user1,1,Medal of Honor,temporal_rotation,0,0.539022449137839
+group2_order2_user1,2,Forklift Simulator,temporal_rotation,0,0.4830341729211823
+group2_order2_user10,1,Medal of Honor,temporal_rotation,0,0.5006633317438673
+group2_order2_user10,2,Forklift Simulator,temporal_rotation,0,0.4552197967219584
+group2_order2_user11,1,Medal of Honor,temporal_rotation,0,0.4881511978970936
+group2_order2_user11,2,Forklift Simulator,temporal_rotation,0,0.40565677956560414
+group2_order2_user12,1,Medal of Honor,temporal_rotation,0,0.4327207650141032
+group2_order2_user12,2,Forklift Simulator,temporal_rotation,0,0.44153566555664736
+group2_order2_user13,1,Medal of Honor,temporal_rotation,1,0.5878252596380168
+group2_order2_user13,2,Forklift Simulator,temporal_rotation,1,0.6308326468005319
+group2_order2_user14,1,Medal of Honor,temporal_rotation,0,0.6421074850821176
+group2_order2_user14,2,Forklift Simulator,temporal_rotation,0,0.4832860500615951
+group2_order2_user2,1,Medal of Honor,temporal_rotation,0,0.5444258309691984
+group2_order2_user2,2,Forklift Simulator,temporal_rotation,0,0.5377603258127402
+group2_order2_user3,1,Medal of Honor,temporal_rotation,0,0.4681906063743719
+group2_order2_user3,2,Forklift Simulator,temporal_rotation,0,0.39757110839060433
+group2_order2_user4,1,Medal of Honor,temporal_rotation,0,0.35986500163228186
+group2_order2_user4,2,Forklift Simulator,temporal_rotation,1,0.5606209453857139
+group2_order2_user5,1,Medal of Honor,temporal_rotation,1,0.5017681811437477
+group2_order2_user5,2,Forklift Simulator,temporal_rotation,1,0.4535722022371444
+group2_order2_user6,1,Medal of Honor,temporal_rotation,0,0.4089878257519664
+group2_order2_user6,2,Forklift Simulator,temporal_rotation,0,0.45707103398190513
+group2_order2_user7,1,Medal of Honor,temporal_rotation,0,0.5778975846087382
+group2_order2_user7,2,Forklift Simulator,temporal_rotation,0,0.4390661548914429
+group2_order2_user8,1,Medal of Honor,temporal_rotation,0,0.4469595469799714
+group2_order2_user8,2,Forklift Simulator,temporal_rotation,0,0.4198907788022042
+group2_order2_user9,1,Medal of Honor,temporal_rotation,1,0.5335473372774951
+group2_order2_user9,2,Forklift Simulator,temporal_rotation,1,0.4447800314417136
+group1_order1_user0,1,Cooking Simulator,combined,0,0.46297395723718343
+group1_order1_user0,2,Beat Saber,combined,0,0.2686336478159236
+group1_order1_user1,1,Cooking Simulator,combined,0,0.23627543247950486
+group1_order1_user1,2,Beat Saber,combined,0,0.18492137976263862
+group1_order1_user10,1,Cooking Simulator,combined,1,0.24119573514758383
+group1_order1_user10,2,Beat Saber,combined,0,0.4569606518723359
+group1_order1_user11,1,Cooking Simulator,combined,0,0.2962817347132268
+group1_order1_user11,2,Beat Saber,combined,0,0.3177656859814772
+group1_order1_user12,1,Cooking Simulator,combined,0,0.28904959122277946
+group1_order1_user12,2,Beat Saber,combined,0,0.4599049099887172
+group1_order1_user13,1,Cooking Simulator,combined,0,0.40493794046222387
+group1_order1_user13,2,Beat Saber,combined,0,0.3432600636617421
+group1_order1_user14,1,Cooking Simulator,combined,1,0.8693653809616894
+group1_order1_user14,2,Beat Saber,combined,0,0.6130668944388548
+group1_order1_user2,1,Cooking Simulator,combined,1,0.34635795580659273
+group1_order1_user2,2,Beat Saber,combined,0,0.11900262419749123
+group1_order1_user3,1,Cooking Simulator,combined,0,0.4049162105706385
+group1_order1_user3,2,Beat Saber,combined,0,0.11440650404573455
+group1_order1_user4,1,Cooking Simulator,combined,1,0.7123401346480572
+group1_order1_user4,2,Beat Saber,combined,0,0.3850486642069514
+group1_order1_user5,1,Cooking Simulator,combined,0,0.4355092645399741
+group1_order1_user5,2,Beat Saber,combined,0,0.06721841301364642
+group1_order1_user6,1,Cooking Simulator,combined,1,0.7589829681407957
+group1_order1_user6,2,Beat Saber,combined,0,0.15748118980195894
+group1_order1_user7,1,Cooking Simulator,combined,0,0.1612235029074571
+group1_order1_user7,2,Beat Saber,combined,0,0.2029718211706114
+group1_order1_user8,1,Cooking Simulator,combined,0,0.5579182179431597
+group1_order1_user8,2,Beat Saber,combined,0,0.13234931979226844
+group1_order1_user9,1,Cooking Simulator,combined,1,0.7009224565412301
+group1_order1_user9,2,Beat Saber,combined,0,0.32048281558822245
+group1_order2_user0,1,Beat Saber,combined,0,0.3053333176165197
+group1_order2_user0,2,Cooking Simulator,combined,0,0.6495160764554276
+group1_order2_user1,1,Beat Saber,combined,0,0.12504949387952288
+group1_order2_user1,2,Cooking Simulator,combined,0,0.7537228301364134
+group1_order2_user10,1,Beat Saber,combined,0,0.40521640836282785
+group1_order2_user10,2,Cooking Simulator,combined,0,0.2848307668665461
+group1_order2_user11,1,Beat Saber,combined,0,0.4731088351266178
+group1_order2_user11,2,Cooking Simulator,combined,0,0.7369650220382956
+group1_order2_user12,1,Beat Saber,combined,0,0.12187831825020463
+group1_order2_user12,2,Cooking Simulator,combined,1,0.40544045284648567
+group1_order2_user13,1,Beat Saber,combined,0,0.062290500679574264
+group1_order2_user13,2,Cooking Simulator,combined,0,0.16046284798596605
+group1_order2_user14,1,Beat Saber,combined,0,0.0534645854027025
+group1_order2_user14,2,Cooking Simulator,combined,0,0.5842283813499859
+group1_order2_user2,1,Beat Saber,combined,0,0.6858228981372474
+group1_order2_user2,2,Cooking Simulator,combined,1,0.6791184656345888
+group1_order2_user3,1,Beat Saber,combined,0,0.1690707493412857
+group1_order2_user3,2,Cooking Simulator,combined,1,0.1961057199020283
+group1_order2_user4,1,Beat Saber,combined,0,0.37029015776300817
+group1_order2_user4,2,Cooking Simulator,combined,0,0.3350413983242268
+group1_order2_user5,1,Beat Saber,combined,0,0.030299952631199042
+group1_order2_user5,2,Cooking Simulator,combined,1,0.39018895364324063
+group1_order2_user6,1,Beat Saber,combined,0,0.26334187031986916
+group1_order2_user6,2,Cooking Simulator,combined,0,0.7025145784185455
+group1_order2_user7,1,Beat Saber,combined,0,0.07631301198862024
+group1_order2_user7,2,Cooking Simulator,combined,0,0.15958064068448466
+group1_order2_user8,1,Beat Saber,combined,0,0.2278338238114755
+group1_order2_user8,2,Cooking Simulator,combined,0,0.7417196271320541
+group1_order2_user9,1,Beat Saber,combined,0,0.5707291600178303
+group1_order2_user9,2,Cooking Simulator,combined,0,0.5978554822024021
+group2_order1_user0,1,Forklift Simulator,combined,0,0.39424232365855966
+group2_order1_user0,2,Medal of Honor,combined,0,0.35642282662695174
+group2_order1_user1,1,Forklift Simulator,combined,1,0.4618884607488416
+group2_order1_user1,2,Medal of Honor,combined,0,0.13440945427434603
+group2_order1_user10,1,Forklift Simulator,combined,0,0.5285139833432918
+group2_order1_user10,2,Medal of Honor,combined,0,0.4876385902960061
+group2_order1_user11,1,Forklift Simulator,combined,1,0.5136956536870912
+group2_order1_user11,2,Medal of Honor,combined,0,0.17139560004500953
+group2_order1_user12,1,Forklift Simulator,combined,0,0.5943353754475489
+group2_order1_user12,2,Medal of Honor,combined,0,0.21097004249685902
+group2_order1_user13,1,Forklift Simulator,combined,1,0.5373657761061693
+group2_order1_user13,2,Medal of Honor,combined,0,0.4469654520816453
+group2_order1_user14,1,Forklift Simulator,combined,0,0.4539060356686395
+group2_order1_user14,2,Medal of Honor,combined,0,0.5564608048317919
+group2_order1_user2,1,Forklift Simulator,combined,1,0.6610887627099932
+group2_order1_user2,2,Medal of Honor,combined,1,0.5090640433091412
+group2_order1_user3,1,Forklift Simulator,combined,0,0.5640176817133334
+group2_order1_user3,2,Medal of Honor,combined,0,0.3317812471326171
+group2_order1_user4,1,Forklift Simulator,combined,0,0.5924800080376421
+group2_order1_user4,2,Medal of Honor,combined,0,0.5748793648587915
+group2_order1_user5,1,Forklift Simulator,combined,0,0.5405511092171074
+group2_order1_user5,2,Medal of Honor,combined,0,0.3119214117503762
+group2_order1_user6,1,Forklift Simulator,combined,0,0.5401909450739971
+group2_order1_user6,2,Medal of Honor,combined,0,0.3580361139237494
+group2_order1_user7,1,Forklift Simulator,combined,0,0.65013523383644
+group2_order1_user7,2,Medal of Honor,combined,0,0.10152632272544122
+group2_order1_user8,1,Forklift Simulator,combined,0,0.377866043337521
+group2_order1_user8,2,Medal of Honor,combined,0,0.1724356839251648
+group2_order1_user9,1,Forklift Simulator,combined,0,0.40063247408648645
+group2_order1_user9,2,Medal of Honor,combined,0,0.6967707355799619
+group2_order2_user0,1,Medal of Honor,combined,0,0.5583198647147686
+group2_order2_user0,2,Forklift Simulator,combined,0,0.6395636536233915
+group2_order2_user1,1,Medal of Honor,combined,0,0.7463888730924474
+group2_order2_user1,2,Forklift Simulator,combined,0,0.6642412753489669
+group2_order2_user10,1,Medal of Honor,combined,0,0.6728302079749722
+group2_order2_user10,2,Forklift Simulator,combined,0,0.5919014956309977
+group2_order2_user11,1,Medal of Honor,combined,0,0.10800430190675801
+group2_order2_user11,2,Forklift Simulator,combined,0,0.5279180270851633
+group2_order2_user12,1,Medal of Honor,combined,0,0.3091953442655686
+group2_order2_user12,2,Forklift Simulator,combined,0,0.5428265511823853
+group2_order2_user13,1,Medal of Honor,combined,1,0.786627721840265
+group2_order2_user13,2,Forklift Simulator,combined,1,0.5515090374386802
+group2_order2_user14,1,Medal of Honor,combined,0,0.5348954586181913
+group2_order2_user14,2,Forklift Simulator,combined,0,0.635649572677234
+group2_order2_user2,1,Medal of Honor,combined,0,0.47149770486340714
+group2_order2_user2,2,Forklift Simulator,combined,0,0.481716962430611
+group2_order2_user3,1,Medal of Honor,combined,0,0.5375336101810966
+group2_order2_user3,2,Forklift Simulator,combined,0,0.4901712633029631
+group2_order2_user4,1,Medal of Honor,combined,0,0.2559591794911448
+group2_order2_user4,2,Forklift Simulator,combined,1,0.6230128086380358
+group2_order2_user5,1,Medal of Honor,combined,1,0.7547274610009957
+group2_order2_user5,2,Forklift Simulator,combined,1,0.46804809533068203
+group2_order2_user6,1,Medal of Honor,combined,0,0.17570616657768182
+group2_order2_user6,2,Forklift Simulator,combined,0,0.6646161919529477
+group2_order2_user7,1,Medal of Honor,combined,0,0.6592742646511236
+group2_order2_user7,2,Forklift Simulator,combined,0,0.58259959910702
+group2_order2_user8,1,Medal of Honor,combined,0,0.5914278068514179
+group2_order2_user8,2,Forklift Simulator,combined,0,0.6443886118724618
+group2_order2_user9,1,Medal of Honor,combined,1,0.699797927268609
+group2_order2_user9,2,Forklift Simulator,combined,1,0.6007460738333508

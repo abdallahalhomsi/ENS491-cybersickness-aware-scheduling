@@ -1,0 +1,37 @@
+model,game,sessions,high_risk,roc_auc,pr_auc
+original_acceleration,Beat Saber,30,0,,
+original_acceleration,Cooking Simulator,30,10,0.595,0.42730503795721186
+original_acceleration,Forklift Simulator,30,8,0.42613636363636365,0.25292358104858104
+original_acceleration,Medal of Honor,30,4,0.9615384615384616,0.6791666666666667
+3d_acceleration_std_only,Beat Saber,30,0,,
+3d_acceleration_std_only,Cooking Simulator,30,10,0.605,0.4364973815613202
+3d_acceleration_std_only,Forklift Simulator,30,8,0.4318181818181818,0.2536477873977874
+3d_acceleration_std_only,Medal of Honor,30,4,0.951923076923077,0.6458333333333333
+3d_acceleration,Beat Saber,30,0,,
+3d_acceleration,Cooking Simulator,30,10,0.575,0.4157851067061593
+3d_acceleration,Forklift Simulator,30,8,0.42045454545454547,0.2505494967994968
+3d_acceleration,Medal of Honor,30,4,0.9230769230769231,0.5902777777777778
+3d_jerk,Beat Saber,30,0,,
+3d_jerk,Cooking Simulator,30,10,0.5499999999999999,0.3984307359307359
+3d_jerk,Forklift Simulator,30,8,0.36363636363636365,0.226372674728653
+3d_jerk,Medal of Honor,30,4,0.8942307692307693,0.475
+direction_changes,Beat Saber,30,0,,
+direction_changes,Cooking Simulator,30,10,0.46499999999999997,0.3225754800754801
+direction_changes,Forklift Simulator,30,8,0.15340909090909088,0.18094231790859583
+direction_changes,Medal of Honor,30,4,0.8365384615384616,0.37380952380952376
+angular_speed_changes,Beat Saber,30,0,,
+angular_speed_changes,Cooking Simulator,30,10,0.605,0.39827505827505827
+angular_speed_changes,Forklift Simulator,30,8,0.5056818181818181,0.28112107799607794
+angular_speed_changes,Medal of Honor,30,4,0.8461538461538461,0.36964285714285716
+3d_acceleration_plus_jerk,Beat Saber,30,0,,
+3d_acceleration_plus_jerk,Cooking Simulator,30,10,0.5650000000000001,0.4033145839667579
+3d_acceleration_plus_jerk,Forklift Simulator,30,8,0.3920454545454546,0.23777477152477153
+3d_acceleration_plus_jerk,Medal of Honor,30,4,0.9134615384615384,0.5527777777777777
+all_advanced,Beat Saber,30,0,,
+all_advanced,Cooking Simulator,30,10,0.54,0.3900541125541126
+all_advanced,Forklift Simulator,30,8,0.2443181818181818,0.20443641607434712
+all_advanced,Medal of Honor,30,4,0.951923076923077,0.8611111111111112
+original_plus_advanced,Beat Saber,30,0,,
+original_plus_advanced,Cooking Simulator,30,10,0.54,0.3900541125541126
+original_plus_advanced,Forklift Simulator,30,8,0.2443181818181818,0.20435508436258062
+original_plus_advanced,Medal of Honor,30,4,0.9326923076923077,0.7152777777777778
