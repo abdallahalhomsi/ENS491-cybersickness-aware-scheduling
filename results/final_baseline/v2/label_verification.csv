@@ -1,0 +1,21 @@
+check,expected,observed,passed,detail
+subscale N items match Kennedy (1993),"['burping', 'difficulty concentrating', 'general discomfort', 'increased salivation', 'nausea', 'stomach awareness', 'sweating']","['burping', 'difficulty concentrating', 'general discomfort', 'increased salivation', 'nausea', 'stomach awareness', 'sweating']",True,missing: []; extra: []
+subscale O items match Kennedy (1993),"['blurred vision', 'difficulty concentrating', 'difficulty focusing', 'eyestrain', 'fatigue', 'general discomfort', 'headache']","['blurred vision', 'difficulty concentrating', 'difficulty focusing', 'eyestrain', 'fatigue', 'general discomfort', 'headache']",True,missing: []; extra: []
+subscale D items match Kennedy (1993),"['blurred vision', 'difficulty focusing', 'dizziness (eyes closed)', 'dizziness (eyes open)', 'fullness of the head', 'nausea', 'vertigo']","['blurred vision', 'difficulty focusing', 'dizziness (eyes closed)', 'dizziness (eyes open)', 'fullness of the head', 'nausea', 'vertigo']",True,missing: []; extra: []
+weight N,9.54,9.54,True,
+weight O,7.58,7.58,True,
+weight D,13.92,13.92,True,
+Kennedy maximum total (all items Severe),235.62,235.62,True,
+total weight,3.74,3.74,True,
+Kennedy total >= legacy total for every questionnaire,all 280,280 of 280,True,
+maximum observed Kennedy total <= 235.62,<= 235.62,149.60000000000002,True,
+no session flips high -> low,0,0,True,
+stored questset_sessions_with_ssq_kennedy.csv post_ssq_total equals recomputation,0,1.4210854715202004e-14,True,
+stored questset_sessions_with_ssq_kennedy.csv pre_ssq_total equals recomputation,0,0.0,True,
+stored questset_sessions_with_ssq_kennedy.csv post_ssq_total_legacy equals recomputation,0,1.4210854715202004e-14,True,
+stored questset_sessions_with_ssq_kennedy.csv high_risk equals recomputation,0,0,True,
+legacy scorer reproduces the old pipeline labels (138 sessions),0,1.4210854715202004e-14,True,
+Questset-provided SSQ totals available for comparison,a totals column,none: raw SSQ.csv has only the 16 item ratings; no totals in data/ or the repo,True,agreement with official totals cannot be assessed
+hand computation group1_order1_user0 s1,"legacy 26.18, Kennedy 33.66","legacy 7x3.74=26.18, Kennedy (6+1+2)x3.74=33.66",True,low -> high flip
+hand computation group1_order1_user13 s1,"legacy 22.44, Kennedy 33.66","legacy 6x3.74=22.44, Kennedy (6+1+2)x3.74=33.66",True,low -> high flip
+hand computation group1_order1_user5 s2,"legacy 26.18, Kennedy 44.88","legacy 7x3.74=26.18, Kennedy (3+7+2)x3.74=44.88",True,low -> high flip

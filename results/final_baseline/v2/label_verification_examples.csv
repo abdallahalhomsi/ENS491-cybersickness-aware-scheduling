@@ -1,0 +1,49 @@
+participant_id,session_number,game,item,rating,score,in_N,in_O,in_D
+group1_order1_user0,1,Cooking Simulator,General discomfort,Slight,1,True,True,False
+group1_order1_user0,1,Cooking Simulator,Fatigue,None,0,False,True,False
+group1_order1_user0,1,Cooking Simulator,Headache,None,0,False,True,False
+group1_order1_user0,1,Cooking Simulator,Eyestrain,None,0,False,True,False
+group1_order1_user0,1,Cooking Simulator,Difficulty focusing,None,0,False,True,True
+group1_order1_user0,1,Cooking Simulator,Increased salivation,Slight,1,True,False,False
+group1_order1_user0,1,Cooking Simulator,Nausea,Slight,1,True,False,True
+group1_order1_user0,1,Cooking Simulator,Difficulty concentrating,None,0,True,True,False
+group1_order1_user0,1,Cooking Simulator,Fullness of the head,None,0,False,False,True
+group1_order1_user0,1,Cooking Simulator,Blurred vision,None,0,False,True,True
+group1_order1_user0,1,Cooking Simulator,Dizziness (eyes closed),Slight,1,False,False,True
+group1_order1_user0,1,Cooking Simulator,Dizziness (eyes open),None,0,False,False,True
+group1_order1_user0,1,Cooking Simulator,Vertigo,None,0,False,False,True
+group1_order1_user0,1,Cooking Simulator,Stomach awareness,Slight,1,True,False,False
+group1_order1_user0,1,Cooking Simulator,Burping,None,0,True,False,False
+group1_order1_user0,1,Cooking Simulator,Sweating,Moderate,2,True,False,False
+group1_order1_user13,1,Cooking Simulator,General discomfort,Slight,1,True,True,False
+group1_order1_user13,1,Cooking Simulator,Fatigue,None,0,False,True,False
+group1_order1_user13,1,Cooking Simulator,Headache,None,0,False,True,False
+group1_order1_user13,1,Cooking Simulator,Eyestrain,None,0,False,True,False
+group1_order1_user13,1,Cooking Simulator,Difficulty focusing,None,0,False,True,True
+group1_order1_user13,1,Cooking Simulator,Increased salivation,None,0,True,False,False
+group1_order1_user13,1,Cooking Simulator,Nausea,Moderate,2,True,False,True
+group1_order1_user13,1,Cooking Simulator,Difficulty concentrating,None,0,True,True,False
+group1_order1_user13,1,Cooking Simulator,Fullness of the head,None,0,False,False,True
+group1_order1_user13,1,Cooking Simulator,Blurred vision,None,0,False,True,True
+group1_order1_user13,1,Cooking Simulator,Dizziness (eyes closed),None,0,False,False,True
+group1_order1_user13,1,Cooking Simulator,Dizziness (eyes open),None,0,False,False,True
+group1_order1_user13,1,Cooking Simulator,Vertigo,None,0,False,False,True
+group1_order1_user13,1,Cooking Simulator,Stomach awareness,Slight,1,True,False,False
+group1_order1_user13,1,Cooking Simulator,Burping,None,0,True,False,False
+group1_order1_user13,1,Cooking Simulator,Sweating,Moderate,2,True,False,False
+group1_order1_user5,2,Beat Saber,General discomfort,Slight,1,True,True,False
+group1_order1_user5,2,Beat Saber,Fatigue,Moderate,2,False,True,False
+group1_order1_user5,2,Beat Saber,Headache,None,0,False,True,False
+group1_order1_user5,2,Beat Saber,Eyestrain,None,0,False,True,False
+group1_order1_user5,2,Beat Saber,Difficulty focusing,Moderate,2,False,True,True
+group1_order1_user5,2,Beat Saber,Increased salivation,None,0,True,False,False
+group1_order1_user5,2,Beat Saber,Nausea,None,0,True,False,True
+group1_order1_user5,2,Beat Saber,Difficulty concentrating,Moderate,2,True,True,False
+group1_order1_user5,2,Beat Saber,Fullness of the head,None,0,False,False,True
+group1_order1_user5,2,Beat Saber,Blurred vision,None,0,False,True,True
+group1_order1_user5,2,Beat Saber,Dizziness (eyes closed),None,0,False,False,True
+group1_order1_user5,2,Beat Saber,Dizziness (eyes open),None,0,False,False,True
+group1_order1_user5,2,Beat Saber,Vertigo,None,0,False,False,True
+group1_order1_user5,2,Beat Saber,Stomach awareness,None,0,True,False,False
+group1_order1_user5,2,Beat Saber,Burping,None,0,True,False,False
+group1_order1_user5,2,Beat Saber,Sweating,None,0,True,False,False

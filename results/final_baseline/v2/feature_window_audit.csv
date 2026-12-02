@@ -1,0 +1,29 @@
+feature_set,window_s,verification,sessions_compared,max_abs_difference,passed
+acceleration (mean/std/p95),60.0,recomputed from pose rows with 0 <= t <= 60 vs saved session_conflict_scores,111,4.440892098500626e-16,True
+M2 accumulated conflict,60.0,observer replayed on pose rows with 0 <= t <= 60 vs saved value,111,7.105427357601002e-15,True
+network (14 features),60.0,recomputed from packets with 0 <= t < 60 vs saved first_minute_traffic.csv,132,5.684341886080802e-14,True
+network window-parameterised copy,60.0,"traffic_details_window(.,60) vs original evaluate_svc_network.traffic_details",132,0.0,True
+Lin queue inputs,60.0,prepare_trace keeps raw rows with 0 <= t <= 60 (lin.WINDOW); recomputed vs v1 cache,132,2.220446049250313e-16,True
+M4,60.0,code path: results/mathematical_baseline_development/evaluate.py reconstruct() uses trace rows with 0 <= t <= window and asserts its conflict integral equals M2,111,,True
+Jin window statistics,60.0,evaluate_jin_baseline.resample_2hz keeps rows with 0 <= t <= horizon; computed here with horizon = 60,132,,True
+"pre-SSQ, game, pairing/order",0.0,known before the session starts,132,,True
+session duration / post-SSQ,,not in any feature list; duration is kept only as duration_s_audit_only for this audit,132,,True
+correlation with session duration: 1min_acceleration_mean,60.0,"Spearman rho, 111 cohort (information only)",111,-0.06294313794313794,
+correlation with session duration: 1min_acceleration_std,60.0,"Spearman rho, 111 cohort (information only)",111,-0.044919269919269915,
+correlation with session duration: 1min_acceleration_p95,60.0,"Spearman rho, 111 cohort (information only)",111,-0.05978413478413478,
+correlation with session duration: accumulated,60.0,"Spearman rho, 111 cohort (information only)",111,-0.06926114426114426,
+correlation with session duration: M4,60.0,"Spearman rho, 111 cohort (information only)",111,-0.1243243243243243,
+correlation with session duration: bitrate_mbps_dl,60.0,"Spearman rho, 111 cohort (information only)",111,0.0477974727974728,
+correlation with session duration: bitrate_mbps_ul,60.0,"Spearman rho, 111 cohort (information only)",111,0.009977184977184977,
+correlation with session duration: dl_mbps_1s_cv,60.0,"Spearman rho, 111 cohort (information only)",111,-0.034468234468234465,
+correlation with session duration: ul_mbps_1s_cv,60.0,"Spearman rho, 111 cohort (information only)",111,-0.061583011583011577,
+correlation with session duration: dl_mbps_100ms_peak_mean,60.0,"Spearman rho, 111 cohort (information only)",111,0.02798350298350298,
+correlation with session duration: dl_iat_p95,60.0,"Spearman rho, 111 cohort (information only)",111,-0.039970340340593304,
+correlation with session duration: dl_iat_cv,60.0,"Spearman rho, 111 cohort (information only)",111,-0.006633906633906633,
+correlation with session duration: ul_iat_cv,60.0,"Spearman rho, 111 cohort (information only)",111,-0.01403123903123903,
+correlation with session duration: dl_packet_size_p95,60.0,"Spearman rho, 111 cohort (information only)",111,-0.001326103407656921,
+correlation with session duration: ul_packet_size_mean,60.0,"Spearman rho, 111 cohort (information only)",111,0.04809057034013247,
+correlation with session duration: dl_ul_packet_ratio,60.0,"Spearman rho, 111 cohort (information only)",111,-0.004817479817479817,
+correlation with session duration: frame5_gap_p95_ms,60.0,"Spearman rho, 111 cohort (information only)",111,-0.028360828360828358,
+correlation with session duration: frame5_long_gap_fraction,60.0,"Spearman rho, 111 cohort (information only)",111,0.007050735018301929,
+correlation with session duration: frame5_groups_per_s,60.0,"Spearman rho, 111 cohort (information only)",111,-0.02403945296083502,

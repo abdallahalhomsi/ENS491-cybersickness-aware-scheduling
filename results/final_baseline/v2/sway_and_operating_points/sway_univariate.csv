@@ -1,0 +1,13 @@
+feature,group,sessions,observed,high_risk,missing_fraction,retained,auc_higher_risk,direction
+horizontal_rms_m,Overall,111,86,29,0.22522522522522523,False,0.32667876588021777,lower
+horizontal_rms_m,Cooking Simulator,31,24,10,0.22580645161290322,False,0.4642857142857143,lower
+horizontal_rms_m,Forklift Simulator,34,22,12,0.35294117647058826,False,0.5583333333333333,higher
+vertical_rms_m,Overall,111,86,29,0.22522522522522523,False,0.4053236539624924,lower
+vertical_rms_m,Cooking Simulator,31,24,10,0.22580645161290322,False,0.4928571428571429,lower
+vertical_rms_m,Forklift Simulator,34,22,12,0.35294117647058826,False,0.525,higher
+path_m_per_s,Overall,111,86,29,0.22522522522522523,False,0.35329703569267995,lower
+path_m_per_s,Cooking Simulator,31,24,10,0.22580645161290322,False,0.5,neutral
+path_m_per_s,Forklift Simulator,34,22,12,0.35294117647058826,False,0.7,higher
+power_01_1_share,Overall,111,0,0,1.0,False,,unavailable
+power_01_1_share,Cooking Simulator,31,0,0,1.0,False,,unavailable
+power_01_1_share,Forklift Simulator,34,0,0,1.0,False,,unavailable

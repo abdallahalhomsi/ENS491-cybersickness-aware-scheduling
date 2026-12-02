@@ -1,0 +1,16 @@
+window,cohort,n,positives,high_risk_lost_vs_60
+60,available,111,37,0
+60,lasts_300,109,35,0
+60,common_300,109,35,0
+120,available,111,37,0
+120,lasts_300,109,35,0
+120,common_300,109,35,0
+180,available,111,37,0
+180,lasts_300,109,35,0
+180,common_300,109,35,0
+300,available,109,35,2
+300,lasts_300,109,35,0
+300,common_300,109,35,0
+full,available,111,37,0
+full,lasts_300,109,35,0
+full,common_300,109,35,0
