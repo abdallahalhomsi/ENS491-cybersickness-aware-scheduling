@@ -1,0 +1,5 @@
+model,kernel_build_ms,cached_update_us,summary_us,kernel_payload_bytes,belief_payload_bytes
+fixed,6.478149999999999,15.935,74.165,720000,2400
+redrawn,20.8203,16.1035,73.3885,720000,2400
+persistent_type,20.761699999999998,67.245,75.1625,2160000,7200
+persistent_motion,7.5296,70.8755,74.5215,2160000,7200

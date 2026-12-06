@@ -27,7 +27,8 @@ import numpy as np
 import pandas as pd
 
 from src.models import evaluate_svc_baseline as svc
-from .dynamics import DynamicsParameters, Exposure
+from .dynamics import Exposure
+from .public_parameters import MOTION_ONLY_PARAMS as PARAMS
 from .transitions import transition_matrix
 
 
@@ -42,19 +43,6 @@ KEY = ["participant_id", "session_number"]
 WINDOW = 180
 BLOCK = 30
 BANDWIDTH_HZ = 6
-
-# Demonstration parameters, not calibrated to sickness data.
-PARAMS = DynamicsParameters(
-    motion_weight=0.018,
-    flow_weight=0.0,
-    delay_weight=0.0,
-    expiry_weight=0.0,
-    interaction_weight=0.0,
-    recovery_base=0.004,
-    recovery_state=0.002,
-    noise_sd=0.012,
-)
-
 
 def read_movement(folder, relative):
     """Read extracted Questset CSV or its ZIP member."""

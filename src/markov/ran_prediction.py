@@ -20,7 +20,6 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
 
 from .dynamics import Exposure
 from .interface import (
@@ -29,13 +28,7 @@ from .interface import (
     collapse_to_three_states,
     burden_grid,
 )
-from .network_scenarios import (
-    SCENARIOS,
-    SCENARIO_PARAMS,
-    IMPAIRMENT_START,
-    IMPAIRMENT_END,
-)
-from .questset_exposure import WINDOW
+from .public_parameters import SCENARIO_PARAMS
 
 
 OUT = Path("results/markov")
@@ -136,7 +129,8 @@ def predict_next(
 
 
 def network_observation(second, delay, expiry):
-    """Return network inputs for the current second."""
+    """Return scenario telemetry for the offline demonstration."""
+    from .network_scenarios import IMPAIRMENT_END, IMPAIRMENT_START
 
     impaired = (
         IMPAIRMENT_START <= second < IMPAIRMENT_END
@@ -149,6 +143,10 @@ def network_observation(second, delay, expiry):
 
 
 def run_scenario(name, delay, expiry):
+    import pandas as pd
+
+    from .questset_exposure import WINDOW
+
     distribution = initial_distribution(
         n_bins=N_BINS
     )
@@ -183,6 +181,11 @@ def run_scenario(name, delay, expiry):
 
 
 def main():
+    import pandas as pd
+
+    from .network_scenarios import SCENARIOS
+    from .questset_exposure import WINDOW
+
     OUT.mkdir(parents=True, exist_ok=True)
 
     results = []

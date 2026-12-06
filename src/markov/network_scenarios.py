@@ -12,7 +12,6 @@ Run:
     python3 -m src.markov.network_scenarios
 """
 
-from dataclasses import replace
 from pathlib import Path
 
 import numpy as np
@@ -23,7 +22,8 @@ from .interface import (
     advance_hidden_distribution,
     initial_distribution,
 )
-from .questset_exposure import PARAMS, WINDOW
+from .public_parameters import MOTION_ONLY_PARAMS as PARAMS, SCENARIO_PARAMS
+from .questset_exposure import WINDOW
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -31,15 +31,6 @@ OUT = ROOT / "results/markov"
 SOURCE = OUT / "questset_m2_second_exposure.csv"
 
 N_BINS = 300
-
-# Provisional network-related coefficients.
-# These must NOT be interpreted as fitted effects.
-SCENARIO_PARAMS = replace(
-    PARAMS,
-    delay_weight=0.002,
-    expiry_weight=0.004,
-    interaction_weight=0.002,
-)
 
 SCENARIOS = {
     "no_impairment": (0.0, 0.0),

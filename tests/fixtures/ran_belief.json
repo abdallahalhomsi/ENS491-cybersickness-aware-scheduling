@@ -1,0 +1,39 @@
+{
+  "model": "src.markov.ran_prediction.predict_next at 47a4b52",
+  "n_bins": 300,
+  "state_order": ["comfortable", "mild", "high"],
+  "dt_s": 1,
+  "start_timestamp_s": 0,
+  "delay_reference_ms": 50.0,
+  "motion_levels": [0.15, 0.35, 0.55],
+  "motion_weights": [0.25, 0.50, 0.25],
+  "initial_bin_indices": [49, 149, 199, 249],
+  "initial_bin_probabilities": [0.1, 0.2, 0.3, 0.4],
+  "absolute_tolerance": 1e-10,
+  "windows": [
+    {
+      "input": {
+        "timestamp_s": 1,
+        "delay_ms": 20.0,
+        "deadline_expiry_ratio": 0.3,
+        "on_time_delivery_ratio": 0.7
+      },
+      "normalized_delay": 0.4,
+      "probabilities": [0.1, 0.335297878963928, 0.5647021210360721],
+      "risk": 0.5647021210360721,
+      "selected_bin_probabilities": [0.010186157815841698, 0.020718921878286358, 0.03130729783645161, 0.042019804881497765]
+    },
+    {
+      "input": {
+        "timestamp_s": 2,
+        "delay_ms": 65.0,
+        "deadline_expiry_ratio": 0.1,
+        "on_time_delivery_ratio": 0.9
+      },
+      "normalized_delay": 1.0,
+      "probabilities": [0.1, 0.3163816459636534, 0.5836183540363465],
+      "risk": 0.5836183540363465,
+      "selected_bin_probabilities": [0.006760900194797018, 0.014002557846343, 0.021327068636373854, 0.028831452294090246]
+    }
+  ]
+}
