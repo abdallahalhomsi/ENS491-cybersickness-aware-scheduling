@@ -242,7 +242,9 @@ def verify_production_replay(windows, expected):
     """Drive the production API with raw telemetry units and compare full beliefs."""
     estimator = RANBeliefEstimator(delay_reference_ms=DELAY_REFERENCE_MS)
     estimator.initialize_user("verification-session", timestamp_s=0)
-    for second, (observation, belief) in enumerate(zip(windows, expected, strict=True), start=1):
+    if len(windows) != len(expected):
+        raise ValueError('Replay length mismatch')
+    for second, (observation, belief) in enumerate(zip(windows, expected), start=1):
         estimator.update_user(
             "verification-session", timestamp_s=second,
             delay_ms=observation.delay * DELAY_REFERENCE_MS,

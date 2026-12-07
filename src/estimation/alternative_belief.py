@@ -1,4 +1,5 @@
 """Experimental startup priors and forward-only continuous particles."""
+from __future__ import annotations
 
 import numpy as np
 

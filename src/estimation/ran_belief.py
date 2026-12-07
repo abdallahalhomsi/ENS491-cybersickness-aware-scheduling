@@ -1,5 +1,7 @@
 """Track one motion-blind fine-grid belief per active RAN user."""
 
+from __future__ import annotations
+
 from collections.abc import Callable, Hashable, Sequence
 from dataclasses import dataclass, replace
 from math import isfinite
