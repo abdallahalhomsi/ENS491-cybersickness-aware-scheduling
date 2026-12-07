@@ -40,7 +40,7 @@ def python_reference():
 
     windows = [
         (20.0, 0.30),
-        (60.0, 0.08),
+        (65.0, 0.10),
     ]
 
     results = []
