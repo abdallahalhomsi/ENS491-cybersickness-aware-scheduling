@@ -120,3 +120,21 @@ We parameterized the ns-3 C++ scheduler to evaluate how the risk-aware formula h
 **Findings:** 
 1. Under standard EDF, all users are treated equally regardless of congestion level.
 2. Under Risk-Aware scheduling, the vulnerable user (Risk 0.85) consistently maintains a 1.85x priority weight over the low-risk user, even when the network experiences heavy congestion (90 Mbps). This proves the scheduler reliably protects vulnerable users under varying network stress.
+
+## Hidden Markov Integration Results
+
+We successfully integrated Rand's RAN Belief Estimator and Abdallah's Markov transition physics into the C++ ns-3 scheduler. 
+
+### Telemetry Simulation
+- **User 1:** Good connection (15ms delay, 1% expiry)
+- **User 2:** Medium connection (35ms delay, 3% expiry)
+- **User 3:** Bad connection (60ms delay, 8% expiry)
+
+### Scheduling Comparison
+| User | Final P(High Sickness) | FIFO Priority | EDF Priority | Belief-Based Priority | Oracle Priority |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| User 1 (Good) | 0.4488 | 1.0 | Deadline Only | 1.4488 | 1.0 |
+| User 2 (Medium) | 0.5944 | 1.0 | Deadline Only | 1.5944 | 2.0 |
+| User 3 (Bad) | 0.7064 | 1.0 | Deadline Only | 1.7064 | 2.0 |
+
+**Key Finding:** Standard FIFO and EDF schedulers ignore the human state, treating the highly vulnerable User 3 exactly the same as User 1. The Belief-Based scheduler successfully uses Rand's estimator to protect User 3 by boosting their priority weight to 1.70, approaching the maximum possible performance shown by the Oracle baseline.

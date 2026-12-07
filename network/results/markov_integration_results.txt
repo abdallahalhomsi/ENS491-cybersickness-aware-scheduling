@@ -1,0 +1,36 @@
+./ns3 run "vr-risk-scheduler --mode=0 --load=50"
+./ns3 run "vr-risk-scheduler --mode=1 --load=50"
+./ns3 run "vr-risk-scheduler --mode=2 --load=50"
+./ns3 run "vr-risk-scheduler --mode=3 --load=50"
+--- Running Simulation: Mode=FIFO, Load=50Mbps ---
+
+--- FINAL BELIEF STATES ---
+User 1 | P(High Sickness): 0.4488 | Priority: 1.0 (FIFO)
+User 2 | P(High Sickness): 0.5944 | Priority: 1.0 (FIFO)
+User 3 | P(High Sickness): 0.7064 | Priority: 1.0 (FIFO)
+
+Simulation finished successfully.
+--- Running Simulation: Mode=EDF, Load=50Mbps ---
+
+--- FINAL BELIEF STATES ---
+User 1 | P(High Sickness): 0.4488 | Priority: EDF (Deadline Only)
+User 2 | P(High Sickness): 0.5944 | Priority: EDF (Deadline Only)
+User 3 | P(High Sickness): 0.7064 | Priority: EDF (Deadline Only)
+
+Simulation finished successfully.
+--- Running Simulation: Mode=Belief, Load=50Mbps ---
+
+--- FINAL BELIEF STATES ---
+User 1 | P(High Sickness): 0.4488 | Priority Weight: 1.4488 (Belief-Based)
+User 2 | P(High Sickness): 0.5944 | Priority Weight: 1.5944 (Belief-Based)
+User 3 | P(High Sickness): 0.7064 | Priority Weight: 1.7064 (Belief-Based)
+
+Simulation finished successfully.
+--- Running Simulation: Mode=Oracle, Load=50Mbps ---
+
+--- FINAL BELIEF STATES ---
+User 1 | P(High Sickness): 0.4488 | Priority Weight: 1 (Oracle)
+User 2 | P(High Sickness): 0.5944 | Priority Weight: 2 (Oracle)
+User 3 | P(High Sickness): 0.7064 | Priority Weight: 2 (Oracle)
+
+Simulation finished successfully.
