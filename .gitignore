@@ -26,3 +26,15 @@ network/parity/markov_parity
 
 # Superseded FMS experiments
 three_state_model/archive/
+
+# Participant-level derived research data
+results/markov/kennedy_aligned_movement_features.csv
+results/markov/endpoint_feasibility_oof.csv
+results/markov/endpoint_worst_movement_errors.csv
+results/markov/motion_prior_grouped_oof.csv
+results/markov/questset_motion_prior_sessions.csv
+
+results/markov/questset_m2_second_exposure.csv
+
+three_state_model/validation_results/motion_audit_sessions.csv
+three_state_model/validation_results/fms_dynamics_group_errors.csv

@@ -1,0 +1,9 @@
+variable,status,reason
+Head motion / rotation,Measured,"Movement positions, orientations and timestamps"
+Traffic volume / direction,Measured,"Packet timestamps, sizes and UL/DL direction"
+Final sickness outcome,Measured at endpoints,Pre/post SSQ questionnaires
+Network delay,Not directly identified,Packet timestamps alone do not provide latency
+Frame drops / expiry,Not directly identified,Requires matching sent/received frames or simulation
+Optical flow,Not directly identified,Cannot infer actual optical flow from packet size
+Instantaneous sickness,Not measured,No continuous sickness-state labels
+Individual recovery rate,Not directly identified,Would require additional temporal evidence

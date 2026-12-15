@@ -1,0 +1,4 @@
+scenario,observations,rank,parameters,full_column_rank,smallest_singular_value,maximum_reconstruction_error
+current_exposure_design,420,3,5,False,7.328311945821271e-16,1.3877787807814457e-17
+independent_synthetic_design,500,5,5,True,2.1281281892455737,6.938893903907228e-18
+motion_only_observable,500,1,5,False,0.0,4.336808689942018e-19

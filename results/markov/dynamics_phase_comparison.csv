@@ -1,0 +1,10 @@
+model,phase,burden
+adaptive,initial_good,0.1304849527645162
+adaptive,poor,0.23854681850452839
+adaptive,recovery_good,0.2237715773018806
+linear,initial_good,0.1304849527645162
+linear,poor,0.2687120254534045
+linear,recovery_good,0.3353692029510013
+nonlinear,initial_good,0.1304849527645162
+nonlinear,poor,0.3970654414036706
+nonlinear,recovery_good,0.5680853226005074

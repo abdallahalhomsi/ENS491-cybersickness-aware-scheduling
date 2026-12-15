@@ -1,0 +1,4 @@
+motion_level,weight,quantile,source
+0.1954444458639728,0.3333333333333333,0.2,Questset_M2_session_mean_proxy
+0.30166765786601324,0.3333333333333333,0.5,Questset_M2_session_mean_proxy
+0.4428798518501559,0.3333333333333333,0.8,Questset_M2_session_mean_proxy
