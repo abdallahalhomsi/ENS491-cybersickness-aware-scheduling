@@ -1,0 +1,87 @@
+{
+  "interval_seconds": 30,
+  "folds": 5,
+  "seed": 2026,
+  "smoothing_alpha": 0.5,
+  "total_csvs": 428,
+  "usable_participants": 86,
+  "usable_sessions": 428,
+  "held_out_transitions": 2568,
+  "states": [
+    "Comfortable",
+    "Mild",
+    "High"
+  ],
+  "transition_counts": [
+    [
+      258,
+      367,
+      94
+    ],
+    [
+      38,
+      732,
+      284
+    ],
+    [
+      3,
+      97,
+      695
+    ]
+  ],
+  "models": [
+    {
+      "model": "Markov",
+      "transitions": 2568,
+      "mean_nll": 0.6970053908187712,
+      "accuracy": 0.6985981308411215,
+      "brier": 0.417931665783474,
+      "high_brier": 0.14720848482177723,
+      "high_precision": 0.8742138364779874,
+      "high_recall": 0.6477166821994408,
+      "high_f1": 0.7441113490364025,
+      "high_tp": 695,
+      "high_fp": 100,
+      "high_fn": 378,
+      "high_tn": 1395,
+      "actual_high_count": 1073,
+      "predicted_high_count": 795
+    },
+    {
+      "model": "Unconditional",
+      "transitions": 2568,
+      "mean_nll": 0.9744112794934411,
+      "accuracy": 0.4657320872274143,
+      "brier": 0.5975838839879501,
+      "high_brier": 0.2447253434742449,
+      "high_precision": null,
+      "high_recall": 0.0,
+      "high_f1": 0.0,
+      "high_tp": 0,
+      "high_fp": 0,
+      "high_fn": 1073,
+      "high_tn": 1495,
+      "actual_high_count": 1073,
+      "predicted_high_count": 0
+    },
+    {
+      "model": "Persistence",
+      "transitions": 2568,
+      "mean_nll": null,
+      "accuracy": 0.6561526479750779,
+      "brier": 0.6876947040498442,
+      "high_brier": 0.18613707165109034,
+      "high_precision": 0.8742138364779874,
+      "high_recall": 0.6477166821994408,
+      "high_f1": 0.7441113490364025,
+      "high_tp": 695,
+      "high_fp": 100,
+      "high_fn": 378,
+      "high_tn": 1395,
+      "actual_high_count": 1073,
+      "predicted_high_count": 795
+    }
+  ],
+  "high_class_decision_rule": "multiclass_argmax",
+  "limitation": "Within-session FMS transitions evaluated on held-out participants. Network-induced effects are not estimated or validated."
+}

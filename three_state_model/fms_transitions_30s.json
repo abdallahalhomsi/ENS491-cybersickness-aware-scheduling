@@ -1,0 +1,58 @@
+{
+  "source": "2025_Cybersickness_dataset (longitudinal FMS)",
+  "network_effects_identified": false,
+  "states": [
+    "Comfortable (FMS 0)",
+    "Mild (FMS 1-6)",
+    "High (FMS 7-20)"
+  ],
+  "sample_interval_seconds": 30,
+  "epochs_seconds": [
+    0,
+    30,
+    60,
+    90,
+    120,
+    150,
+    180
+  ],
+  "nearest_sample_tolerance_seconds": 2.0,
+  "smoothing_alpha_per_cell": 0.5,
+  "total_session_files": 428,
+  "sessions_with_one_or_more_valid_pairs": 428,
+  "valid_transition_pairs": 2568,
+  "counts_rows_current_cols_next": [
+    [
+      258,
+      367,
+      94
+    ],
+    [
+      38,
+      732,
+      284
+    ],
+    [
+      3,
+      97,
+      695
+    ]
+  ],
+  "matrix_rows_current_cols_next": [
+    [
+      0.35877862595419846,
+      0.5100624566273422,
+      0.1311589174184594
+    ],
+    [
+      0.0364756039791568,
+      0.693983893889152,
+      0.2695405021316911
+    ],
+    [
+      0.004394224733207784,
+      0.1224105461393597,
+      0.8731952291274325
+    ]
+  ]
+}

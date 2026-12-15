@@ -1,0 +1,19 @@
+Fold 1: train IDs=68, test IDs=18, held-out pairs=792
+Fold 2: train IDs=69, test IDs=17, held-out pairs=426
+Fold 3: train IDs=69, test IDs=17, held-out pairs=354
+Fold 4: train IDs=69, test IDs=17, held-out pairs=492
+Fold 5: train IDs=69, test IDs=17, held-out pairs=504
+
+TOTAL CSVs: 428
+USABLE PARTICIPANTS: 86
+USABLE SESSIONS: 428
+INTERVAL: 30 s
+HELD-OUT TRANSITIONS: 2568
+
+Model                  Mean NLL     Accuracy   Brier
+Markov                  0.6970     69.86%     0.4179
+Unconditional           0.9744     46.57%     0.5976
+Persistence           (N/A)         65.62%   (N/A)
+
+CAUTION: This evaluates within-session transitions on held-out participants,
+not externally validated network-induced sickness effects.

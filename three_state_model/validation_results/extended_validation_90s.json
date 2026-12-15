@@ -1,0 +1,87 @@
+{
+  "interval_seconds": 90,
+  "folds": 5,
+  "seed": 2026,
+  "smoothing_alpha": 0.5,
+  "total_csvs": 428,
+  "usable_participants": 86,
+  "usable_sessions": 428,
+  "held_out_transitions": 856,
+  "states": [
+    "Comfortable",
+    "Mild",
+    "High"
+  ],
+  "transition_counts": [
+    [
+      78,
+      312,
+      110
+    ],
+    [
+      2,
+      95,
+      174
+    ],
+    [
+      0,
+      6,
+      79
+    ]
+  ],
+  "models": [
+    {
+      "model": "Markov",
+      "transitions": 856,
+      "mean_nll": 0.7895409424350994,
+      "accuracy": 0.6600467289719626,
+      "brier": 0.47863895924811095,
+      "high_brier": 0.18192278954610663,
+      "high_precision": 0.7106741573033708,
+      "high_recall": 0.696969696969697,
+      "high_f1": 0.7037552155771906,
+      "high_tp": 253,
+      "high_fp": 103,
+      "high_fn": 110,
+      "high_tn": 390,
+      "actual_high_count": 363,
+      "predicted_high_count": 356
+    },
+    {
+      "model": "Unconditional",
+      "transitions": 856,
+      "mean_nll": 0.9417267137592672,
+      "accuracy": 0.4824766355140187,
+      "brier": 0.582340887115408,
+      "high_brier": 0.24643783533192648,
+      "high_precision": null,
+      "high_recall": 0.0,
+      "high_f1": 0.0,
+      "high_tp": 0,
+      "high_fp": 0,
+      "high_fn": 363,
+      "high_tn": 493,
+      "actual_high_count": 363,
+      "predicted_high_count": 0
+    },
+    {
+      "model": "Persistence",
+      "transitions": 856,
+      "mean_nll": null,
+      "accuracy": 0.29439252336448596,
+      "brier": 1.411214953271028,
+      "high_brier": 0.338785046728972,
+      "high_precision": 0.9294117647058824,
+      "high_recall": 0.21763085399449036,
+      "high_f1": 0.35267857142857145,
+      "high_tp": 79,
+      "high_fp": 6,
+      "high_fn": 284,
+      "high_tn": 487,
+      "actual_high_count": 363,
+      "predicted_high_count": 85
+    }
+  ],
+  "high_class_decision_rule": "multiclass_argmax",
+  "limitation": "Within-session FMS transitions evaluated on held-out participants. Network-induced effects are not estimated or validated."
+}

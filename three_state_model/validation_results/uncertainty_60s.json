@@ -1,0 +1,31 @@
+{
+  "interval_seconds": 60,
+  "participants": 86,
+  "transitions": 1284,
+  "total_csvs": 428,
+  "folds": 5,
+  "seed": 2026,
+  "bootstrap_seed": 2027,
+  "replicates": 5000,
+  "results": [
+    {
+      "metric": "mean_nll",
+      "baseline_minus_markov": 0.17375822671821725,
+      "ci_lower": 0.14148153567227906,
+      "ci_upper": 0.20242835756872982
+    },
+    {
+      "metric": "brier",
+      "baseline_minus_markov": 0.11691670445369931,
+      "ci_lower": 0.09611434504929454,
+      "ci_upper": 0.1344327828285243
+    },
+    {
+      "metric": "high_brier",
+      "baseline_minus_markov": 0.06833984355135868,
+      "ci_lower": 0.05680358535742457,
+      "ci_upper": 0.07814530154420506
+    }
+  ],
+  "limitation": "Participant-cluster percentile bootstrap of fixed out-of-fold predictions; does not refit models or capture all training/fold-assignment uncertainty. Not evidence of network-induced effects."
+}

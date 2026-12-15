@@ -20,3 +20,9 @@ venv/
 .DS_Store
 # Generated experiment caches
 **/cache/
+
+# Generated Markov binary
+network/parity/markov_parity
+
+# Superseded FMS experiments
+three_state_model/archive/

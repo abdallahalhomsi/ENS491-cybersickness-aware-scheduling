@@ -1,0 +1,122 @@
+{
+  "sessions": 428,
+  "filename_ids": 86,
+  "rows_in_window": 151141,
+  "invalid_rows": 666,
+  "nonpositive_dt": 0,
+  "usable_adjacent_pairs": 149772,
+  "timestamp_gap_seconds": {
+    "min": 0.4999999999999929,
+    "p05": 0.5001236000000001,
+    "median": 0.5097999999999843,
+    "p95": 0.520700000000005,
+    "max": 0.8332599999999957
+  },
+  "acceleration_magnitude": {
+    "min": 0.0,
+    "p05": 0.17106708550163105,
+    "median": 1.1629341550705312,
+    "p95": 12.625589962429085,
+    "max": 648.3103907223185
+  },
+  "angular_velocity_magnitude": {
+    "min": 0.0,
+    "p05": 0.22561569476595597,
+    "median": 23.286103214946657,
+    "p95": 87.27731,
+    "max": 195.4793
+  },
+  "fms_change": {
+    "min": -8.0,
+    "p05": 0.0,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 9.0
+  },
+  "unchanged_fms_fraction": 0.9308548994471597,
+  "trajectory_comparisons": [
+    {
+      "condition": "base",
+      "sessions": 113,
+      "cross_id_pairs": 6220,
+      "median_relative_rmse": 0.07918062709327028,
+      "fraction_below_0_05": 0.2172025723472669
+    },
+    {
+      "condition": "noise",
+      "sessions": 20,
+      "cross_id_pairs": 190,
+      "median_relative_rmse": 0.07434213751685322,
+      "fraction_below_0_05": 0.28421052631578947
+    },
+    {
+      "condition": "reverse_optical_flow",
+      "sessions": 18,
+      "cross_id_pairs": 152,
+      "median_relative_rmse": 0.06290621366056606,
+      "fraction_below_0_05": 0.42105263157894735
+    },
+    {
+      "condition": "reverse_optical_flow_backward_texture",
+      "sessions": 27,
+      "cross_id_pairs": 351,
+      "median_relative_rmse": 0.025264640403513422,
+      "fraction_below_0_05": 0.6182336182336182
+    },
+    {
+      "condition": "reverse_optical_flow_foward_texture",
+      "sessions": 23,
+      "cross_id_pairs": 253,
+      "median_relative_rmse": 0.06548215511596822,
+      "fraction_below_0_05": 0.4150197628458498
+    },
+    {
+      "condition": "reverse_optical_flow_high_density",
+      "sessions": 30,
+      "cross_id_pairs": 435,
+      "median_relative_rmse": 0.0667568302379272,
+      "fraction_below_0_05": 0.2850574712643678
+    },
+    {
+      "condition": "reverse_optical_flow_low_density",
+      "sessions": 32,
+      "cross_id_pairs": 495,
+      "median_relative_rmse": 0.06399508896153298,
+      "fraction_below_0_05": 0.25252525252525254
+    },
+    {
+      "condition": "rof_backward_texture",
+      "sessions": 38,
+      "cross_id_pairs": 703,
+      "median_relative_rmse": 0.07069162932768165,
+      "fraction_below_0_05": 0.37980085348506404
+    },
+    {
+      "condition": "rof_foward_texture",
+      "sessions": 34,
+      "cross_id_pairs": 561,
+      "median_relative_rmse": 0.06838112372092811,
+      "fraction_below_0_05": 0.4117647058823529
+    },
+    {
+      "condition": "rof_foward_whiteline",
+      "sessions": 35,
+      "cross_id_pairs": 594,
+      "median_relative_rmse": 0.06647534698944085,
+      "fraction_below_0_05": 0.42424242424242425
+    },
+    {
+      "condition": "rof_original",
+      "sessions": 58,
+      "cross_id_pairs": 1636,
+      "median_relative_rmse": 0.06694723570548201,
+      "fraction_below_0_05": 0.3698044009779951
+    }
+  ],
+  "limitations": [
+    "Motion units and physical provenance not established by this audit.",
+    "Similarity is descriptive and does not establish whether motion is headset or scripted.",
+    "Filename IDs are grouping keys, not independently verified participant identities.",
+    "Adjacent pair filter is provisional; actual elapsed time must be retained in calibration."
+  ]
+}

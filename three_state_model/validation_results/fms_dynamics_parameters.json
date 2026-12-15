@@ -1,0 +1,116 @@
+{
+  "fold_parameters": [
+    {
+      "fold": 1,
+      "train_ids": 68,
+      "test_ids": 18,
+      "motion_scale": 12.641163495063862,
+      "baseline": [
+        0.0038227135022886245,
+        0.0036570428800600818
+      ],
+      "motion": [
+        0.0025488094830896373,
+        0.007153252760434278,
+        0.008561936170458162
+      ],
+      "baseline_residual_sd_proxy": 0.02649342734745,
+      "motion_residual_sd_proxy": 0.02643764145270637
+    },
+    {
+      "fold": 2,
+      "train_ids": 69,
+      "test_ids": 17,
+      "motion_scale": 12.634101507663768,
+      "baseline": [
+        0.003866144115207698,
+        0.0036858438330837004
+      ],
+      "motion": [
+        0.0025079355482882882,
+        0.0077881311662213425,
+        0.00962724837199002
+      ],
+      "baseline_residual_sd_proxy": 0.026473937652181718,
+      "motion_residual_sd_proxy": 0.02640350255433414
+    },
+    {
+      "fold": 3,
+      "train_ids": 69,
+      "test_ids": 17,
+      "motion_scale": 12.614621722168396,
+      "baseline": [
+        0.0036437637291028514,
+        0.0035656875021317057
+      ],
+      "motion": [
+        0.002406890423891391,
+        0.006983749832814351,
+        0.008240976985024105
+      ],
+      "baseline_residual_sd_proxy": 0.02559904138895745,
+      "motion_residual_sd_proxy": 0.02554537457838283
+    },
+    {
+      "fold": 4,
+      "train_ids": 69,
+      "test_ids": 17,
+      "motion_scale": 12.6409031460948,
+      "baseline": [
+        0.003755920673178159,
+        0.0034016346612463547
+      ],
+      "motion": [
+        0.0024616706312736354,
+        0.006909020553910737,
+        0.008634615710072492
+      ],
+      "baseline_residual_sd_proxy": 0.026927102150548922,
+      "motion_residual_sd_proxy": 0.026871298222007657
+    },
+    {
+      "fold": 5,
+      "train_ids": 69,
+      "test_ids": 17,
+      "motion_scale": 12.618004192574544,
+      "baseline": [
+        0.003804285536261333,
+        0.0034884621872618344
+      ],
+      "motion": [
+        0.0025546007374005354,
+        0.007174966874790955,
+        0.008721019410365223
+      ],
+      "baseline_residual_sd_proxy": 0.026241189800962593,
+      "motion_residual_sd_proxy": 0.026182888560332407
+    }
+  ],
+  "full_data_candidate": {
+    "motion_scale": 12.625589962429085,
+    "baseline": [
+      0.003778226791615378,
+      0.0035564495863960655
+    ],
+    "motion": [
+      0.0024939022255827397,
+      0.0072013149691547195,
+      0.00876178562263391
+    ],
+    "baseline_residual_sd_proxy": 0.026343104206390716,
+    "motion_residual_sd_proxy": 0.026284330458168574
+  },
+  "parameter_order": [
+    "net_intercept",
+    "state_damping",
+    "acceleration_proxy_coefficient (motion model only)"
+  ],
+  "limitations": [
+    "FMS/20 is an observed proxy, not verified latent burden",
+    "Residual variability includes measurement and discretization error",
+    "Motion is held constant at forecast origin; acceleration provenance unknown",
+    "No network coefficients estimated",
+    "Fit uses clipped adjacent-step least squares; forecast uses continuous drift solution, not full stochastic kernel",
+    "Overlapping predictions are not independent"
+  ]
+}
